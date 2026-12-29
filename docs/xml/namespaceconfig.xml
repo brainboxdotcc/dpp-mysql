@@ -1,13 +1,14 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
   <compounddef id="namespaceconfig" kind="namespace" language="C++">
     <compoundname>config</compoundname>
-      <sectiondef kind="func">
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespaceconfig_1a3b6fc04da34bbdb59ec978612c865538" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void config::init</definition>
         <argsstring>(const std::string &amp;config_file)</argsstring>
         <name>init</name>
+        <qualifiedname>config::init</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>config_file</declname>
@@ -31,11 +32,12 @@
         </inbodydescription>
         <location file="config.h" line="30" column="6" declfile="config.h" declline="30" declcolumn="6"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceconfig_1abda9d2a5f8aaf27890a20b26c1cd2f10" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespaceconfig_1ac53202840e1d6058fc2511e3c489b326" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>json &amp;</type>
-        <definition>json&amp; config::get</definition>
+        <definition>json &amp; config::get</definition>
         <argsstring>(const std::string &amp;key=&quot;&quot;)</argsstring>
         <name>get</name>
+        <qualifiedname>config::get</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>key</declname>
@@ -67,6 +69,7 @@
         <definition>bool config::exists</definition>
         <argsstring>(const std::string &amp;key)</argsstring>
         <name>exists</name>
+        <qualifiedname>config::exists</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>key</declname>
@@ -91,7 +94,7 @@
         </inbodydescription>
         <location file="config.h" line="45" column="6" declfile="config.h" declline="45" declcolumn="6"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

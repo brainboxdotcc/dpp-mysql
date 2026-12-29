@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="classdb_1_1union__builder" kind="class" language="C++" prot="public">
+    <compoundname>db::union_builder</compoundname>
+    <includes local="no">query_builder.h</includes>
+    <templateparamlist>
+      <param>
+        <type>typename Left</type>
+      </param>
+      <param>
+        <type>typename Right</type>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>All</declname>
+        <defname>All</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classdb_1_1union__builder_1a0713234dbb1e714e91b2c1f2a11cdcab" prot="public" static="no">
+        <type>void</type>
+        <definition>using db::union_builder&lt; Left, Right, All &gt;::query_builder_tag =  void</definition>
+        <argsstring></argsstring>
+        <name>query_builder_tag</name>
+        <qualifiedname>db::union_builder::query_builder_tag</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="692" column="1" bodyfile="query_builder.h" bodystart="692" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classdb_1_1union__builder_1ac0b5803d0a8f6379b0405e54b0b5a281" prot="private" static="no" mutable="no">
+        <type>Left</type>
+        <definition>Left db::union_builder&lt; Left, Right, All &gt;::lhs</definition>
+        <argsstring></argsstring>
+        <name>lhs</name>
+        <qualifiedname>db::union_builder::lhs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="688" column="6" bodyfile="query_builder.h" bodystart="688" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1union__builder_1af580364187023e330489ad4087f2eca2" prot="private" static="no" mutable="no">
+        <type>Right</type>
+        <definition>Right db::union_builder&lt; Left, Right, All &gt;::rhs</definition>
+        <argsstring></argsstring>
+        <name>rhs</name>
+        <qualifiedname>db::union_builder::rhs</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="689" column="7" bodyfile="query_builder.h" bodystart="689" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classdb_1_1union__builder_1a8c2f35a11da4041ce13da7a900df0d9c" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool db::union_builder&lt; Left, Right, All &gt;::has_dynamic_parameters</definition>
+        <argsstring></argsstring>
+        <name>has_dynamic_parameters</name>
+        <qualifiedname>db::union_builder::has_dynamic_parameters</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="693" column="23" bodyfile="query_builder.h" bodystart="693" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1union__builder_1a344da1d9bf4992fd53c0d860199441ea" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool db::union_builder&lt; Left, Right, All &gt;::has_wildcard_projection</definition>
+        <argsstring></argsstring>
+        <name>has_wildcard_projection</name>
+        <qualifiedname>db::union_builder::has_wildcard_projection</qualifiedname>
+        <initializer>= Left::has_wildcard_projection || Right::has_wildcard_projection</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="694" column="23" bodyfile="query_builder.h" bodystart="694" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1union__builder_1aace243c5415c50ea5ebfed74c5870f55" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t db::union_builder&lt; Left, Right, All &gt;::projection_count</definition>
+        <argsstring></argsstring>
+        <name>projection_count</name>
+        <qualifiedname>db::union_builder::projection_count</qualifiedname>
+        <initializer>= Left::projection_count</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="695" column="30" bodyfile="query_builder.h" bodystart="695" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1union__builder_1ae9bbcf2e3049ea2996d44fcd2ae3fa73" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t db::union_builder&lt; Left, Right, All &gt;::parameter_count</definition>
+        <argsstring></argsstring>
+        <name>parameter_count</name>
+        <qualifiedname>db::union_builder::parameter_count</qualifiedname>
+        <initializer>= Left::parameter_count + Right::parameter_count</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="696" column="30" bodyfile="query_builder.h" bodystart="696" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classdb_1_1union__builder_1a90429eb63bda9301662816e4e5cbdb5f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>db::union_builder&lt; Left, Right, All &gt;::union_builder</definition>
+        <argsstring>(Left left_query, Right right_query)</argsstring>
+        <name>union_builder</name>
+        <qualifiedname>db::union_builder::union_builder</qualifiedname>
+        <param>
+          <type>Left</type>
+          <declname>left_query</declname>
+        </param>
+        <param>
+          <type>Right</type>
+          <declname>right_query</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="703" column="1" bodyfile="query_builder.h" bodystart="703" bodyend="704"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1union__builder_1a3c1c86119a68c75043e6834e74548a88" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::union_builder&lt; Left, Right, All &gt;::select_parameters</definition>
+        <argsstring>() const</argsstring>
+        <name>select_parameters</name>
+        <qualifiedname>db::union_builder::select_parameters</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="717" column="6" bodyfile="query_builder.h" bodystart="717" bodyend="727"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1union__builder_1a0a75c6e425841e15601992b01cf26edc" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::union_builder&lt; Left, Right, All &gt;::union_with</definition>
+        <argsstring>(Query query) &amp;&amp;</argsstring>
+        <name>union_with</name>
+        <qualifiedname>db::union_builder::union_with</qualifiedname>
+        <param>
+          <type>Query</type>
+          <declname>query</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="731" column="6" bodyfile="query_builder.h" bodystart="731" bodyend="733"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1union__builder_1a289c83e439e71e2c95df1e80a4eb0225" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::union_builder&lt; Left, Right, All &gt;::union_all</definition>
+        <argsstring>(Query query) &amp;&amp;</argsstring>
+        <name>union_all</name>
+        <qualifiedname>db::union_builder::union_all</qualifiedname>
+        <param>
+          <type>Query</type>
+          <declname>query</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="737" column="6" bodyfile="query_builder.h" bodystart="737" bodyend="739"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1union__builder_1a93fe6e16b3bc23b628fef05d277207e3" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string db::union_builder&lt; Left, Right, All &gt;::to_sql</definition>
+        <argsstring>() const</argsstring>
+        <name>to_sql</name>
+        <qualifiedname>db::union_builder::to_sql</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="741" column="14" bodyfile="query_builder.h" bodystart="741" bodyend="744"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1union__builder_1a9667029d693ddad794080cff9c6ccb30" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::union_builder&lt; Left, Right, All &gt;::get</definition>
+        <argsstring>() const</argsstring>
+        <name>get</name>
+        <qualifiedname>db::union_builder::get</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="746" column="13" bodyfile="query_builder.h" bodystart="746" bodyend="756"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classdb_1_1union__builder_1ab08fb79f76fd773f2498378c31a56bd0" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::union_builder&lt; Left, Right, All &gt;::select_sql</definition>
+        <argsstring>()</argsstring>
+        <name>select_sql</name>
+        <qualifiedname>db::union_builder::select_sql</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="706" column="23" bodyfile="query_builder.h" bodystart="706" bodyend="715"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Compose complete SELECT statements using UNION or UNION ALL. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Dynamic IN lists are not supported in compound queries. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>db::union_builder&lt; Left, Right, All &gt;</label>
+        <link refid="classdb_1_1union__builder"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>has_dynamic_parameters</edgelabel>
+          <edgelabel>has_wildcard_projection</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>parameter_count</edgelabel>
+          <edgelabel>projection_count</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>static constexpr bool</label>
+      </node>
+      <node id="3">
+        <label>size_t</label>
+      </node>
+    </collaborationgraph>
+    <location file="query_builder.h" line="687" column="1" bodyfile="query_builder.h" bodystart="687" bodyend="757"/>
+    <listofallmembers>
+      <member refid="classdb_1_1union__builder_1a9667029d693ddad794080cff9c6ccb30" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>get</name></member>
+      <member refid="classdb_1_1union__builder_1a8c2f35a11da4041ce13da7a900df0d9c" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>has_dynamic_parameters</name></member>
+      <member refid="classdb_1_1union__builder_1a344da1d9bf4992fd53c0d860199441ea" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>has_wildcard_projection</name></member>
+      <member refid="classdb_1_1union__builder_1ac0b5803d0a8f6379b0405e54b0b5a281" prot="private" virt="non-virtual"><scope>db::union_builder</scope><name>lhs</name></member>
+      <member refid="classdb_1_1union__builder_1ae9bbcf2e3049ea2996d44fcd2ae3fa73" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>parameter_count</name></member>
+      <member refid="classdb_1_1union__builder_1aace243c5415c50ea5ebfed74c5870f55" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>projection_count</name></member>
+      <member refid="classdb_1_1union__builder_1a0713234dbb1e714e91b2c1f2a11cdcab" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>query_builder_tag</name></member>
+      <member refid="classdb_1_1union__builder_1af580364187023e330489ad4087f2eca2" prot="private" virt="non-virtual"><scope>db::union_builder</scope><name>rhs</name></member>
+      <member refid="classdb_1_1union__builder_1a3c1c86119a68c75043e6834e74548a88" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>select_parameters</name></member>
+      <member refid="classdb_1_1union__builder_1ab08fb79f76fd773f2498378c31a56bd0" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>select_sql</name></member>
+      <member refid="classdb_1_1union__builder_1a93fe6e16b3bc23b628fef05d277207e3" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>to_sql</name></member>
+      <member refid="classdb_1_1union__builder_1a289c83e439e71e2c95df1e80a4eb0225" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>union_all</name></member>
+      <member refid="classdb_1_1union__builder_1a90429eb63bda9301662816e4e5cbdb5f" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>union_builder</name></member>
+      <member refid="classdb_1_1union__builder_1a0a75c6e425841e15601992b01cf26edc" prot="public" virt="non-virtual"><scope>db::union_builder</scope><name>union_with</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

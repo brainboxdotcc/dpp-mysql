@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="structdb_1_1query__detail_1_1insert__renderer" kind="struct" language="C++" prot="public">
+    <compoundname>db::query_detail::insert_renderer</compoundname>
+    <templateparamlist>
+      <param>
+        <type>bool</type>
+        <declname>Columns</declname>
+        <defname>Columns</defname>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>First</declname>
+        <defname>First</defname>
+      </param>
+      <param>
+        <type>typename...</type>
+        <declname>Nodes</declname>
+        <defname>Nodes</defname>
+      </param>
+    </templateparamlist>
+    <briefdescription>
+<para>Render INSERT columns or INSERT value expressions. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Assignment nodes carry both their UPDATE representation and their corresponding INSERT value representation. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>db::query_detail::insert_renderer&lt; Columns, First &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4"/>
+        <childnode refid="1" relation="template-instance">
+          <edgelabel>&lt; Columns, First &gt;</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>db::query_detail::insert_renderer&lt; Columns, First, Head, Tail... &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_00_01_head_00_01_tail_8_8_8_01_4"/>
+        <childnode refid="1" relation="template-instance">
+          <edgelabel>&lt; Columns, First, Head, Tail... &gt;</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>db::query_detail::insert_renderer&lt; Columns, First, Nodes &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1insert__renderer"/>
+      </node>
+    </inheritancegraph>
+    <location file="query_builder.h" line="600" column="1" bodyfile="query_builder.h" bodystart="600" bodyend="-1"/>
+    <listofallmembers>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

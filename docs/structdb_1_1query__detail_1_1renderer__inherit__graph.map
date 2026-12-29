@@ -1,0 +1,7 @@
+<map id="db::query_detail::renderer&lt; Kind, Separator, First, Nodes &gt;" name="db::query_detail::renderer&lt; Kind, Separator, First, Nodes &gt;">
+<area shape="rect" id="Node000001" title="Render a clause&#39;s nodes in their original relative order." alt="" coords="5,46,196,101"/>
+<area shape="rect" id="Node000002" href="$structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4.html" title=" " alt="" coords="392,16,583,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,60,392,42,392,48,210,65"/>
+<area shape="rect" id="Node000003" href="$structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4.html" title=" " alt="" coords="392,82,583,137"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="198,101,220,105,308,113,392,113,392,118,308,118,220,111,197,107"/>
+</map>

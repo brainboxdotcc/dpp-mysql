@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['config_34',['config',['../namespaceconfig.html',1,'']]]
+  ['config_0',['config',['../namespaceconfig.html',1,'']]]
 ];

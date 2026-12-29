@@ -1,0 +1,699 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="namespacedb_1_1query__detail" kind="namespace" language="C++">
+    <compoundname>db::query_detail</compoundname>
+    <innerclass refid="structdb_1_1query__detail_1_1dynamic__in__node" prot="public">db::query_detail::dynamic_in_node</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1insert__renderer" prot="public">db::query_detail::insert_renderer</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4" prot="public">db::query_detail::insert_renderer&lt; Columns, First &gt;</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_00_01_head_00_01_tail_8_8_8_01_4" prot="public">db::query_detail::insert_renderer&lt; Columns, First, Head, Tail... &gt;</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1node" prot="public">db::query_detail::node</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1renderer" prot="public">db::query_detail::renderer</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4" prot="public">db::query_detail::renderer&lt; Kind, Separator, First &gt;</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4" prot="public">db::query_detail::renderer&lt; Kind, Separator, First, Head, Tail... &gt;</innerclass>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>clause</name>
+        <qualifiedname>db::query_detail::clause</qualifiedname>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2adfa555786d19f339a13e6719241e9d6f" prot="public">
+          <name>projection</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2a731b886d80d2ea138da54d30f43b2005" prot="public">
+          <name>join</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2a567904efe9e64d9faf3e41ef402cb568" prot="public">
+          <name>where</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2adb0f6f37ebeb6ea09489124345af2a45" prot="public">
+          <name>group</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2a061c0f607446c5f26244624e0434c72d" prot="public">
+          <name>having</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2a70a17ffa722a3985b86d30b034ad06d7" prot="public">
+          <name>order</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2aaa9f73eea60a006820d0f8768bc8a3fc" prot="public">
+          <name>limit</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2a7a86c157ee9713c34fbd7a1ee40f0c5a" prot="public">
+          <name>offset</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2aafb7bbeb1adca3d11f0bfb38e1f7f856" prot="public">
+          <name>assignment</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2ab8e4cb95b78115c63a572b9486220a5f" prot="public">
+          <name>duplicate_assignment</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Categories of SQL syntax tree nodes. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Their declaration order is not SQL grammar order. Terminal renderers explicitly determine clause order. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="459" column="1" bodyfile="query_builder.h" bodystart="459" bodyend="459"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="namespacedb_1_1query__detail_1afa65af9212a10285edf0fe669b3d926b" prot="public" static="no" constexpr="yes" mutable="no">
+        <templateparamlist>
+          <param>
+            <type>auto</type>
+          </param>
+        </templateparamlist>
+        <type>bool</type>
+        <definition>bool db::query_detail::dependent_false</definition>
+        <argsstring></argsstring>
+        <name>dependent_false</name>
+        <qualifiedname>db::query_detail::dependent_false</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="144" column="23" bodyfile="query_builder.h" bodystart="144" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1_1query__detail_1ac0153e0ba31f8fec1ace1e6eee36f6c3" prot="public" static="no" constexpr="yes" mutable="no">
+        <templateparamlist>
+          <param>
+            <type>clause</type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type>typename...</type>
+            <declname>Nodes</declname>
+            <defname>Nodes</defname>
+          </param>
+        </templateparamlist>
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_detail::count_nodes</definition>
+        <argsstring></argsstring>
+        <name>count_nodes</name>
+        <qualifiedname>db::query_detail::count_nodes</qualifiedname>
+        <initializer>= (std::size_t{0} + ... + static_cast&lt;std::size_t&gt;(Nodes::kind == Kind))</initializer>
+        <briefdescription>
+<para>Count nodes belonging to a particular clause. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="538" column="30" bodyfile="query_builder.h" bodystart="538" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1_1query__detail_1ac694bda341a4e7f57c4f677042a1c92a" prot="public" static="no" constexpr="yes" mutable="no">
+        <templateparamlist>
+          <param>
+            <type>clause</type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type>typename...</type>
+            <declname>Nodes</declname>
+            <defname>Nodes</defname>
+          </param>
+        </templateparamlist>
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_detail::count_parameters</definition>
+        <argsstring></argsstring>
+        <name>count_parameters</name>
+        <qualifiedname>db::query_detail::count_parameters</qualifiedname>
+        <initializer>= (std::size_t{0} + ... + (Nodes::kind == Kind ? Nodes::parameter_count : 0))</initializer>
+        <briefdescription>
+<para>Count bound parameters belonging to a clause. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="544" column="30" bodyfile="query_builder.h" bodystart="544" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1_1query__detail_1acebd32f36cd4b3dcc4173de7bcc7accd" prot="public" static="no" constexpr="yes" mutable="no">
+        <templateparamlist>
+          <param>
+            <type>clause</type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type>fixed_string</type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename...</type>
+            <declname>Nodes</declname>
+            <defname>Nodes</defname>
+          </param>
+        </templateparamlist>
+        <type>bool</type>
+        <definition>bool db::query_detail::contains_column</definition>
+        <argsstring></argsstring>
+        <name>contains_column</name>
+        <qualifiedname>db::query_detail::contains_column</qualifiedname>
+        <initializer>= (false || ... || (Nodes::kind == Kind &amp;&amp; Nodes::column.view() == Column.view()))</initializer>
+        <briefdescription>
+<para>Determine whether a column has already been assigned. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="550" column="23" bodyfile="query_builder.h" bodystart="550" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a9662baa47baec01f996cae0c26a598bf" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>comparison</type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::comparison_sql</definition>
+        <argsstring>()</argsstring>
+        <name>comparison_sql</name>
+        <qualifiedname>db::query_detail::comparison_sql</qualifiedname>
+        <briefdescription>
+<para>Render a strongly typed comparison operator. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="150" column="16" bodyfile="query_builder.h" bodystart="150" bodyend="172"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a607dadd262209d701c37f9ae6346ba94" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>direction</type>
+            <declname>Dir</declname>
+            <defname>Dir</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::direction_sql</definition>
+        <argsstring>()</argsstring>
+        <name>direction_sql</name>
+        <qualifiedname>db::query_detail::direction_sql</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="175" column="16" bodyfile="query_builder.h" bodystart="175" bodyend="183"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a349ab059d40237a8daa381b0ab25e607" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>join_type</type>
+            <declname>Join</declname>
+            <defname>Join</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::join_sql</definition>
+        <argsstring>()</argsstring>
+        <name>join_sql</name>
+        <qualifiedname>db::query_detail::join_sql</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="186" column="16" bodyfile="query_builder.h" bodystart="186" bodyend="196"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a8ec5ff68f6ed9dddf16249898a3de337" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>aggregate</type>
+            <declname>Function</declname>
+            <defname>Function</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::aggregate_sql</definition>
+        <argsstring>()</argsstring>
+        <name>aggregate_sql</name>
+        <qualifiedname>db::query_detail::aggregate_sql</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="199" column="16" bodyfile="query_builder.h" bodystart="199" bodyend="213"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a13116b36edc301e27bf91c21101143a5" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>arithmetic</type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::arithmetic_sql</definition>
+        <argsstring>()</argsstring>
+        <name>arithmetic_sql</name>
+        <qualifiedname>db::query_detail::arithmetic_sql</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="216" column="16" bodyfile="query_builder.h" bodystart="216" bodyend="230"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a1ea8ee37f57a6b61546b8a36eda2196b" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Name</declname>
+            <defname>Name</defname>
+          </param>
+        </templateparamlist>
+        <type>bool</type>
+        <definition>bool db::query_detail::valid_identifier</definition>
+        <argsstring>()</argsstring>
+        <name>valid_identifier</name>
+        <qualifiedname>db::query_detail::valid_identifier</qualifiedname>
+        <briefdescription>
+<para>Validate a conventional ASCII SQL identifier. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>V1 deliberately restricts identifiers to alphanumeric characters, underscores, and qualified-name separators.</para>
+<para>Examples: players player_id players.id database.players.id</para>
+<para>Arbitrary SQL expressions are not identifiers. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="247" column="16" bodyfile="query_builder.h" bodystart="247" bodyend="272"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1aee0100d04d1cf6c1ef7e31db0084f793" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Name</declname>
+            <defname>Name</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::identifier</definition>
+        <argsstring>()</argsstring>
+        <name>identifier</name>
+        <qualifiedname>db::query_detail::identifier</qualifiedname>
+        <briefdescription>
+<para>Quote an identifier, including qualified names. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>players.id becomes <computeroutput>players</computeroutput>.<computeroutput>id</computeroutput>, not <computeroutput>players.id</computeroutput>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="280" column="16" bodyfile="query_builder.h" bodystart="280" bodyend="314"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a95ecc9b12b262fe52bae1e564a6f287f" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Name</declname>
+            <defname>Name</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::projection_identifier</definition>
+        <argsstring>()</argsstring>
+        <name>projection_identifier</name>
+        <qualifiedname>db::query_detail::projection_identifier</qualifiedname>
+        <briefdescription>
+<para>Render a projection identifier, including qualified wildcards. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="320" column="16" bodyfile="query_builder.h" bodystart="320" bodyend="335"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a5055796b74a6ece2debc35687b59488a" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Name</declname>
+            <defname>Name</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::simple_identifier</definition>
+        <argsstring>()</argsstring>
+        <name>simple_identifier</name>
+        <qualifiedname>db::query_detail::simple_identifier</qualifiedname>
+        <briefdescription>
+<para>Quote an unqualified identifier. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Used for aliases and INSERT column names. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="343" column="16" bodyfile="query_builder.h" bodystart="343" bodyend="347"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1accf5adc7df4ecde6d24ae21011561fb2" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>std::size_t</type>
+            <declname>Value</declname>
+            <defname>Value</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::decimal</definition>
+        <argsstring>()</argsstring>
+        <name>decimal</name>
+        <qualifiedname>db::query_detail::decimal</qualifiedname>
+        <briefdescription>
+<para>Render a non-negative integer at compile time. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Used for static LIMIT and OFFSET values. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="355" column="16" bodyfile="query_builder.h" bodystart="355" bodyend="379"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a01db358711b2b9a87c432b9140f076ab" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>std::size_t</type>
+            <declname>N</declname>
+            <defname>N</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::placeholders</definition>
+        <argsstring>()</argsstring>
+        <name>placeholders</name>
+        <qualifiedname>db::query_detail::placeholders</qualifiedname>
+        <briefdescription>
+<para>Generate N comma-separated parameter placeholders. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="385" column="16" bodyfile="query_builder.h" bodystart="385" bodyend="402"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a6d1b03fc6f946a288f9e4f1cf874bdd1" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type><ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref></type>
+        <definition>parameter_type db::query_detail::parameter</definition>
+        <argsstring>(T &amp;&amp;value)</argsstring>
+        <name>parameter</name>
+        <qualifiedname>db::query_detail::parameter</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Convert a value into the existing database variant. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>No changes to <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref> are required.</para>
+<para>Strings and string views are materialised as std::string. Integral values are normalised to the existing supported 32-bit and 64-bit signed/unsigned alternatives. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="414" column="16" bodyfile="query_builder.h" bodystart="414" bodyend="451"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a4ab7d977cea873fa45cd986986aa41b6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string db::query_detail::expand_sql</definition>
+        <argsstring>(std::string_view sql, const std::vector&lt; std::size_t &gt; &amp;list_sizes)</argsstring>
+        <name>expand_sql</name>
+        <qualifiedname>db::query_detail::expand_sql</qualifiedname>
+        <param>
+          <type>std::string_view</type>
+          <declname>sql</declname>
+        </param>
+        <param>
+          <type>const std::vector&lt; std::size_t &gt; &amp;</type>
+          <declname>list_sizes</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="496" column="20" bodyfile="query_builder.h" bodystart="496" bodyend="516"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1ae0c54bedacee997230fb4ef75484cafb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>clause</type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type>fixed_string</type>
+            <declname>SQL</declname>
+            <defname>SQL</defname>
+          </param>
+          <param>
+            <type>fixed_string</type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+            <defval>&quot;&quot;</defval>
+          </param>
+          <param>
+            <type>logical</type>
+            <declname>Logic</declname>
+            <defname>Logic</defname>
+            <defval>logical::conjunction</defval>
+          </param>
+          <param>
+            <type>typename...</type>
+            <declname>Args</declname>
+            <defname>Args</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::make_node</definition>
+        <argsstring>(Args &amp;&amp;... args)</argsstring>
+        <name>make_node</name>
+        <qualifiedname>db::query_detail::make_node</qualifiedname>
+        <param>
+          <type>Args &amp;&amp;...</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+<para>Construct a node containing bound parameter values. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="522" column="6" bodyfile="query_builder.h" bodystart="522" bodyend="524"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1abdc3071f4e71cab4ac2d15457c14bd4d" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>clause</type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type>fixed_string</type>
+            <declname>SQL</declname>
+            <defname>SQL</defname>
+          </param>
+          <param>
+            <type>std::size_t</type>
+            <declname>N</declname>
+            <defname>N</defname>
+          </param>
+          <param>
+            <type>logical</type>
+            <declname>Logic</declname>
+            <defname>Logic</defname>
+            <defval>logical::conjunction</defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::make_nested_node</definition>
+        <argsstring>(std::array&lt; parameter_type, N &gt; values)</argsstring>
+        <name>make_nested_node</name>
+        <qualifiedname>db::query_detail::make_nested_node</qualifiedname>
+        <param>
+          <type>std::array&lt; <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref>, N &gt;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+<para>Construct a node containing parameters from a subquery. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="530" column="6" bodyfile="query_builder.h" bodystart="530" bodyend="532"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a61d4a979fc199d0ff97d115b9039e189" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>First</declname>
+            <defname>First</defname>
+          </param>
+          <param>
+            <type>fixed_string...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::identifier_list</definition>
+        <argsstring>()</argsstring>
+        <name>identifier_list</name>
+        <qualifiedname>db::query_detail::identifier_list</qualifiedname>
+        <briefdescription>
+<para>Render a comma-separated list of identifiers. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="640" column="16" bodyfile="query_builder.h" bodystart="640" bodyend="642"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a402fbad1da53626c0cbd7fab22e5eb2c" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::inserted_assignment</definition>
+        <argsstring>()</argsstring>
+        <name>inserted_assignment</name>
+        <qualifiedname>db::query_detail::inserted_assignment</qualifiedname>
+        <briefdescription>
+<para>Render assignments referencing inserted values. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>VALUES(column) is used for MySQL/MariaDB compatibility. This syntax is deprecated in newer MySQL releases. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="651" column="16" bodyfile="query_builder.h" bodystart="651" bodyend="653"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1a8b613f630ee931c8476d920d099e4e8d" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>First</declname>
+            <defname>First</defname>
+          </param>
+          <param>
+            <type>fixed_string...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_detail::inserted_assignments</definition>
+        <argsstring>()</argsstring>
+        <name>inserted_assignments</name>
+        <qualifiedname>db::query_detail::inserted_assignments</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="656" column="16" bodyfile="query_builder.h" bodystart="656" bodyend="658"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1_1query__detail_1ac34465278b8f0f8d9430059fdfa8cd4c" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>SQL</declname>
+            <defname>SQL</defname>
+          </param>
+        </templateparamlist>
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_detail::placeholder_count</definition>
+        <argsstring>()</argsstring>
+        <name>placeholder_count</name>
+        <qualifiedname>db::query_detail::placeholder_count</qualifiedname>
+        <briefdescription>
+<para>Count placeholders in generated SQL. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Generated identifiers cannot contain question marks and the compiler does not embed runtime string literals. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="667" column="23" bodyfile="query_builder.h" bodystart="667" bodyend="677"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="query_builder.h" line="141" column="1"/>
+  </compounddef>
+</doxygen>

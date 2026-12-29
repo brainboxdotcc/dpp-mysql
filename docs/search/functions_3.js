@@ -1,8 +1,8 @@
 var searchData=
 [
-  ['emplace_5fback_44',['emplace_back',['../structdb_1_1resultset.html#af55948e04805ad63260dda313ffa6a17',1,'db::resultset']]],
-  ['empty_45',['empty',['../structdb_1_1resultset.html#aff83375461c2464d3b1f112e45732e09',1,'db::resultset']]],
-  ['end_46',['end',['../structdb_1_1resultset.html#af93c2af8068d3e2476184a43913d495f',1,'db::resultset']]],
-  ['error_47',['error',['../namespacedb.html#ad9b1577c4b3310854fcfbbbd92e70c0b',1,'db']]],
-  ['exists_48',['exists',['../namespaceconfig.html#a7948a6875d305616d8cebf8aaeeb6ae2',1,'config']]]
+  ['decimal_0',['decimal',['../namespacedb_1_1query__detail.html#accf5adc7df4ecde6d24ae21011561fb2',1,'db::query_detail']]],
+  ['decrement_1',['decrement',['../classdb_1_1query__builder.html#a4643f20827449bbf475fe311de1d926f',1,'db::query_builder']]],
+  ['delete_5fsql_2',['delete_sql',['../classdb_1_1query__builder.html#a61196cc9aab75af7f938e9cb12478853',1,'db::query_builder']]],
+  ['direction_5fsql_3',['direction_sql',['../namespacedb_1_1query__detail.html#a607dadd262209d701c37f9ae6346ba94',1,'db::query_detail']]],
+  ['distinct_4',['distinct',['../classdb_1_1query__builder.html#a368c5ae9da2cf5fd98f1015ed44dac0a',1,'db::query_builder']]]
 ];

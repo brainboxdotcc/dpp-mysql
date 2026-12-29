@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="structdb_1_1fixed__string" kind="struct" language="C++" prot="public">
+    <compoundname>db::fixed_string</compoundname>
+    <includes local="no">query_builder.h</includes>
+    <templateparamlist>
+      <param>
+        <type>std::size_t</type>
+        <declname>N</declname>
+        <defname>N</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structdb_1_1fixed__string_1a6cc03f7b80a3c537fa246e30bf97ebcc" prot="public" static="no" mutable="no">
+        <type>char</type>
+        <definition>char db::fixed_string&lt; N &gt;::value[N]</definition>
+        <argsstring>[N]</argsstring>
+        <name>value</name>
+        <qualifiedname>db::fixed_string::value</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="46" column="6" bodyfile="query_builder.h" bodystart="46" bodyend="46"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="structdb_1_1fixed__string_1aa31692c9e821f928263c46c349fba3ff" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>db::fixed_string&lt; N &gt;::fixed_string</definition>
+        <argsstring>()=default</argsstring>
+        <name>fixed_string</name>
+        <qualifiedname>db::fixed_string::fixed_string</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="48" column="11"/>
+      </memberdef>
+      <memberdef kind="function" id="structdb_1_1fixed__string_1a12e607ae11d6943cb62443ff0cd611f7" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>db::fixed_string&lt; N &gt;::fixed_string</definition>
+        <argsstring>(const char(&amp;str)[N])</argsstring>
+        <name>fixed_string</name>
+        <qualifiedname>db::fixed_string::fixed_string</qualifiedname>
+        <param>
+          <type>const char(&amp;)</type>
+          <declname>str</declname>
+          <array>[N]</array>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="51" column="11" bodyfile="query_builder.h" bodystart="51" bodyend="55"/>
+      </memberdef>
+      <memberdef kind="function" id="structdb_1_1fixed__string_1a6c2f96af82511b95a4a86d9adb68ef40" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::size_t</type>
+        <definition>std::size_t db::fixed_string&lt; N &gt;::size</definition>
+        <argsstring>() const</argsstring>
+        <name>size</name>
+        <qualifiedname>db::fixed_string::size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="58" column="24" bodyfile="query_builder.h" bodystart="58" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="structdb_1_1fixed__string_1a6913f25412a3299abc06b4f5786aba79" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>const char *</type>
+        <definition>const char * db::fixed_string&lt; N &gt;::c_str</definition>
+        <argsstring>() const</argsstring>
+        <name>c_str</name>
+        <qualifiedname>db::fixed_string::c_str</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="62" column="23" bodyfile="query_builder.h" bodystart="62" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="function" id="structdb_1_1fixed__string_1a363dbded08047156503e6076e7fd75e4" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string_view</type>
+        <definition>std::string_view db::fixed_string&lt; N &gt;::view</definition>
+        <argsstring>() const</argsstring>
+        <name>view</name>
+        <qualifiedname>db::fixed_string::view</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="66" column="29" bodyfile="query_builder.h" bodystart="66" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="structdb_1_1fixed__string_1a5bc1785d801c5ae2acba434bae295b27" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool db::fixed_string&lt; N &gt;::operator==</definition>
+        <argsstring>(const fixed_string &amp;) const =default</argsstring>
+        <name>operator==</name>
+        <qualifiedname>db::fixed_string::operator==</qualifiedname>
+        <param>
+          <type>const <ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="70" column="16"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Structural compile-time string. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Suitable for use as a C++20 non-type template parameter. The stored size includes the terminating null character. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>char</label>
+      </node>
+      <node id="1">
+        <label>db::fixed_string&lt; N &gt;</label>
+        <link refid="structdb_1_1fixed__string"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>value</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="query_builder.h" line="45" column="1" bodyfile="query_builder.h" bodystart="45" bodyend="71"/>
+    <listofallmembers>
+      <member refid="structdb_1_1fixed__string_1a6913f25412a3299abc06b4f5786aba79" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>c_str</name></member>
+      <member refid="structdb_1_1fixed__string_1aa31692c9e821f928263c46c349fba3ff" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>fixed_string</name></member>
+      <member refid="structdb_1_1fixed__string_1a12e607ae11d6943cb62443ff0cd611f7" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>fixed_string</name></member>
+      <member refid="structdb_1_1fixed__string_1a5bc1785d801c5ae2acba434bae295b27" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>operator==</name></member>
+      <member refid="structdb_1_1fixed__string_1a6c2f96af82511b95a4a86d9adb68ef40" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>size</name></member>
+      <member refid="structdb_1_1fixed__string_1a6cc03f7b80a3c537fa246e30bf97ebcc" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>value</name></member>
+      <member refid="structdb_1_1fixed__string_1a363dbded08047156503e6076e7fd75e4" prot="public" virt="non-virtual"><scope>db::fixed_string</scope><name>view</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

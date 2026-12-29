@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="structdb_1_1query__detail_1_1renderer" kind="struct" language="C++" prot="public">
+    <compoundname>db::query_detail::renderer</compoundname>
+    <templateparamlist>
+      <param>
+        <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+        <declname>Kind</declname>
+        <defname>Kind</defname>
+      </param>
+      <param>
+        <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+        <declname>Separator</declname>
+        <defname>Separator</defname>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>First</declname>
+        <defname>First</defname>
+        <defval>true</defval>
+      </param>
+      <param>
+        <type>typename...</type>
+        <declname>Nodes</declname>
+        <defname>Nodes</defname>
+      </param>
+    </templateparamlist>
+    <briefdescription>
+<para>Render a clause&apos;s nodes in their original relative order. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Predicates use their individual boolean connectives. Other clauses use the supplied separator. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>db::query_detail::renderer&lt; Kind, Separator, First &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4"/>
+        <childnode refid="1" relation="template-instance">
+          <edgelabel>&lt; Kind, Separator, First &gt;</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>db::query_detail::renderer&lt; Kind, Separator, First, Head, Tail... &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4"/>
+        <childnode refid="1" relation="template-instance">
+          <edgelabel>&lt; Kind, Separator, First, Head, Tail... &gt;</edgelabel>
+        </childnode>
+      </node>
+      <node id="1">
+        <label>db::query_detail::renderer&lt; Kind, Separator, First, Nodes &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1renderer"/>
+      </node>
+    </inheritancegraph>
+    <location file="query_builder.h" line="559" column="1" bodyfile="query_builder.h" bodystart="559" bodyend="-1"/>
+    <listofallmembers>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,5 +1,8 @@
 var searchData=
 [
-  ['ok_19',['ok',['../structdb_1_1resultset.html#a2fdff6a05bd78d7128aebc04fe73dab0',1,'db::resultset']]],
-  ['operator_5b_5d_20',['operator[]',['../structdb_1_1resultset.html#a8a006c3139a16c2e3b07d68dfe85fb87',1,'db::resultset']]]
+  ['get_0',['get',['../classdb_1_1union__builder.html#a9667029d693ddad794080cff9c6ccb30',1,'db::union_builder::get()'],['../classdb_1_1query__builder.html#aa5c54cb2c3d24a81c4e9c06116ddf937',1,'db::query_builder::get()'],['../namespaceconfig.html#ac53202840e1d6058fc2511e3c489b326',1,'config::get()']]],
+  ['group_1',['group',['../namespacedb_1_1query__detail.html#a4eab875de8aaa3031fa1d1d4775f1ff2adb0f6f37ebeb6ea09489124345af2a45',1,'db::query_detail']]],
+  ['group_5fby_2',['group_by',['../classdb_1_1query__builder.html#a9b714426435e082c2f305b108944f5f4',1,'db::query_builder']]],
+  ['gt_3',['gt',['../namespacedb.html#ad60e15bf66175f0245def35aa3f9961f',1,'db::gt'],['../namespacedb.html#a672ef8ad848a0f2ad6e030f683c453aaa1bfad22f0925978f310a37440bfdff43',1,'db::gt']]],
+  ['gte_4',['gte',['../namespacedb.html#a47b53e999b7d2fafd5f5738de8496ee3',1,'db::gte'],['../namespacedb.html#a672ef8ad848a0f2ad6e030f683c453aaab37b2584364bc47a5fcadf2da504e0d3',1,'db::gte']]]
 ];

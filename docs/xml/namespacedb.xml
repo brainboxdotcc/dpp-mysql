@@ -1,28 +1,283 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.1" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
   <compounddef id="namespacedb" kind="namespace" language="C++">
     <compoundname>db</compoundname>
+    <innerclass refid="structdb_1_1fixed__string" prot="public">db::fixed_string</innerclass>
+    <innerclass refid="classdb_1_1query__builder" prot="public">db::query_builder</innerclass>
     <innerclass refid="structdb_1_1resultset" prot="public">db::resultset</innerclass>
-      <sectiondef kind="typedef">
-      <memberdef kind="typedef" id="namespacedb_1a9a28ec123a44c5f84d5957eb9f5ce96c" prot="public" static="no">
-        <type>std::map&lt; std::string, std::string &gt;</type>
-        <definition>using db::row = typedef std::map&lt;std::string, std::string&gt;</definition>
-        <argsstring></argsstring>
-        <name>row</name>
+    <innerclass refid="structdb_1_1row" prot="public">db::row</innerclass>
+    <innerclass refid="classdb_1_1union__builder" prot="public">db::union_builder</innerclass>
+    <innernamespace refid="namespacedb_1_1query__detail">db::query_detail</innernamespace>
+    <sectiondef kind="enum">
+      <memberdef kind="enum" id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>comparison</name>
+        <qualifiedname>db::comparison</qualifiedname>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaadf22f17124884fc51f1ac69d610096ac" prot="public">
+          <name>eq</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaad4f917633649a3c47c7ab917fa990146" prot="public">
+          <name>ne</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaad91af6958918af87d6a057c1cdf5b225" prot="public">
+          <name>lt</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaa099fc18a9d7ef617eeb705cdf7310b40" prot="public">
+          <name>lte</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaa1bfad22f0925978f310a37440bfdff43" prot="public">
+          <name>gt</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaab37b2584364bc47a5fcadf2da504e0d3" prot="public">
+          <name>gte</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaabe1ab1632e4285edc3733b142935c60b" prot="public">
+          <name>like</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaa19c7e60882da366edddb3f66e42e2d1d" prot="public">
+          <name>not_like</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aaa258d421c39d3941daff1d7d89a050709" prot="public">
+          <name>null_safe_eq</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
         <briefdescription>
-<para>Definition of a row in a result set. </para>
+<para>Supported binary SQL comparison operators. </para>
         </briefdescription>
         <detaileddescription>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="37" column="1" bodyfile="database.h" bodystart="37" bodyend="-1"/>
+        <location file="query_builder.h" line="94" column="1" bodyfile="query_builder.h" bodystart="94" bodyend="94"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacedb_1a04e8c4c6ec113d7a0c0fc8e09cb2736e" prot="public" static="no">
+      <memberdef kind="enum" id="namespacedb_1abba1905ceebee50a0b19908df49a22f1" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>direction</name>
+        <qualifiedname>db::direction</qualifiedname>
+        <enumvalue id="namespacedb_1abba1905ceebee50a0b19908df49a22f1a375a52cb87b22005816fe7a418ec6660" prot="public">
+          <name>asc</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1abba1905ceebee50a0b19908df49a22f1a1dee80c7d5ab2c1c90aa8d2f7dd47256" prot="public">
+          <name>desc</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>SQL ordering direction. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="109" column="1" bodyfile="query_builder.h" bodystart="109" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespacedb_1af10349308457d85fe9db8faf543d2233" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>join_type</name>
+        <qualifiedname>db::join_type</qualifiedname>
+        <enumvalue id="namespacedb_1af10349308457d85fe9db8faf543d2233aea97586b4aa0c141e4456912f3325f7f" prot="public">
+          <name>inner</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1af10349308457d85fe9db8faf543d2233a811882fecd5c7618d7099ebbd39ea254" prot="public">
+          <name>left</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1af10349308457d85fe9db8faf543d2233a7c4f29407893c334a6cb7a87bf045c0d" prot="public">
+          <name>right</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Supported SQL join types. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>CROSS JOIN has a different operand structure and is deliberately not represented here. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="120" column="1" bodyfile="query_builder.h" bodystart="120" bodyend="120"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>aggregate</name>
+        <qualifiedname>db::aggregate</qualifiedname>
+        <enumvalue id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55ae2942a04780e223b215eb8b663cf5353" prot="public">
+          <name>count</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55a1d623b89683f9ce4e074de1676d12416" prot="public">
+          <name>sum</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55ae322d423f075b0ab2daad27011d24909" prot="public">
+          <name>avg</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55ad8bd79cc131920d5de426f914d17405a" prot="public">
+          <name>min</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55a2ffe4e77325d9a7152f7086ea7aa5114" prot="public">
+          <name>max</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>SQL aggregate functions. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="129" column="1" bodyfile="query_builder.h" bodystart="129" bodyend="129"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>arithmetic</name>
+        <qualifiedname>db::arithmetic</qualifiedname>
+        <enumvalue id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8a34ec78fcc91ffb1e54cd85e4a0924332" prot="public">
+          <name>add</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8a97f415c180230ce76bafa74bc058ef5f" prot="public">
+          <name>subtract</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8a0fbe41b549bb236aabadebd7924379fd" prot="public">
+          <name>multiply</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8a95bd4d656164278daf3f83b7099a8529" prot="public">
+          <name>divide</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8a5dcb4a1ea5a35da52691d50c8313c333" prot="public">
+          <name>modulo</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Arithmetic operations on existing column values. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="134" column="1" bodyfile="query_builder.h" bodystart="134" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1d" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>logical</name>
+        <qualifiedname>db::logical</qualifiedname>
+        <enumvalue id="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1daa3c1d30ba2c088f00b27a3f104913a21" prot="public">
+          <name>conjunction</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1da0df45ab8d924494dcb19bf3567e0d336" prot="public">
+          <name>disjunction</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>Boolean connective between predicates. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="139" column="1" bodyfile="query_builder.h" bodystart="139" bodyend="139"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="typedef">
+      <memberdef kind="typedef" id="namespacedb_1a2dd20f6dd06d5ec81160e4c5044706f3" prot="public" static="no">
         <type>std::function&lt; void(const <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &amp;)&gt;</type>
-        <definition>using db::sql_query_callback = typedef std::function&lt;void(const resultset&amp;)&gt;</definition>
+        <definition>using db::sql_query_callback =  std::function&lt;void(const resultset&amp;)&gt;</definition>
         <argsstring></argsstring>
         <name>sql_query_callback</name>
+        <qualifiedname>db::sql_query_callback</qualifiedname>
         <briefdescription>
 <para>A callback which happens when an asynchronous SQL query is completed. </para>
         </briefdescription>
@@ -30,13 +285,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="141" column="1" bodyfile="database.h" bodystart="141" bodyend="-1"/>
+        <location file="database.h" line="168" column="1" bodyfile="database.h" bodystart="168" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacedb_1a5ab43b4eb6eb0a777ab4eaebec076f5f" prot="public" static="no">
+      <memberdef kind="typedef" id="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" prot="public" static="no">
         <type>std::variant&lt; float, std::string, uint64_t, int64_t, bool, int32_t, uint32_t, double &gt;</type>
-        <definition>using db::parameter_type = typedef std::variant&lt;float, std::string, uint64_t, int64_t, bool, int32_t, uint32_t, double&gt;</definition>
+        <definition>using db::parameter_type =  std::variant&lt;float, std::string, uint64_t, int64_t, bool, int32_t, uint32_t, double&gt;</definition>
         <argsstring></argsstring>
         <name>parameter_type</name>
+        <qualifiedname>db::parameter_type</qualifiedname>
         <briefdescription>
 <para>Possible parameter types for SQL parameters. </para>
         </briefdescription>
@@ -44,13 +300,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="146" column="1" bodyfile="database.h" bodystart="146" bodyend="-1"/>
+        <location file="database.h" line="173" column="1" bodyfile="database.h" bodystart="173" bodyend="-1"/>
       </memberdef>
-      <memberdef kind="typedef" id="namespacedb_1af7195db6c7dd62386e36f3d9ea0c24f8" prot="public" static="no">
-        <type>std::vector&lt; <ref refid="namespacedb_1a5ab43b4eb6eb0a777ab4eaebec076f5f" kindref="member">parameter_type</ref> &gt;</type>
-        <definition>using db::paramlist = typedef std::vector&lt;parameter_type&gt;</definition>
+      <memberdef kind="typedef" id="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" prot="public" static="no">
+        <type>std::vector&lt; <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref> &gt;</type>
+        <definition>using db::paramlist =  std::vector&lt;parameter_type&gt;</definition>
         <argsstring></argsstring>
         <name>paramlist</name>
+        <qualifiedname>db::paramlist</qualifiedname>
         <briefdescription>
 <para>A list of database query parameters. These will be translated into prepared statement arguments. </para>
         </briefdescription>
@@ -58,15 +315,228 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="152" column="1" bodyfile="database.h" bodystart="152" bodyend="-1"/>
+        <location file="database.h" line="179" column="1" bodyfile="database.h" bodystart="179" bodyend="-1"/>
       </memberdef>
-      </sectiondef>
-      <sectiondef kind="func">
+    </sectiondef>
+    <sectiondef kind="var">
+      <memberdef kind="variable" id="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::eq</definition>
+        <argsstring></argsstring>
+        <name>eq</name>
+        <qualifiedname>db::eq</qualifiedname>
+        <initializer>= comparison::eq</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="96" column="23" bodyfile="query_builder.h" bodystart="96" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1acf37806edfff22369f7690736a7beec6" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::ne</definition>
+        <argsstring></argsstring>
+        <name>ne</name>
+        <qualifiedname>db::ne</qualifiedname>
+        <initializer>= comparison::ne</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="97" column="23" bodyfile="query_builder.h" bodystart="97" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1a98ccbf589cde4e2dd38485488f1e49b8" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::lt</definition>
+        <argsstring></argsstring>
+        <name>lt</name>
+        <qualifiedname>db::lt</qualifiedname>
+        <initializer>= comparison::lt</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="98" column="23" bodyfile="query_builder.h" bodystart="98" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1a26e6a46a2dec30e50a9d4da5b0275347" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::lte</definition>
+        <argsstring></argsstring>
+        <name>lte</name>
+        <qualifiedname>db::lte</qualifiedname>
+        <initializer>= comparison::lte</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="99" column="23" bodyfile="query_builder.h" bodystart="99" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1ad60e15bf66175f0245def35aa3f9961f" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::gt</definition>
+        <argsstring></argsstring>
+        <name>gt</name>
+        <qualifiedname>db::gt</qualifiedname>
+        <initializer>= comparison::gt</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="100" column="23" bodyfile="query_builder.h" bodystart="100" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1a47b53e999b7d2fafd5f5738de8496ee3" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::gte</definition>
+        <argsstring></argsstring>
+        <name>gte</name>
+        <qualifiedname>db::gte</qualifiedname>
+        <initializer>= comparison::gte</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="101" column="23" bodyfile="query_builder.h" bodystart="101" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1afbba49733a570a9ad1ff9b2fd7e15321" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::like</definition>
+        <argsstring></argsstring>
+        <name>like</name>
+        <qualifiedname>db::like</qualifiedname>
+        <initializer>= comparison::like</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="102" column="23" bodyfile="query_builder.h" bodystart="102" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1aa6a5c068d336e4f8856c9a9ef4b1af81" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::not_like</definition>
+        <argsstring></argsstring>
+        <name>not_like</name>
+        <qualifiedname>db::not_like</qualifiedname>
+        <initializer>= comparison::not_like</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="103" column="23" bodyfile="query_builder.h" bodystart="103" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1afadb4dde99f9b7131283cbe50e8832a6" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::null_safe_eq</definition>
+        <argsstring></argsstring>
+        <name>null_safe_eq</name>
+        <qualifiedname>db::null_safe_eq</qualifiedname>
+        <initializer>= comparison::null_safe_eq</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="104" column="23" bodyfile="query_builder.h" bodystart="104" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1a1a0d75ba5d1e948adca0bd2d2c4ae332" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::asc</definition>
+        <argsstring></argsstring>
+        <name>asc</name>
+        <qualifiedname>db::asc</qualifiedname>
+        <initializer>= direction::asc</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="111" column="23" bodyfile="query_builder.h" bodystart="111" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1a78739b1e359593fd6a62fc30b35fb418" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::desc</definition>
+        <argsstring></argsstring>
+        <name>desc</name>
+        <qualifiedname>db::desc</qualifiedname>
+        <initializer>= direction::desc</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="112" column="23" bodyfile="query_builder.h" bodystart="112" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1aca6678beba9a6131a11161a2c3d70c4b" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::inner</definition>
+        <argsstring></argsstring>
+        <name>inner</name>
+        <qualifiedname>db::inner</qualifiedname>
+        <initializer>= join_type::inner</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="122" column="23" bodyfile="query_builder.h" bodystart="122" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1aa8ed6e96106b5a6c34cee1b1ec7ea6ae" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::left</definition>
+        <argsstring></argsstring>
+        <name>left</name>
+        <qualifiedname>db::left</qualifiedname>
+        <initializer>= join_type::left</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="123" column="23" bodyfile="query_builder.h" bodystart="123" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="namespacedb_1a592f0f9cebf7b5129ec3934eb5d71144" prot="public" static="no" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::right</definition>
+        <argsstring></argsstring>
+        <name>right</name>
+        <qualifiedname>db::right</qualifiedname>
+        <initializer>= join_type::right</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="124" column="23" bodyfile="query_builder.h" bodystart="124" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
       <memberdef kind="function" id="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void db::init</definition>
         <argsstring>(dpp::cluster &amp;bot)</argsstring>
         <name>init</name>
+        <qualifiedname>db::init</qualifiedname>
         <param>
           <type>dpp::cluster &amp;</type>
           <declname>bot</declname>
@@ -88,13 +558,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="159" column="6" declfile="database.h" declline="159" declcolumn="6"/>
+        <location file="database.h" line="186" column="6" declfile="database.h" declline="186" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1aa2f6e9e0eb590eaf8ae67fba44cf6689" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool db::connect</definition>
         <argsstring>(const std::string &amp;host, const std::string &amp;user, const std::string &amp;pass, const std::string &amp;db, int port=3306, const std::string &amp;socket=&quot;&quot;)</argsstring>
         <name>connect</name>
+        <qualifiedname>db::connect</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>host</declname>
@@ -182,13 +653,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="177" column="6" declfile="database.h" declline="177" declcolumn="6"/>
+        <location file="database.h" line="204" column="6" declfile="database.h" declline="204" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a4d0c7c86dc46a5ce6d6200248df5f9f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool db::close</definition>
         <argsstring>()</argsstring>
         <name>close</name>
+        <qualifiedname>db::close</qualifiedname>
         <briefdescription>
 <para>Disconnect from database and free query cache. </para>
         </briefdescription>
@@ -199,69 +671,24 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="184" column="6" declfile="database.h" declline="184" declcolumn="6"/>
-      </memberdef>
-      <memberdef kind="function" id="namespacedb_1a8e64d322c430542846327f26e9d00ff6" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structdb_1_1resultset" kindref="compound">resultset</ref></type>
-        <definition>resultset db::query</definition>
-        <argsstring>(const std::string &amp;format, const paramlist &amp;parameters={})</argsstring>
-        <name>query</name>
-        <param>
-          <type>const std::string &amp;</type>
-          <declname>format</declname>
-        </param>
-        <param>
-          <type>const <ref refid="namespacedb_1af7195db6c7dd62386e36f3d9ea0c24f8" kindref="member">paramlist</ref> &amp;</type>
-          <declname>parameters</declname>
-          <defval>{}</defval>
-        </param>
-        <briefdescription>
-<para>Run a mysql query, with automatic escaping of parameters to prevent SQL injection. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername>format</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Format string, where each parameter should be indicated by a ? symbol </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>parameters</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Parameters to prepare into the query in place of the ?&apos;s </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>result set</para>
-</simplesect>
-The parameters given should be a vector of strings. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
-<para>For example:</para>
-<para><programlisting filename=".cpp"><codeline><highlight class="normal"><ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query</ref>(</highlight><highlight class="stringliteral">&quot;UPDATE<sp/>foo<sp/>SET<sp/>bar<sp/>=<sp/>?<sp/>WHERE<sp/>id<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;baz&quot;</highlight><highlight class="normal">,<sp/>3<sp/>});</highlight></codeline>
-</programlisting> </para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="database.h" line="203" column="11" declfile="database.h" declline="203" declcolumn="11"/>
+        <location file="database.h" line="211" column="6" declfile="database.h" declline="211" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1aeb0f9df97c2f20440869770847ecde04" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
         <definition>void db::query_callback</definition>
         <argsstring>(const std::string &amp;format, const paramlist &amp;parameters, const sql_query_callback &amp;cb)</argsstring>
         <name>query_callback</name>
+        <qualifiedname>db::query_callback</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>format</declname>
         </param>
         <param>
-          <type>const <ref refid="namespacedb_1af7195db6c7dd62386e36f3d9ea0c24f8" kindref="member">paramlist</ref> &amp;</type>
+          <type>const <ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">paramlist</ref> &amp;</type>
           <declname>parameters</declname>
         </param>
         <param>
-          <type>const <ref refid="namespacedb_1a04e8c4c6ec113d7a0c0fc8e09cb2736e" kindref="member">sql_query_callback</ref> &amp;</type>
+          <type>const <ref refid="namespacedb_1a2dd20f6dd06d5ec81160e4c5044706f3" kindref="member">sql_query_callback</ref> &amp;</type>
           <declname>cb</declname>
         </param>
         <briefdescription>
@@ -293,31 +720,32 @@ The parameters given should be a vector of strings. You can instantiate this usi
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-The parameters given should be a vector of strings. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
+The parameters given are a vector of supported variant values. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
 <para><simplesect kind="note"><para>If you can you should use co_query instead to avoid callback hell. co_query uses this internally, wrapping it with dpp::async&lt;&gt;. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="221" column="6" declfile="database.h" declline="221" declcolumn="6"/>
+        <location file="database.h" line="229" column="6" declfile="database.h" declline="229" declcolumn="6"/>
       </memberdef>
-      <memberdef kind="function" id="namespacedb_1af873c3dbbe3724ee0e31953ade03f2bd" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
-        <definition>dpp::async&lt;resultset&gt; db::co_query</definition>
+        <definition>dpp::async&lt; resultset &gt; db::co_query</definition>
         <argsstring>(const std::string &amp;format, const paramlist &amp;parameters={})</argsstring>
         <name>co_query</name>
+        <qualifiedname>db::co_query</qualifiedname>
         <param>
           <type>const std::string &amp;</type>
           <declname>format</declname>
         </param>
         <param>
-          <type>const <ref refid="namespacedb_1af7195db6c7dd62386e36f3d9ea0c24f8" kindref="member">paramlist</ref> &amp;</type>
+          <type>const <ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">paramlist</ref> &amp;</type>
           <declname>parameters</declname>
           <defval>{}</defval>
         </param>
         <briefdescription>
-<para>Run a mysql query, with automatic escaping of parameters to prevent SQL injection. This is the coroutine asynchronous version of <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query</ref>. It will complete its dpp::async once the query has finished without blocking, by means of a separate thread. </para>
+<para>Run a mysql query, with automatic escaping of parameters to prevent SQL injection. It will complete its dpp::async once the query has finished without blocking, by means of a separate thread. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -339,118 +767,45 @@ The parameters given should be a vector of strings. You can instantiate this usi
 </parameterlist>
 <simplesect kind="return"><para>dpp::async which you can co_await to get the result set.</para>
 </simplesect>
-<simplesect kind="note"><para>It is the nature of asynchronous APIs like this that they cannot be atomic. Therefore do not combine transactions with asynchronous co_query. If you do, other queries may end up muddled into your transaction. This wrapper ensures the correct order of statements passed to co_query from the same origin thread, however statements from other threads, or statements via <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query()</ref> instead are not queued. Pick one interface, or the other!</para>
-</simplesect>
-The parameters given should be a vector of strings. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
+The parameters given are a vector of supported variant values. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
 <para>For example:</para>
-<para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/>co_await<sp/><ref refid="namespacedb_1af873c3dbbe3724ee0e31953ade03f2bd" kindref="member">db::co_query</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>bigtable<sp/>WHERE<sp/>bar<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;baz&quot;</highlight><highlight class="normal"><sp/>});</highlight></codeline>
+<para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>bigtable<sp/>WHERE<sp/>bar<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;baz&quot;</highlight><highlight class="normal"><sp/>});</highlight></codeline>
 </programlisting> </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="249" column="12" declfile="database.h" declline="249" declcolumn="12"/>
+        <location file="database.h" line="251" column="12" declfile="database.h" declline="251" declcolumn="12"/>
       </memberdef>
-      <memberdef kind="function" id="namespacedb_1a80cf41cd981806e9f418472a6d5e640b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type><ref refid="structdb_1_1resultset" kindref="compound">resultset</ref></type>
-        <definition>resultset db::query</definition>
-        <argsstring>(const std::string &amp;format, const paramlist &amp;parameters, double lifetime)</argsstring>
-        <name>query</name>
+      <memberdef kind="function" id="namespacedb_1a349dd665d284da946b5a739e9b9f6345" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>dpp::task&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::task&lt; resultset &gt; db::call_procedure</definition>
+        <argsstring>(std::string procedure, paramlist parameters={})</argsstring>
+        <name>call_procedure</name>
+        <qualifiedname>db::call_procedure</qualifiedname>
         <param>
-          <type>const std::string &amp;</type>
-          <declname>format</declname>
+          <type>std::string</type>
+          <declname>procedure</declname>
         </param>
         <param>
-          <type>const <ref refid="namespacedb_1af7195db6c7dd62386e36f3d9ea0c24f8" kindref="member">paramlist</ref> &amp;</type>
+          <type><ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">paramlist</ref></type>
           <declname>parameters</declname>
-        </param>
-        <param>
-          <type>double</type>
-          <declname>lifetime</declname>
+          <defval>{}</defval>
         </param>
         <briefdescription>
-<para>Run a mysql query, with automatic escaping of parameters to prevent SQL injection. </para>
         </briefdescription>
         <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
-<parameternamelist>
-<parametername>format</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Format string, where each parameter should be indicated by a ? symbol </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>parameters</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>Parameters to prepare into the query in place of the ?&apos;s </para>
-</parameterdescription>
-</parameteritem>
-<parameteritem>
-<parameternamelist>
-<parametername>lifetime</parametername>
-</parameternamelist>
-<parameterdescription>
-<para>How long to cache this query&apos;s resultset in memory for </para>
-</parameterdescription>
-</parameteritem>
-</parameterlist>
-<simplesect kind="return"><para>result set</para>
-</simplesect>
-<simplesect kind="note"><para>If the query is already cached in memory, the cached resultset will be returned instead of querying the database.</para>
-</simplesect>
-The parameters given should be a vector of strings. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required. </para>
+<para>Execute a stored procedure with bound arguments. </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="267" column="11" declfile="database.h" declline="267" declcolumn="11"/>
-      </memberdef>
-      <memberdef kind="function" id="namespacedb_1a20e993a57250f29c283e2215218c08ad" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>size_t</type>
-        <definition>size_t db::affected_rows</definition>
-        <argsstring>()</argsstring>
-        <name>affected_rows</name>
-        <briefdescription>
-<para>Returns number of affected rows from an UPDATE, INSERT, DELETE. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><simplesect kind="note"><para>This value is by any <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query()</ref> call. Take a copy! </para>
-</simplesect>
-<simplesect kind="return"><para>size_t Number of affected rows </para>
-</simplesect>
-<xrefsect id="deprecated_1_deprecated000001"><xreftitle>Deprecated</xreftitle><xrefdescription><para>This is not coroutine-safe and you should use <ref refid="structdb_1_1resultset_1a389e90d46194b5d1bc34ea7f878f75cc" kindref="member">resultset::affected_rows</ref> instead </para>
-</xrefdescription></xrefsect></para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="database.h" line="276" column="9" declfile="database.h" declline="276" declcolumn="9"/>
-      </memberdef>
-      <memberdef kind="function" id="namespacedb_1ad9b1577c4b3310854fcfbbbd92e70c0b" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>const std::string &amp;</type>
-        <definition>const std::string&amp; db::error</definition>
-        <argsstring>()</argsstring>
-        <name>error</name>
-        <briefdescription>
-<para>Returns the last error string. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><simplesect kind="note"><para>This value is by any <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query()</ref> call. Take a copy! </para>
-</simplesect>
-<simplesect kind="return"><para>const std::string&amp; Error mesage </para>
-</simplesect>
-<xrefsect id="deprecated_1_deprecated000002"><xreftitle>Deprecated</xreftitle><xrefdescription><para>This is not coroutine-safe and you should use <ref refid="structdb_1_1resultset_1ad28608b9530c9de5cb0b9f1b87a7e785" kindref="member">resultset::error</ref> instead </para>
-</xrefdescription></xrefsect></para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="database.h" line="285" column="20" declfile="database.h" declline="285" declcolumn="20"/>
+        <location file="database.h" line="254" column="11" declfile="database.h" declline="254" declcolumn="11"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1adda338dba46c43746e4a2e335e23123c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t db::cache_size</definition>
         <argsstring>()</argsstring>
         <name>cache_size</name>
+        <qualifiedname>db::cache_size</qualifiedname>
         <briefdescription>
 <para>Returns the size of the query cache. </para>
         </briefdescription>
@@ -462,13 +817,14 @@ The parameters given should be a vector of strings. You can instantiate this usi
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="296" column="8" declfile="database.h" declline="296" declcolumn="8"/>
+        <location file="database.h" line="266" column="8" declfile="database.h" declline="266" declcolumn="8"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a211fc5ec27542766439426c02a051cc0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>size_t</type>
         <definition>size_t db::query_count</definition>
         <argsstring>()</argsstring>
         <name>query_count</name>
+        <qualifiedname>db::query_count</qualifiedname>
         <briefdescription>
 <para>Returns total number of queries executed since connection was established. </para>
         </briefdescription>
@@ -479,91 +835,136 @@ The parameters given should be a vector of strings. You can instantiate this usi
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="303" column="8" declfile="database.h" declline="303" declcolumn="8"/>
+        <location file="database.h" line="273" column="8" declfile="database.h" declline="273" declcolumn="8"/>
       </memberdef>
-      <memberdef kind="function" id="namespacedb_1a2b4f92b15fde6491a19818b96b0d79d9" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>void</type>
-        <definition>void db::transaction</definition>
-        <argsstring>(std::function&lt; bool()&gt; closure, sql_query_callback callback={})</argsstring>
-        <name>transaction</name>
+      <memberdef kind="function" id="namespacedb_1a45ba49e56b14e68a76a046bf01720069" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>std::size_t</type>
+            <declname>A</declname>
+            <defname>A</defname>
+          </param>
+          <param>
+            <type>std::size_t</type>
+            <declname>B</declname>
+            <defname>B</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::operator+</definition>
+        <argsstring>(const fixed_string&lt; A &gt; &amp;lhs, const fixed_string&lt; B &gt; &amp;rhs)</argsstring>
+        <name>operator+</name>
+        <qualifiedname>db::operator+</qualifiedname>
         <param>
-          <type>std::function&lt; bool()&gt;</type>
-          <declname>closure</declname>
+          <type>const <ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref>&lt; A &gt; &amp;</type>
+          <declname>lhs</declname>
         </param>
         <param>
-          <type><ref refid="namespacedb_1a04e8c4c6ec113d7a0c0fc8e09cb2736e" kindref="member">sql_query_callback</ref></type>
-          <declname>callback</declname>
-          <defval>{}</defval>
+          <type>const <ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref>&lt; B &gt; &amp;</type>
+          <declname>rhs</declname>
         </param>
         <briefdescription>
-<para>Start an SQL transaction. SQL transactions are atomic in nature, ALL other queries will be forced to wait. The transaction will be inserted into the queue to run as one atomic operation, meaning that <ref refid="namespacedb_1af873c3dbbe3724ee0e31953ade03f2bd" kindref="member">db::co_query</ref> cannot disrupt it or insert queries in the middle of it, and <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query</ref> function calls that are not within the closure will be forced to wait. </para>
+<para>Concatenate two compile-time strings. </para>
         </briefdescription>
         <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="77" column="16" bodyfile="query_builder.h" bodystart="77" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1a3d047dafa614dd7c9127468d4421c156" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Table</declname>
+            <defname>Table</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::table</definition>
+        <argsstring>()</argsstring>
+        <name>table</name>
+        <qualifiedname>db::table</qualifiedname>
+        <briefdescription>
+<para>Begin constructing a query against a named table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Table is a compile-time identifier, not a runtime SQL string.</para>
+<para>Example:</para>
+<para>auto rs = co_await <ref refid="namespacedb_1a3d047dafa614dd7c9127468d4421c156" kindref="member">db::table</ref>&lt;&quot;players&quot;&gt;() .where&lt;&quot;id&quot;&gt;(player_id) .get(); </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1783" column="7" bodyfile="query_builder.h" bodystart="1783" bodyend="1787"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1af06dad7bc1fa477b7062150200f65d0a" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>fixed_string</type>
+            <declname>Procedure</declname>
+            <defname>Procedure</defname>
+          </param>
+          <param>
+            <type>typename...</type>
+            <declname>Args</declname>
+            <defname>Args</defname>
+          </param>
+        </templateparamlist>
+        <type>dpp::task&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::task&lt; resultset &gt; db::call</definition>
+        <argsstring>(Args &amp;&amp;... args)</argsstring>
+        <name>call</name>
+        <qualifiedname>db::call</qualifiedname>
+        <param>
+          <type>Args &amp;&amp;...</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+<para>Execute a named stored procedure asynchronously. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The procedure name is validated at compile time. Arguments are normalised into the existing <ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">db::paramlist</ref> using the same conversion rules as the query builder.</para>
+<para>Execution is delegated directly to <ref refid="namespacedb_1a349dd665d284da946b5a739e9b9f6345" kindref="member">db::call_procedure()</ref>. No SQL generation or additional database abstraction is required.</para>
+<para><parameterlist kind="templateparam"><parameteritem>
 <parameternamelist>
-<parametername>closure</parametername>
+<parametername>Procedure</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The transactional code to execute. </para>
+<para>Compile-time stored procedure name </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
 <parameternamelist>
-<parametername>callback</parametername>
+<parametername>Args</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Callback to call when the transaction completes</para>
+<para>Types of the procedure arguments </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="note"><para>The closure should only ever execute queries using <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query()</ref>, it should NOT use async queries/co_query() as these cannot be executed atomically. Returning false from the closure, or throwing any exception at all will roll back the transaction, else it will be committed when the closure ends. </para>
-</simplesect>
-<simplesect kind="warning"><para>The coroutine will execute asynchronously in a different thread. You should use the callback to be notified when it completes. The resultset passed as the parameter will be empty. </para>
-</simplesect>
-</para>
-        </detaileddescription>
-        <inbodydescription>
-        </inbodydescription>
-        <location file="database.h" line="326" column="6" declfile="database.h" declline="326" declcolumn="6"/>
-      </memberdef>
-      <memberdef kind="function" id="namespacedb_1a7cba5870abb1d49fe0f9fe17dd8ef15f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
-        <definition>dpp::async&lt;resultset&gt; db::co_transaction</definition>
-        <argsstring>(std::function&lt; bool()&gt; closure)</argsstring>
-        <name>co_transaction</name>
-        <param>
-          <type>std::function&lt; bool()&gt;</type>
-          <declname>closure</declname>
-        </param>
-        <briefdescription>
-<para>Start an SQL transaction in a coroutine that can be awaited. SQL transactions are atomic in nature, ALL other queries will be forced to wait. The transaction will be inserted into the queue to run as one atomic operation, meaning that <ref refid="namespacedb_1af873c3dbbe3724ee0e31953ade03f2bd" kindref="member">db::co_query</ref> cannot disrupt it or insert queries in the middle of it, and <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query</ref> function calls that are not within the closure will be forced to wait. </para>
-        </briefdescription>
-        <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
+<parameterlist kind="param"><parameteritem>
 <parameternamelist>
-<parametername>closure</parametername>
+<parametername>args</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>The transactional code to execute. </para>
+<para>Arguments in stored procedure parameter order </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>Awaitable, returns an empty resultset on completion of transaction</para>
-</simplesect>
-<simplesect kind="note"><para>The closure should only ever execute queries using <ref refid="namespacedb_1a8e64d322c430542846327f26e9d00ff6" kindref="member">db::query()</ref>, it should NOT use async queries/co_query() as these cannot be executed atomically. Returning false from the closure, or throwing any exception at all will roll back the transaction, else it will be committed when the closure ends. </para>
+<simplesect kind="return"><para>Existing asynchronous database resultset </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="347" column="12" declfile="database.h" declline="347" declcolumn="12"/>
+        <location file="query_builder.h" line="1806" column="12" bodyfile="query_builder.h" bodystart="1806" bodyend="1810"/>
       </memberdef>
-      </sectiondef>
+    </sectiondef>
     <briefdescription>
 <para>Database abstraction layer Abstracts mysql C connector, supporting prepared statements and caching. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="database.h" line="32" column="1"/>
+    <location file="database.h" line="34" column="1"/>
   </compounddef>
 </doxygen>

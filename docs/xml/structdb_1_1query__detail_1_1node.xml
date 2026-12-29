@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="structdb_1_1query__detail_1_1node" kind="struct" language="C++" prot="public">
+    <compoundname>db::query_detail::node</compoundname>
+    <includes local="no">query_builder.h</includes>
+    <templateparamlist>
+      <param>
+        <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+        <declname>Kind</declname>
+        <defname>Kind</defname>
+      </param>
+      <param>
+        <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+        <declname>SQL</declname>
+        <defname>SQL</defname>
+      </param>
+      <param>
+        <type>std::size_t</type>
+        <declname>N</declname>
+        <defname>N</defname>
+        <defval>0</defval>
+      </param>
+      <param>
+        <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+        <declname>Column</declname>
+        <defname>Column</defname>
+        <defval>&quot;&quot;</defval>
+      </param>
+      <param>
+        <type><ref refid="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1d" kindref="member">logical</ref></type>
+        <declname>Logic</declname>
+        <defname>Logic</defname>
+        <defval><ref refid="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1daa3c1d30ba2c088f00b27a3f104913a21" kindref="member">logical::conjunction</ref></defval>
+      </param>
+      <param>
+        <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+        <declname>InsertValue</declname>
+        <defname>InsertValue</defname>
+        <defval>&quot;?&quot;</defval>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1ae9e4e85c210b310e625780b209c7b50a" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::kind</definition>
+        <argsstring></argsstring>
+        <name>kind</name>
+        <qualifiedname>db::query_detail::node::kind</qualifiedname>
+        <initializer>= Kind</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="472" column="23" bodyfile="query_builder.h" bodystart="472" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a1f4f7f73be5705f93f711b514b8ae3c0" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::sql</definition>
+        <argsstring></argsstring>
+        <name>sql</name>
+        <qualifiedname>db::query_detail::node::sql</qualifiedname>
+        <initializer>= SQL</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="473" column="23" bodyfile="query_builder.h" bodystart="473" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a6aea7ffcf0d31bf0404bb9ac19e0edbb" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::column</definition>
+        <argsstring></argsstring>
+        <name>column</name>
+        <qualifiedname>db::query_detail::node::column</qualifiedname>
+        <initializer>= Column</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="474" column="23" bodyfile="query_builder.h" bodystart="474" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a6347f01e47ffe6253d5ec8099ae43aa9" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::logic</definition>
+        <argsstring></argsstring>
+        <name>logic</name>
+        <qualifiedname>db::query_detail::node::logic</qualifiedname>
+        <initializer>= Logic</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="475" column="23" bodyfile="query_builder.h" bodystart="475" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a27554ff2a034130b73710ae68e50fb02" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>auto</type>
+        <definition>auto db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::insert_value</definition>
+        <argsstring></argsstring>
+        <name>insert_value</name>
+        <qualifiedname>db::query_detail::node::insert_value</qualifiedname>
+        <initializer>= InsertValue</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="476" column="23" bodyfile="query_builder.h" bodystart="476" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a6fd87af2d7d89b77e90cd8fed43509b7" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::parameter_count</definition>
+        <argsstring></argsstring>
+        <name>parameter_count</name>
+        <qualifiedname>db::query_detail::node::parameter_count</qualifiedname>
+        <initializer>= N</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="477" column="30" bodyfile="query_builder.h" bodystart="477" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a3a70036bef3960a86347f35ad2e903c7" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::dynamic</definition>
+        <argsstring></argsstring>
+        <name>dynamic</name>
+        <qualifiedname>db::query_detail::node::dynamic</qualifiedname>
+        <initializer>= false</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="478" column="23" bodyfile="query_builder.h" bodystart="478" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a93417c20e16c96d5e52db781f4c58128" prot="public" static="no" mutable="no">
+        <type>std::array&lt; <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref>, N &gt;</type>
+        <definition>std::array&lt;parameter_type, N&gt; db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;::values</definition>
+        <argsstring></argsstring>
+        <name>values</name>
+        <qualifiedname>db::query_detail::node::values</qualifiedname>
+        <initializer>{}</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="480" column="12" bodyfile="query_builder.h" bodystart="480" bodyend="480"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>A compile-time SQL fragment with runtime parameters. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Each node knows its SQL text, category, parameter count, optional column identity and boolean connective.</para>
+<para>Only the parameter values occupy runtime instance storage. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="8">
+        <label>T</label>
+      </node>
+      <node id="1">
+        <label>db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;</label>
+        <link refid="structdb_1_1query__detail_1_1node"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>column</edgelabel>
+          <edgelabel>insert_value</edgelabel>
+          <edgelabel>kind</edgelabel>
+          <edgelabel>logic</edgelabel>
+          <edgelabel>sql</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>parameter_count</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>dynamic</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>values</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>parameter_type</label>
+      </node>
+      <node id="2">
+        <label>static constexpr auto</label>
+      </node>
+      <node id="4">
+        <label>static constexpr bool</label>
+      </node>
+      <node id="3">
+        <label>size_t</label>
+      </node>
+      <node id="7">
+        <label>std::array&lt; T &gt;</label>
+        <childnode refid="8" relation="usage">
+          <edgelabel>elements</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>std::array&lt; parameter_type, 0 &gt;</label>
+        <childnode refid="6" relation="usage">
+          <edgelabel>elements</edgelabel>
+        </childnode>
+        <childnode refid="7" relation="template-instance">
+          <edgelabel>&lt; parameter_type, 0 &gt;</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="query_builder.h" line="471" column="1" bodyfile="query_builder.h" bodystart="471" bodyend="481"/>
+    <listofallmembers>
+      <member refid="structdb_1_1query__detail_1_1node_1a6aea7ffcf0d31bf0404bb9ac19e0edbb" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>column</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1a3a70036bef3960a86347f35ad2e903c7" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>dynamic</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1a27554ff2a034130b73710ae68e50fb02" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>insert_value</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1ae9e4e85c210b310e625780b209c7b50a" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>kind</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1a6347f01e47ffe6253d5ec8099ae43aa9" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>logic</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1a6fd87af2d7d89b77e90cd8fed43509b7" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>parameter_count</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1a1f4f7f73be5705f93f711b514b8ae3c0" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>sql</name></member>
+      <member refid="structdb_1_1query__detail_1_1node_1a93417c20e16c96d5e52db781f4c58128" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>values</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

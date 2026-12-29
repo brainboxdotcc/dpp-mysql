@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="query__builder_8h" kind="file" language="C++">
+    <compoundname>query_builder.h</compoundname>
+    <includes refid="database_8h" local="yes">database.h</includes>
+    <includes local="no">array</includes>
+    <includes local="no">concepts</includes>
+    <includes local="no">cstddef</includes>
+    <includes local="no">cstdint</includes>
+    <includes local="no">limits</includes>
+    <includes local="no">string</includes>
+    <includes local="no">string_view</includes>
+    <includes local="no">tuple</includes>
+    <includes local="no">type_traits</includes>
+    <includes local="no">utility</includes>
+    <includes local="no">vector</includes>
+    <includes local="no">stdexcept</includes>
+    <incdepgraph>
+      <node id="2">
+        <label>database.h</label>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>query_builder.h</label>
+        <link refid="query__builder_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="19" relation="include">
+        </childnode>
+      </node>
+      <node id="11">
+        <label>array</label>
+      </node>
+      <node id="12">
+        <label>concepts</label>
+      </node>
+      <node id="13">
+        <label>cstddef</label>
+      </node>
+      <node id="14">
+        <label>cstdint</label>
+      </node>
+      <node id="8">
+        <label>cstdlib</label>
+      </node>
+      <node id="10">
+        <label>dpp/dpp.h</label>
+      </node>
+      <node id="7">
+        <label>functional</label>
+      </node>
+      <node id="15">
+        <label>limits</label>
+      </node>
+      <node id="4">
+        <label>map</label>
+      </node>
+      <node id="19">
+        <label>stdexcept</label>
+      </node>
+      <node id="5">
+        <label>string</label>
+      </node>
+      <node id="16">
+        <label>string_view</label>
+      </node>
+      <node id="17">
+        <label>tuple</label>
+      </node>
+      <node id="9">
+        <label>type_traits</label>
+      </node>
+      <node id="18">
+        <label>utility</label>
+      </node>
+      <node id="6">
+        <label>variant</label>
+      </node>
+      <node id="3">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="structdb_1_1fixed__string" prot="public">db::fixed_string</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1node" prot="public">db::query_detail::node</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1dynamic__in__node" prot="public">db::query_detail::dynamic_in_node</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4" prot="public">db::query_detail::renderer&lt; Kind, Separator, First &gt;</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4" prot="public">db::query_detail::renderer&lt; Kind, Separator, First, Head, Tail... &gt;</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4" prot="public">db::query_detail::insert_renderer&lt; Columns, First &gt;</innerclass>
+    <innerclass refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_00_01_head_00_01_tail_8_8_8_01_4" prot="public">db::query_detail::insert_renderer&lt; Columns, First, Head, Tail... &gt;</innerclass>
+    <innerclass refid="classdb_1_1union__builder" prot="public">db::union_builder</innerclass>
+    <innerclass refid="classdb_1_1query__builder" prot="public">db::query_builder</innerclass>
+    <innerclass refid="structdb_1_1query__builder_1_1dynamic__parameters" prot="private">db::query_builder::dynamic_parameters</innerclass>
+    <innernamespace refid="namespacedb">db</innernamespace>
+    <innernamespace refid="namespacedb_1_1query__detail">db::query_detail</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="query_builder.h"/>
+  </compounddef>
+</doxygen>

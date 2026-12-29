@@ -1,0 +1,4 @@
+var structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4 =
+[
+    [ "render", "structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4.html#aeca62212fce7b4a198cd2c4643425848", null ]
+];

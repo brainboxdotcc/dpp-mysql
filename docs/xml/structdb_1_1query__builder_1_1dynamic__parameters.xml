@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="structdb_1_1query__builder_1_1dynamic__parameters" kind="struct" language="C++" prot="private">
+    <compoundname>db::query_builder::dynamic_parameters</compoundname>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="structdb_1_1query__builder_1_1dynamic__parameters_1a4587a9f7e920ba878b829b9b952de0a1" prot="public" static="no" mutable="no">
+        <type><ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">paramlist</ref></type>
+        <definition>paramlist db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::dynamic_parameters::values</definition>
+        <argsstring></argsstring>
+        <name>values</name>
+        <qualifiedname>db::query_builder::dynamic_parameters::values</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="848" column="11" bodyfile="query_builder.h" bodystart="848" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="structdb_1_1query__builder_1_1dynamic__parameters_1a5834aaa97c12b739de34cf7dccd5d2d0" prot="public" static="no" mutable="no">
+        <type>std::vector&lt; std::size_t &gt;</type>
+        <definition>std::vector&lt;std::size_t&gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::dynamic_parameters::list_sizes</definition>
+        <argsstring></argsstring>
+        <name>list_sizes</name>
+        <qualifiedname>db::query_builder::dynamic_parameters::list_sizes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="849" column="13" bodyfile="query_builder.h" bodystart="849" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="4">
+        <label>T</label>
+      </node>
+      <node id="1">
+        <label>db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::dynamic_parameters</label>
+        <childnode refid="2" relation="usage">
+          <edgelabel>values</edgelabel>
+        </childnode>
+        <childnode refid="5" relation="usage">
+          <edgelabel>list_sizes</edgelabel>
+        </childnode>
+      </node>
+      <node id="6">
+        <label>size_t</label>
+      </node>
+      <node id="3">
+        <label>std::vector&lt; T &gt;</label>
+        <childnode refid="4" relation="usage">
+          <edgelabel>elements</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>std::vector&lt; parameter_type &gt;</label>
+        <childnode refid="3" relation="template-instance">
+          <edgelabel>&lt; parameter_type &gt;</edgelabel>
+        </childnode>
+      </node>
+      <node id="5">
+        <label>std::vector&lt; std::size_t &gt;</label>
+        <childnode refid="6" relation="usage">
+          <edgelabel>elements</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="template-instance">
+          <edgelabel>&lt; std::size_t &gt;</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="query_builder.h" line="847" column="1" bodyfile="query_builder.h" bodystart="847" bodyend="850"/>
+    <listofallmembers>
+      <member refid="structdb_1_1query__builder_1_1dynamic__parameters_1a5834aaa97c12b739de34cf7dccd5d2d0" prot="public" virt="non-virtual"><scope>db::query_builder::dynamic_parameters</scope><name>list_sizes</name></member>
+      <member refid="structdb_1_1query__builder_1_1dynamic__parameters_1a4587a9f7e920ba878b829b9b952de0a1" prot="public" virt="non-virtual"><scope>db::query_builder::dynamic_parameters</scope><name>values</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

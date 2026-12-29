@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['size_30',['size',['../structdb_1_1resultset.html#a059b07133dfb34008790a954666d3d35',1,'db::resultset']]],
-  ['sql_5fquery_5fcallback_31',['sql_query_callback',['../namespacedb.html#a04e8c4c6ec113d7a0c0fc8e09cb2736e',1,'db']]]
+  ['kind_0',['kind',['../structdb_1_1query__detail_1_1node.html#ae9e4e85c210b310e625780b209c7b50a',1,'db::query_detail::node::kind'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a6705d3961f4c5f702e20d08fdf930690',1,'db::query_detail::dynamic_in_node::kind']]]
 ];

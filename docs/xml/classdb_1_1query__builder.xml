@@ -1,0 +1,2343 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
+  <compounddef id="classdb_1_1query__builder" kind="class" language="C++" prot="public">
+    <compoundname>db::query_builder</compoundname>
+    <includes local="no">query_builder.h</includes>
+    <innerclass refid="structdb_1_1query__builder_1_1dynamic__parameters" prot="private">db::query_builder::dynamic_parameters</innerclass>
+    <templateparamlist>
+      <param>
+        <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+        <declname>Table</declname>
+        <defname>Table</defname>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>Distinct</declname>
+        <defname>Distinct</defname>
+        <defval>false</defval>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>AllowAll</declname>
+        <defname>AllowAll</defname>
+        <defval>false</defval>
+      </param>
+      <param>
+        <type>bool</type>
+        <declname>Duplicate</declname>
+        <defname>Duplicate</defname>
+        <defval>false</defval>
+      </param>
+      <param>
+        <type>typename...</type>
+        <declname>Nodes</declname>
+        <defname>Nodes</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-type">
+      <memberdef kind="typedef" id="classdb_1_1query__builder_1ad209b93747afecc03fa9a4fdc5b42de6" prot="private" static="no">
+        <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">query_detail::clause</ref></type>
+        <definition>using db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::clause =  query_detail::clause</definition>
+        <argsstring></argsstring>
+        <name>clause</name>
+        <qualifiedname>db::query_builder::clause</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="772" column="1" bodyfile="query_builder.h" bodystart="772" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="classdb_1_1query__builder_1a8bb323d0668932d15e394010acd51134" prot="public" static="no">
+        <type>void</type>
+        <definition>using db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::query_builder_tag =  void</definition>
+        <argsstring></argsstring>
+        <name>query_builder_tag</name>
+        <qualifiedname>db::query_builder::query_builder_tag</qualifiedname>
+        <briefdescription>
+<para>Marker used to identify composable query builders. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="966" column="1" bodyfile="query_builder.h" bodystart="966" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="friend">
+      <memberdef kind="friend" id="classdb_1_1query__builder_1a4b95950fb1247f711fb6d40b3728f600" prot="private" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+          </param>
+          <param>
+            <type>bool</type>
+          </param>
+          <param>
+            <type>bool</type>
+          </param>
+          <param>
+            <type>bool</type>
+          </param>
+          <param>
+            <type>typename...</type>
+          </param>
+        </templateparamlist>
+        <type>class</type>
+        <definition>friend class query_builder</definition>
+        <argsstring></argsstring>
+        <name>query_builder</name>
+        <qualifiedname>db::query_builder::query_builder</qualifiedname>
+        <param>
+          <type><ref refid="classdb_1_1query__builder" kindref="compound">query_builder</ref></type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="775" column="14" bodyfile="query_builder.h" bodystart="775" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classdb_1_1query__builder_1a3fc5351c4f6f4840cbf405bf6c754652" prot="private" static="no" mutable="no">
+        <type>std::tuple&lt; Nodes... &gt;</type>
+        <definition>std::tuple&lt;Nodes...&gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::nodes</definition>
+        <argsstring></argsstring>
+        <name>nodes</name>
+        <qualifiedname>db::query_builder::nodes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="777" column="12" bodyfile="query_builder.h" bodystart="777" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classdb_1_1query__builder_1a01fbe2dd50addd343a9ff3718f32e2bd" prot="private" static="yes" constexpr="yes" mutable="no">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+        </templateparamlist>
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::count</definition>
+        <argsstring></argsstring>
+        <name>count</name>
+        <qualifiedname>db::query_builder::count</qualifiedname>
+        <initializer>= <ref refid="namespacedb_1_1query__detail_1ac0153e0ba31f8fec1ace1e6eee36f6c3" kindref="member">query_detail::count_nodes</ref>&lt;Kind, Nodes...&gt;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="780" column="30" bodyfile="query_builder.h" bodystart="780" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1query__builder_1ada837abd189dfab6264a79f2b9690856" prot="private" static="yes" constexpr="yes" mutable="no">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+        </templateparamlist>
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::params</definition>
+        <argsstring></argsstring>
+        <name>params</name>
+        <qualifiedname>db::query_builder::params</qualifiedname>
+        <initializer>= <ref refid="namespacedb_1_1query__detail_1ac694bda341a4e7f57c4f677042a1c92a" kindref="member">query_detail::count_parameters</ref>&lt;Kind, Nodes...&gt;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="783" column="30" bodyfile="query_builder.h" bodystart="783" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1query__builder_1a0cc68e199c57b1fd09f7fb6a69e815ec" prot="private" static="yes" constexpr="yes" mutable="no">
+        <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+        <definition>clause db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::assignment_kind</definition>
+        <argsstring></argsstring>
+        <name>assignment_kind</name>
+        <qualifiedname>db::query_builder::assignment_kind</qualifiedname>
+        <initializer>= Duplicate ? clause::duplicate_assignment : clause::assignment</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="785" column="25" bodyfile="query_builder.h" bodystart="785" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-attrib">
+      <memberdef kind="variable" id="classdb_1_1query__builder_1a1580255a0d5cf6788269aa01d89d3a3d" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::parameter_count</definition>
+        <argsstring></argsstring>
+        <name>parameter_count</name>
+        <qualifiedname>db::query_builder::parameter_count</qualifiedname>
+        <initializer>= (std::size_t{0} + ... + Nodes::parameter_count)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="968" column="30" bodyfile="query_builder.h" bodystart="968" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1query__builder_1a09c889875531d1394d762a42ff48020d" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::has_dynamic_parameters</definition>
+        <argsstring></argsstring>
+        <name>has_dynamic_parameters</name>
+        <qualifiedname>db::query_builder::has_dynamic_parameters</qualifiedname>
+        <initializer>= (false || ... || Nodes::dynamic)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="970" column="23" bodyfile="query_builder.h" bodystart="970" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1query__builder_1abb7df836b657c132bbdc91a4e014909f" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>std::size_t</type>
+        <definition>std::size_t db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::projection_count</definition>
+        <argsstring></argsstring>
+        <name>projection_count</name>
+        <qualifiedname>db::query_builder::projection_count</qualifiedname>
+        <initializer>= <ref refid="namespacedb_1aed6961522baa5b962ad8e14d696e0d55ae2942a04780e223b215eb8b663cf5353" kindref="member">count</ref>&lt;clause::projection&gt;</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="972" column="30" bodyfile="query_builder.h" bodystart="972" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classdb_1_1query__builder_1a4b418f4ca0403a80aa6eb23e22e3242f" prot="public" static="yes" constexpr="yes" mutable="no">
+        <type>bool</type>
+        <definition>bool db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::has_wildcard_projection</definition>
+        <argsstring></argsstring>
+        <name>has_wildcard_projection</name>
+        <qualifiedname>db::query_builder::has_wildcard_projection</qualifiedname>
+        <initializer>= <ref refid="classdb_1_1query__builder_1abb7df836b657c132bbdc91a4e014909f" kindref="member">projection_count</ref> == 0 ||
+		(false || ... || (Nodes::kind == clause::projection &amp;&amp; (Nodes::sql.view() == &quot;*&quot; || Nodes::sql.view().ends_with(&quot;.*&quot;))))</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="973" column="23" bodyfile="query_builder.h" bodystart="973" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classdb_1_1query__builder_1a57f371cb447195bf9aec96357ec982aa" prot="private" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Node</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::append</definition>
+        <argsstring>(Node &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>append</name>
+        <qualifiedname>db::query_builder::append</qualifiedname>
+        <param>
+          <type>Node &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Append a node and return the next builder type. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="791" column="6" bodyfile="query_builder.h" bodystart="791" bodyend="795"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a8dc699fc2e263d8d09b01a1f1afbaab3" prot="private" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type>std::size_t</type>
+            <declname>N</declname>
+            <defname>N</defname>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::collect_clause</definition>
+        <argsstring>(std::array&lt; parameter_type, N &gt; &amp;result, std::size_t &amp;pos) const</argsstring>
+        <name>collect_clause</name>
+        <qualifiedname>db::query_builder::collect_clause</qualifiedname>
+        <param>
+          <type>std::array&lt; <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref>, N &gt; &amp;</type>
+          <declname>result</declname>
+        </param>
+        <param>
+          <type>std::size_t &amp;</type>
+          <declname>pos</declname>
+        </param>
+        <briefdescription>
+<para>Collect a clause&apos;s parameters in SQL emission order. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="813" column="6" bodyfile="query_builder.h" bodystart="813" bodyend="826"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab9cb4d6418dcd3fbb1e56754ea15aa62" prot="private" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>clause...</type>
+            <declname>Kinds</declname>
+            <defname>Kinds</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::collect</definition>
+        <argsstring>() const</argsstring>
+        <name>collect</name>
+        <qualifiedname>db::query_builder::collect</qualifiedname>
+        <briefdescription>
+<para>Materialise parameters in canonical SQL clause order. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This is deliberately independent of the order in which the caller invoked the fluent builder methods. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="835" column="6" bodyfile="query_builder.h" bodystart="835" bodyend="845"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a2a361127d80c0c95582671f7110751e0" prot="private" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+        </templateparamlist>
+        <type>void</type>
+        <definition>void db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::collect_dynamic_clause</definition>
+        <argsstring>(dynamic_parameters &amp;result) const</argsstring>
+        <name>collect_dynamic_clause</name>
+        <qualifiedname>db::query_builder::collect_dynamic_clause</qualifiedname>
+        <param>
+          <type>dynamic_parameters &amp;</type>
+          <declname>result</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="853" column="6" bodyfile="query_builder.h" bodystart="853" bodyend="866"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a00e89fde95d89450e26d1cdc4d66fb71" prot="private" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>clause...</type>
+            <declname>Kinds</declname>
+            <defname>Kinds</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::collect_dynamic</definition>
+        <argsstring>() const</argsstring>
+        <name>collect_dynamic</name>
+        <qualifiedname>db::query_builder::collect_dynamic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="869" column="6" bodyfile="query_builder.h" bodystart="869" bodyend="873"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a8de8160a2639d7c92991d789931947d9" prot="private" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>SQL</declname>
+            <defname>SQL</defname>
+          </param>
+          <param>
+            <type>clause...</type>
+            <declname>Kinds</declname>
+            <defname>Kinds</defname>
+          </param>
+        </templateparamlist>
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::execute_dynamic</definition>
+        <argsstring>() const</argsstring>
+        <name>execute_dynamic</name>
+        <qualifiedname>db::query_builder::execute_dynamic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="876" column="12" bodyfile="query_builder.h" bodystart="876" bodyend="879"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a7038f582e40b2d98c5213a7ea51b8b80" prot="private" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1d" kindref="member">logical</ref></type>
+            <declname>Logic</declname>
+            <defname>Logic</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::predicate</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>predicate</name>
+        <qualifiedname>db::query_builder::predicate</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Add a comparison predicate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="954" column="6" bodyfile="query_builder.h" bodystart="954" bodyend="960"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-static-func">
+      <memberdef kind="function" id="classdb_1_1query__builder_1a3cae5e79ddd1fcdab2b945e51c79aed3" prot="private" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kindref="member">clause</ref></type>
+            <declname>Kind</declname>
+            <defname>Kind</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Prefix</declname>
+            <defname>Prefix</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Separator</declname>
+            <defname>Separator</defname>
+            <defval>&quot;, &quot;</defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::render_clause</definition>
+        <argsstring>()</argsstring>
+        <name>render_clause</name>
+        <qualifiedname>db::query_builder::render_clause</qualifiedname>
+        <briefdescription>
+<para>Render a complete clause, including its prefix. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="801" column="23" bodyfile="query_builder.h" bodystart="801" bodyend="807"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a8a78c423a3ba891832b204c4176ffd18" prot="private" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>SQL</declname>
+            <defname>SQL</defname>
+          </param>
+          <param>
+            <type>std::size_t</type>
+            <declname>N</declname>
+            <defname>N</defname>
+          </param>
+        </templateparamlist>
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>static dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::execute</definition>
+        <argsstring>(std::array&lt; parameter_type, N &gt; values)</argsstring>
+        <name>execute</name>
+        <qualifiedname>db::query_builder::execute</qualifiedname>
+        <param>
+          <type>std::array&lt; <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref>, N &gt;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+<para>Execute compiled SQL using the existing interface. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Each unique SQL string has a static std::string instance. The existing prepared statement cache remains responsible for all MySQL statement preparation and reuse. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="889" column="19" bodyfile="query_builder.h" bodystart="889" bodyend="902"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a92d507a51bdbe574c19c68fdf1d13850" prot="private" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static consteval void db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::validate_select</definition>
+        <argsstring>()</argsstring>
+        <name>validate_select</name>
+        <qualifiedname>db::query_builder::validate_select</qualifiedname>
+        <briefdescription>
+<para>Validate that the builder represents a SELECT. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="907" column="23" bodyfile="query_builder.h" bodystart="907" bodyend="912"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a0c678833fb70d0afa680a29696105290" prot="private" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static consteval void db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::validate_mutation</definition>
+        <argsstring>()</argsstring>
+        <name>validate_mutation</name>
+        <qualifiedname>db::query_builder::validate_mutation</qualifiedname>
+        <briefdescription>
+<para>Validate a simple single-table UPDATE or DELETE. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>V1 does not implement multi-table mutations. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="919" column="23" bodyfile="query_builder.h" bodystart="919" bodyend="925"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a0cdc110cce536ceba88f2b329ffe65a6" prot="private" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static consteval void db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::validate_insert</definition>
+        <argsstring>()</argsstring>
+        <name>validate_insert</name>
+        <qualifiedname>db::query_builder::validate_insert</qualifiedname>
+        <briefdescription>
+<para>Validate an INSERT or UPSERT. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="930" column="23" bodyfile="query_builder.h" bodystart="930" bodyend="937"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1af40e133a0603c816628af6398f7c68b9" prot="private" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::insert_sql</definition>
+        <argsstring>()</argsstring>
+        <name>insert_sql</name>
+        <qualifiedname>db::query_builder::insert_sql</qualifiedname>
+        <briefdescription>
+<para>Render the common INSERT portion of a query. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="942" column="23" bodyfile="query_builder.h" bodystart="942" bodyend="948"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classdb_1_1query__builder_1a5baa0be4ff0892708360e498f31847c8" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type></type>
+        <definition>db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::query_builder</definition>
+        <argsstring>()=default</argsstring>
+        <name>query_builder</name>
+        <qualifiedname>db::query_builder::query_builder</qualifiedname>
+    <requiresclause>(sizeof...(Nodes) == 0)    </requiresclause>
+        <briefdescription>
+<para>Construct an empty query. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="979" column="1"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab4d70e3e240cd2f03ea76202d7860297" prot="public" static="no" const="no" explicit="yes" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::query_builder</definition>
+        <argsstring>(std::tuple&lt; Nodes... &gt; entries)</argsstring>
+        <name>query_builder</name>
+        <qualifiedname>db::query_builder::query_builder</qualifiedname>
+        <param>
+          <type>std::tuple&lt; Nodes... &gt;</type>
+          <declname>entries</declname>
+        </param>
+        <briefdescription>
+<para>Construct a query from its syntax nodes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="984" column="10" bodyfile="query_builder.h" bodystart="984" bodyend="985"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a43fa38cb65114cc76ce8dd1ca046f34c" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>First</declname>
+            <defname>First</defname>
+          </param>
+          <param>
+            <type>fixed_string...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>select</name>
+        <qualifiedname>db::query_builder::select</qualifiedname>
+        <briefdescription>
+<para>Add one or more projected columns. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Each column is represented by a separate node, allowing scalar subqueries to validate projection counts. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="994" column="6" bodyfile="query_builder.h" bodystart="994" bodyend="1002"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1af82b752c8ac4e2ca7b6d5613fae247a4" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Alias</declname>
+            <defname>Alias</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_as</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>select_as</name>
+        <qualifiedname>db::query_builder::select_as</qualifiedname>
+        <briefdescription>
+<para>Select a column with an explicit resultset field name. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1008" column="6" bodyfile="query_builder.h" bodystart="1008" bodyend="1012"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a51d16be5f935082e53cb6b221db63d7e" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1aed6961522baa5b962ad8e14d696e0d55" kindref="member">aggregate</ref></type>
+            <declname>Function</declname>
+            <defname>Function</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Alias</declname>
+            <defname>Alias</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_aggregate</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>select_aggregate</name>
+        <qualifiedname>db::query_builder::select_aggregate</qualifiedname>
+        <briefdescription>
+<para>Select an aggregate expression. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1018" column="6" bodyfile="query_builder.h" bodystart="1018" bodyend="1033"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a7b5b8c6f9d0263919236d438c9573004" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Alias</declname>
+            <defname>Alias</defname>
+            <defval>&quot;count&quot;</defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_count</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>select_count</name>
+        <qualifiedname>db::query_builder::select_count</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1036" column="6" bodyfile="query_builder.h" bodystart="1036" bodyend="1038"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a5df57ae8762bae1683da48d10ca8f8a7" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Alias</declname>
+            <defname>Alias</defname>
+            <defval>&quot;sum&quot;</defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_sum</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>select_sum</name>
+        <qualifiedname>db::query_builder::select_sum</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1041" column="6" bodyfile="query_builder.h" bodystart="1041" bodyend="1043"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a368c5ae9da2cf5fd98f1015ed44dac0a" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::distinct</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>distinct</name>
+        <qualifiedname>db::query_builder::distinct</qualifiedname>
+    <requiresclause>(!Distinct)    </requiresclause>
+        <briefdescription>
+<para>Enable SELECT DISTINCT. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1048" column="6" bodyfile="query_builder.h" bodystart="1048" bodyend="1050"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a423e3b57aa1fe7cd4fc0012aa1ee4166" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+            <defval><ref refid="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" kindref="member">eq</ref></defval>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>where</name>
+        <qualifiedname>db::query_builder::where</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Add a bound WHERE comparison. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1056" column="6" bodyfile="query_builder.h" bodystart="1056" bodyend="1058"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a462b6fd53ca51775caaa1a7cfe28e850" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+            <defval><ref refid="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" kindref="member">eq</ref></defval>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::or_where</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>or_where</name>
+        <qualifiedname>db::query_builder::or_where</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Add an OR WHERE comparison. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1064" column="6" bodyfile="query_builder.h" bodystart="1064" bodyend="1066"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ac590c2bd0ed34ec51a491c509653ea5d" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Lhs</declname>
+            <defname>Lhs</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Rhs</declname>
+            <defname>Rhs</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+            <defval><ref refid="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" kindref="member">eq</ref></defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_column</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>where_column</name>
+        <qualifiedname>db::query_builder::where_column</qualifiedname>
+        <briefdescription>
+<para>Compare two columns without binding either operand. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Useful for correlated subqueries. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1074" column="6" bodyfile="query_builder.h" bodystart="1074" bodyend="1079"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ae76f531f1199319c8bcd36269ef0f581" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>bool</type>
+            <declname>Negated</declname>
+            <defname>Negated</defname>
+            <defval>false</defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_null</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>where_null</name>
+        <qualifiedname>db::query_builder::where_null</qualifiedname>
+        <briefdescription>
+<para>Add IS NULL or IS NOT NULL. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>SQL NULL is represented by syntax, not by adding a new alternative to <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">db::parameter_type</ref>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1088" column="6" bodyfile="query_builder.h" bodystart="1088" bodyend="1100"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ac12ead27581dc5c90eb2c35429b0c2ed" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_not_null</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>where_not_null</name>
+        <qualifiedname>db::query_builder::where_not_null</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1103" column="6" bodyfile="query_builder.h" bodystart="1103" bodyend="1105"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a2f0ae207e2db7883246298a7a731f3ad" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename A</type>
+          </param>
+          <param>
+            <type>typename B</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_between</definition>
+        <argsstring>(A &amp;&amp;lower, B &amp;&amp;upper) &amp;&amp;</argsstring>
+        <name>where_between</name>
+        <qualifiedname>db::query_builder::where_between</qualifiedname>
+        <param>
+          <type>A &amp;&amp;</type>
+          <declname>lower</declname>
+        </param>
+        <param>
+          <type>B &amp;&amp;</type>
+          <declname>upper</declname>
+        </param>
+        <briefdescription>
+<para>Add a BETWEEN predicate. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1111" column="6" bodyfile="query_builder.h" bodystart="1111" bodyend="1115"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aed3fa0b14a014bfb81c926dfff042978" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>bool</type>
+            <declname>Negated</declname>
+            <defname>Negated</defname>
+            <defval>false</defval>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+          <param>
+            <type>std::size_t</type>
+            <declname>N</declname>
+            <defname>N</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_in</definition>
+        <argsstring>(const std::array&lt; T, N &gt; &amp;values) &amp;&amp;</argsstring>
+        <name>where_in</name>
+        <qualifiedname>db::query_builder::where_in</qualifiedname>
+        <param>
+          <type>const std::array&lt; T, N &gt; &amp;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+<para>Add an IN or NOT IN predicate with a fixed-size array. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Array length is known at compile time, allowing all placeholders to be generated by consteval.</para>
+<para>Empty IN is always false. Empty NOT IN is always true. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1127" column="6" bodyfile="query_builder.h" bodystart="1127" bodyend="1155"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a59c463f21331d88d42916e6a81396f86" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>bool</type>
+            <declname>Negated</declname>
+            <defname>Negated</defname>
+            <defval>false</defval>
+          </param>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_in</definition>
+        <argsstring>(const Query &amp;subquery) &amp;&amp;</argsstring>
+        <name>where_in</name>
+        <qualifiedname>db::query_builder::where_in</qualifiedname>
+        <param>
+          <type>const Query &amp;</type>
+          <declname>subquery</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+<para>Add an IN or NOT IN subquery. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The subquery is compiled into the parent SQL statement. It is never executed separately. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1164" column="17" bodyfile="query_builder.h" bodystart="1164" bodyend="1179"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a80772afdf479430076db90010c109b76" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>bool</type>
+            <declname>Negated</declname>
+            <defname>Negated</defname>
+            <defval>false</defval>
+          </param>
+          <param>
+            <type>typename Container</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_in_dynamic</definition>
+        <argsstring>(const Container &amp;values) &amp;&amp;</argsstring>
+        <name>where_in_dynamic</name>
+        <qualifiedname>db::query_builder::where_in_dynamic</qualifiedname>
+        <param>
+          <type>const Container &amp;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+<para>Add an IN predicate with a non-empty runtime-sized list. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1185" column="6" bodyfile="query_builder.h" bodystart="1185" bodyend="1206"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a6ec3a4b0e8df68ab8d75266d308b2b17" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename Container</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_not_in_dynamic</definition>
+        <argsstring>(const Container &amp;values) &amp;&amp;</argsstring>
+        <name>where_not_in_dynamic</name>
+        <qualifiedname>db::query_builder::where_not_in_dynamic</qualifiedname>
+        <param>
+          <type>const Container &amp;</type>
+          <declname>values</declname>
+        </param>
+        <briefdescription>
+<para>Add a NOT IN predicate with a non-empty runtime-sized list. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1212" column="6" bodyfile="query_builder.h" bodystart="1212" bodyend="1214"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a60f60adf81ece674c12ab143940d8561" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_not_in</definition>
+        <argsstring>(const T &amp;value) &amp;&amp;</argsstring>
+        <name>where_not_in</name>
+        <qualifiedname>db::query_builder::where_not_in</qualifiedname>
+        <param>
+          <type>const T &amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1217" column="6" bodyfile="query_builder.h" bodystart="1217" bodyend="1219"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a71faea20e86c59a3ada81401209cb8cc" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>bool</type>
+            <declname>Negated</declname>
+            <defname>Negated</defname>
+            <defval>false</defval>
+          </param>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_exists</definition>
+        <argsstring>(const Query &amp;subquery) &amp;&amp;</argsstring>
+        <name>where_exists</name>
+        <qualifiedname>db::query_builder::where_exists</qualifiedname>
+        <param>
+          <type>const Query &amp;</type>
+          <declname>subquery</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+<para>Add an EXISTS or NOT EXISTS subquery. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1225" column="17" bodyfile="query_builder.h" bodystart="1225" bodyend="1238"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab840fdf82d5b62b496561f5b1ad3a23a" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_not_exists</definition>
+        <argsstring>(const Query &amp;subquery) &amp;&amp;</argsstring>
+        <name>where_not_exists</name>
+        <qualifiedname>db::query_builder::where_not_exists</qualifiedname>
+        <param>
+          <type>const Query &amp;</type>
+          <declname>subquery</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1241" column="6" bodyfile="query_builder.h" bodystart="1241" bodyend="1243"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aa127f97dbbffff1c27e1e859fad195ab" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1d" kindref="member">logical</ref></type>
+            <declname>Logic</declname>
+            <defname>Logic</defname>
+            <defval><ref refid="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1daa3c1d30ba2c088f00b27a3f104913a21" kindref="member">logical::conjunction</ref></defval>
+          </param>
+          <param>
+            <type>typename Callable</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::where_group</definition>
+        <argsstring>(Callable &amp;&amp;callable) &amp;&amp;</argsstring>
+        <name>where_group</name>
+        <qualifiedname>db::query_builder::where_group</qualifiedname>
+        <param>
+          <type>Callable &amp;&amp;</type>
+          <declname>callable</declname>
+        </param>
+        <briefdescription>
+<para>Add a parenthesised group of predicates. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The callable receives an empty builder and returns a builder containing WHERE predicates only.</para>
+<para>Example:</para>
+<para>.where_group([&amp;](auto q) { return std::move(q) .template where&lt;&quot;gold&quot;, <ref refid="namespacedb_1ad60e15bf66175f0245def35aa3f9961f" kindref="member">db::gt</ref>&gt;(100) .template or_where&lt;&quot;admin&quot;&gt;(true); }) </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1260" column="6" bodyfile="query_builder.h" bodystart="1260" bodyend="1272"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a24977b04ba515b16927e71d0e232cdab" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Callable</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::or_where_group</definition>
+        <argsstring>(Callable &amp;&amp;callable) &amp;&amp;</argsstring>
+        <name>or_where_group</name>
+        <qualifiedname>db::query_builder::or_where_group</qualifiedname>
+        <param>
+          <type>Callable &amp;&amp;</type>
+          <declname>callable</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1275" column="6" bodyfile="query_builder.h" bodystart="1275" bodyend="1277"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a74603403eb09e72feabedfe12abc58e5" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::predicate_parameters</definition>
+        <argsstring>() const</argsstring>
+        <name>predicate_parameters</name>
+        <qualifiedname>db::query_builder::predicate_parameters</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1293" column="6" bodyfile="query_builder.h" bodystart="1293" bodyend="1295"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a115ebfdeb5992a4bee906ef9cf6d2156" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Alias</declname>
+            <defname>Alias</defname>
+          </param>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_sub</definition>
+        <argsstring>(const Query &amp;subquery) &amp;&amp;</argsstring>
+        <name>select_sub</name>
+        <qualifiedname>db::query_builder::select_sub</qualifiedname>
+        <param>
+          <type>const Query &amp;</type>
+          <declname>subquery</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+<para>Add a scalar subquery to the SELECT projection. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1301" column="17" bodyfile="query_builder.h" bodystart="1301" bodyend="1308"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a6617eb0c6f99d1949aac04592f0c2039" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>JoinedTable</declname>
+            <defname>JoinedTable</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Lhs</declname>
+            <defname>Lhs</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Rhs</declname>
+            <defname>Rhs</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1af10349308457d85fe9db8faf543d2233" kindref="member">join_type</ref></type>
+            <declname>Join</declname>
+            <defname>Join</defname>
+            <defval><ref refid="namespacedb_1aca6678beba9a6131a11161a2c3d70c4b" kindref="member">inner</ref></defval>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+            <defval><ref refid="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" kindref="member">eq</ref></defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::join</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>join</name>
+        <qualifiedname>db::query_builder::join</qualifiedname>
+        <briefdescription>
+<para>Join a table using a column comparison. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1314" column="6" bodyfile="query_builder.h" bodystart="1314" bodyend="1320"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ac05ceff568314df082c8a9f2114e0923" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Alias</declname>
+            <defname>Alias</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Lhs</declname>
+            <defname>Lhs</defname>
+          </param>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Rhs</declname>
+            <defname>Rhs</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1af10349308457d85fe9db8faf543d2233" kindref="member">join_type</ref></type>
+            <declname>Join</declname>
+            <defname>Join</defname>
+            <defval><ref refid="namespacedb_1aca6678beba9a6131a11161a2c3d70c4b" kindref="member">inner</ref></defval>
+          </param>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::join_sub</definition>
+        <argsstring>(const Query &amp;subquery) &amp;&amp;</argsstring>
+        <name>join_sub</name>
+        <qualifiedname>db::query_builder::join_sub</qualifiedname>
+        <param>
+          <type>const Query &amp;</type>
+          <declname>subquery</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+<para>Join a derived table represented by a subquery. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1326" column="17" bodyfile="query_builder.h" bodystart="1326" bodyend="1333"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a2940180dacb2e6315e42c9e8f438489a" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>JoinedTable</declname>
+            <defname>JoinedTable</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::cross_join</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>cross_join</name>
+        <qualifiedname>db::query_builder::cross_join</qualifiedname>
+        <briefdescription>
+<para>Add a CROSS JOIN. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1339" column="6" bodyfile="query_builder.h" bodystart="1339" bodyend="1343"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a9b714426435e082c2f305b108944f5f4" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>First</declname>
+            <defname>First</defname>
+          </param>
+          <param>
+            <type>fixed_string...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::group_by</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>group_by</name>
+        <qualifiedname>db::query_builder::group_by</qualifiedname>
+        <briefdescription>
+<para>Add one or more GROUP BY columns. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1349" column="6" bodyfile="query_builder.h" bodystart="1349" bodyend="1353"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aabf4aa67b564aea92a5a00f697216276" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+            <defval><ref refid="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" kindref="member">eq</ref></defval>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::having</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>having</name>
+        <qualifiedname>db::query_builder::having</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Add a HAVING comparison. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Column may refer to an aggregate projection alias. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1361" column="6" bodyfile="query_builder.h" bodystart="1361" bodyend="1363"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a8c73195c6e89a3ebf5d99a1efe39248a" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" kindref="member">comparison</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+            <defval><ref refid="namespacedb_1a5129df21407c79d0cfa9ddb8725f0d99" kindref="member">eq</ref></defval>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::or_having</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>or_having</name>
+        <qualifiedname>db::query_builder::or_having</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1366" column="6" bodyfile="query_builder.h" bodystart="1366" bodyend="1368"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a5255ebc300d79025e70ebc3bcdd65ab8" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1abba1905ceebee50a0b19908df49a22f1" kindref="member">direction</ref></type>
+            <declname>Dir</declname>
+            <defname>Dir</defname>
+            <defval><ref refid="namespacedb_1a1a0d75ba5d1e948adca0bd2d2c4ae332" kindref="member">asc</ref></defval>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::order_by</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>order_by</name>
+        <qualifiedname>db::query_builder::order_by</qualifiedname>
+        <briefdescription>
+<para>Add an ORDER BY column. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1374" column="6" bodyfile="query_builder.h" bodystart="1374" bodyend="1378"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aca45e394ee29c3895821afa06cd7fe9a" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>std::size_t</type>
+            <declname>Limit</declname>
+            <defname>Limit</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::limit</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>limit</name>
+        <qualifiedname>db::query_builder::limit</qualifiedname>
+    <requiresclause>(count&lt;clause::limit&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Set a compile-time LIMIT. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1384" column="6" bodyfile="query_builder.h" bodystart="1384" bodyend="1386"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1acee04647a562dbfb060ee1b6461fb1c2" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::limit</definition>
+        <argsstring>(uint64_t value) &amp;&amp;</argsstring>
+        <name>limit</name>
+        <qualifiedname>db::query_builder::limit</qualifiedname>
+        <param>
+          <type>uint64_t</type>
+          <declname>value</declname>
+        </param>
+    <requiresclause>(count&lt;clause::limit&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Set a runtime LIMIT using a bound parameter. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1391" column="6" bodyfile="query_builder.h" bodystart="1391" bodyend="1393"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a31a70267e6b1448c290fe3960dd1faf6" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>std::size_t</type>
+            <declname>Offset</declname>
+            <defname>Offset</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::offset</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>offset</name>
+        <qualifiedname>db::query_builder::offset</qualifiedname>
+    <requiresclause>(count&lt;clause::offset&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Set a compile-time OFFSET. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1399" column="6" bodyfile="query_builder.h" bodystart="1399" bodyend="1401"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1acb082d306ec935285973058b01724575" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::offset</definition>
+        <argsstring>(uint64_t value) &amp;&amp;</argsstring>
+        <name>offset</name>
+        <qualifiedname>db::query_builder::offset</qualifiedname>
+        <param>
+          <type>uint64_t</type>
+          <declname>value</declname>
+        </param>
+    <requiresclause>(count&lt;clause::offset&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Set a runtime OFFSET using a bound parameter. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1406" column="6" bodyfile="query_builder.h" bodystart="1406" bodyend="1408"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a3dfd57235bc8a0c825c8d6dfc294b187" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::set</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>set</name>
+        <qualifiedname>db::query_builder::set</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Assign a bound value to a column. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Before <ref refid="classdb_1_1query__builder_1a4aefb4b287b53303291d6ea667b6e6f1" kindref="member">on_duplicate_key()</ref>, this is an ordinary INSERT or UPDATE assignment.</para>
+<para>After <ref refid="classdb_1_1query__builder_1a4aefb4b287b53303291d6ea667b6e6f1" kindref="member">on_duplicate_key()</ref>, it belongs to the duplicate key UPDATE clause. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1420" column="6" bodyfile="query_builder.h" bodystart="1420" bodyend="1426"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a2f550f050b022c73e7c35c5edae249e8" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::set_null</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>set_null</name>
+        <qualifiedname>db::query_builder::set_null</qualifiedname>
+        <briefdescription>
+<para>Assign SQL NULL without consuming a parameter. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1432" column="6" bodyfile="query_builder.h" bodystart="1432" bodyend="1438"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a90762b060ddfa9926e80c8859d46958a" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::set_now</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>set_now</name>
+        <qualifiedname>db::query_builder::set_now</qualifiedname>
+        <briefdescription>
+<para>Assign the current database timestamp. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1444" column="6" bodyfile="query_builder.h" bodystart="1444" bodyend="1450"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a2c24e8ae8e9c7f2aec5f7734c01f9fb5" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type><ref refid="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8" kindref="member">arithmetic</ref></type>
+            <declname>Op</declname>
+            <defname>Op</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::modify</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>modify</name>
+        <qualifiedname>db::query_builder::modify</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Perform an atomic arithmetic assignment. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The existing column value is read and modified by MySQL within the same statement.</para>
+<para>Ordinary arithmetic assignments are valid for UPDATE, not for the initial INSERT portion of an UPSERT. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1462" column="6" bodyfile="query_builder.h" bodystart="1462" bodyend="1475"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab1e497bea35ee68e8334f7f85886e30b" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::increment</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>increment</name>
+        <qualifiedname>db::query_builder::increment</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1478" column="6" bodyfile="query_builder.h" bodystart="1478" bodyend="1480"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a4643f20827449bbf475fe311de1d926f" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+          <param>
+            <type>typename T</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::decrement</definition>
+        <argsstring>(T &amp;&amp;value) &amp;&amp;</argsstring>
+        <name>decrement</name>
+        <qualifiedname>db::query_builder::decrement</qualifiedname>
+        <param>
+          <type>T &amp;&amp;</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1483" column="6" bodyfile="query_builder.h" bodystart="1483" bodyend="1485"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a4aefb4b287b53303291d6ea667b6e6f1" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::on_duplicate_key</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>on_duplicate_key</name>
+        <qualifiedname>db::query_builder::on_duplicate_key</qualifiedname>
+    <requiresclause>(!Duplicate)    </requiresclause>
+        <briefdescription>
+<para>Begin the ON DUPLICATE KEY UPDATE clause. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Subsequent assignments are directed into a separate clause of the compile-time syntax tree. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1493" column="6" bodyfile="query_builder.h" bodystart="1493" bodyend="1497"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a4b4af1edc9ad2bc4ba166d9c7c15d70b" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::set_from_insert</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>set_from_insert</name>
+        <qualifiedname>db::query_builder::set_from_insert</qualifiedname>
+    <requiresclause>(Duplicate)    </requiresclause>
+        <briefdescription>
+<para>Assign a column from its attempted INSERT value. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Does not consume an additional bound parameter. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1505" column="6" bodyfile="query_builder.h" bodystart="1505" bodyend="1514"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a1b618dbd14baf9c25ff3e9daf8b1dc9d" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>Column</declname>
+            <defname>Column</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::increment_from_insert</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>increment_from_insert</name>
+        <qualifiedname>db::query_builder::increment_from_insert</qualifiedname>
+    <requiresclause>(Duplicate)    </requiresclause>
+        <briefdescription>
+<para>Increment an existing column by its INSERT value. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Example: atomically add an item to an inventory stack. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1522" column="6" bodyfile="query_builder.h" bodystart="1522" bodyend="1533"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1abf656f2af76af2b680ef08eb18f7ddf7" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::allow_all</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>allow_all</name>
+        <qualifiedname>db::query_builder::allow_all</qualifiedname>
+    <requiresclause>(!AllowAll)    </requiresclause>
+        <briefdescription>
+<para>Explicitly permit an unconditional UPDATE or DELETE. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1538" column="6" bodyfile="query_builder.h" bodystart="1538" bodyend="1540"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a9b456480da45e38acad0ee297841e7b9" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::union_with</definition>
+        <argsstring>(Query query) &amp;&amp;</argsstring>
+        <name>union_with</name>
+        <qualifiedname>db::query_builder::union_with</qualifiedname>
+        <param>
+          <type>Query</type>
+          <declname>query</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+<para>Combine this SELECT with another SELECT, removing duplicates. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1547" column="6" bodyfile="query_builder.h" bodystart="1547" bodyend="1549"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a1a8db3c82060d0f7eb1f9bd06990fa1c" prot="public" static="no" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type>typename Query</type>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::union_all</definition>
+        <argsstring>(Query query) &amp;&amp;</argsstring>
+        <name>union_all</name>
+        <qualifiedname>db::query_builder::union_all</qualifiedname>
+        <param>
+          <type>Query</type>
+          <declname>query</declname>
+        </param>
+    <requiresclause>requires { typename Query::query_builder_tag; }    </requiresclause>
+        <briefdescription>
+<para>Combine this SELECT with another SELECT, retaining duplicates. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1556" column="6" bodyfile="query_builder.h" bodystart="1556" bodyend="1558"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a568377a146c5f87588d098bc4dfca151" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_parameters</definition>
+        <argsstring>() const</argsstring>
+        <name>select_parameters</name>
+        <qualifiedname>db::query_builder::select_parameters</qualifiedname>
+        <briefdescription>
+<para>Collect SELECT parameters in SQL emission order. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Also used when this builder is embedded as a subquery. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1595" column="6" bodyfile="query_builder.h" bodystart="1595" bodyend="1598"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a699418d1ec27f3e6b96ed634993808fa" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::to_sql</definition>
+        <argsstring>() const</argsstring>
+        <name>to_sql</name>
+        <qualifiedname>db::query_builder::to_sql</qualifiedname>
+        <briefdescription>
+<para>Inspect the generated SELECT SQL. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>For other statement types, use the corresponding static <ref refid="classdb_1_1query__builder_1ab953b66c203344ace9f0210e9cddcd74" kindref="member">update_sql()</ref>, <ref refid="classdb_1_1query__builder_1a61196cc9aab75af7f938e9cb12478853" kindref="member">delete_sql()</ref>, or <ref refid="classdb_1_1query__builder_1ab0ae3ba16f87b93377b21bb7d2421319" kindref="member">upsert_sql()</ref> method. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1677" column="14" bodyfile="query_builder.h" bodystart="1677" bodyend="1685"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aa5c54cb2c3d24a81c4e9c06116ddf937" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::get</definition>
+        <argsstring>() const</argsstring>
+        <name>get</name>
+        <qualifiedname>db::query_builder::get</qualifiedname>
+        <briefdescription>
+<para>Execute a SELECT and return the existing resultset. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1690" column="13" bodyfile="query_builder.h" bodystart="1690" bodyend="1696"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ae5d152f21ea5f562171ea1be126f5450" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::first</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>first</name>
+        <qualifiedname>db::query_builder::first</qualifiedname>
+    <requiresclause>(count&lt;clause::limit&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Execute a SELECT with LIMIT 1. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Returns a resultset, not a row or a model object. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1703" column="13" bodyfile="query_builder.h" bodystart="1703" bodyend="1705"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aa8b0a0c4d3cd04793903994703878959" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::count_rows</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>count_rows</name>
+        <qualifiedname>db::query_builder::count_rows</qualifiedname>
+    <requiresclause>(count&lt;clause::projection&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Execute SELECT COUNT(*) AS count. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Existing WHERE and JOIN clauses are preserved. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1712" column="13" bodyfile="query_builder.h" bodystart="1712" bodyend="1714"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab51e06c218d169201d2c53f8567d2db9" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="yes" refqual="rvalue" virt="non-virtual">
+        <type>dpp::task&lt; bool &gt;</type>
+        <definition>dpp::task&lt; bool &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::exists</definition>
+        <argsstring>() &amp;&amp;</argsstring>
+        <name>exists</name>
+        <qualifiedname>db::query_builder::exists</qualifiedname>
+    <requiresclause>(count&lt;clause::projection&gt; == 0)    </requiresclause>
+        <briefdescription>
+<para>Execute SELECT COUNT(*) AS count and return true if there are any rows. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Existing WHERE and JOIN clauses are preserved. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1721" column="12" bodyfile="query_builder.h" bodystart="1721" bodyend="1724"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a8a614ab657df94d5dd933c275150ca32" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::update</definition>
+        <argsstring>() const</argsstring>
+        <name>update</name>
+        <qualifiedname>db::query_builder::update</qualifiedname>
+        <briefdescription>
+<para>Execute an UPDATE. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1729" column="13" bodyfile="query_builder.h" bodystart="1729" bodyend="1735"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a0d8464a1fd909876f93b753c38ff9564" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::remove</definition>
+        <argsstring>() const</argsstring>
+        <name>remove</name>
+        <qualifiedname>db::query_builder::remove</qualifiedname>
+        <briefdescription>
+<para>Execute a DELETE. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1740" column="13" bodyfile="query_builder.h" bodystart="1740" bodyend="1746"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aee4c4ee31c419d8de9a5b94491d2336f" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::insert</definition>
+        <argsstring>() const</argsstring>
+        <name>insert</name>
+        <qualifiedname>db::query_builder::insert</qualifiedname>
+        <briefdescription>
+<para>Execute an INSERT. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1751" column="13" bodyfile="query_builder.h" bodystart="1751" bodyend="1753"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ae148a1a89dcc0c6f4c02ba8914994beb" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::upsert</definition>
+        <argsstring>() const</argsstring>
+        <name>upsert</name>
+        <qualifiedname>db::query_builder::upsert</qualifiedname>
+        <briefdescription>
+<para>Execute an UPSERT with explicit duplicate assignments. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1758" column="13" bodyfile="query_builder.h" bodystart="1758" bodyend="1760"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a6c367a1cd8e1b4a566f836adb2c7993f" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>First</declname>
+            <defname>First</defname>
+          </param>
+          <param>
+            <type>fixed_string...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
+        <definition>dpp::async&lt; resultset &gt; db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::upsert</definition>
+        <argsstring>() const</argsstring>
+        <name>upsert</name>
+        <qualifiedname>db::query_builder::upsert</qualifiedname>
+        <briefdescription>
+<para>Execute an UPSERT reusing selected INSERT values. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1766" column="13" bodyfile="query_builder.h" bodystart="1766" bodyend="1768"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classdb_1_1query__builder_1a9c041a340a5744eec9f7819a39bf29ad" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::predicate_sql</definition>
+        <argsstring>()</argsstring>
+        <name>predicate_sql</name>
+        <qualifiedname>db::query_builder::predicate_sql</qualifiedname>
+        <briefdescription>
+<para>Render a builder containing only predicates. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Used by grouped conditions, not by query execution. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1284" column="23" bodyfile="query_builder.h" bodystart="1284" bodyend="1291"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a3155078cefe959ccdeb186ab7728338d" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::select_sql</definition>
+        <argsstring>()</argsstring>
+        <name>select_sql</name>
+        <qualifiedname>db::query_builder::select_sql</qualifiedname>
+        <briefdescription>
+<para>Compile the SELECT statement. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Clause order is canonical, regardless of fluent call order. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1565" column="23" bodyfile="query_builder.h" bodystart="1565" bodyend="1588"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab953b66c203344ace9f0210e9cddcd74" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::update_sql</definition>
+        <argsstring>()</argsstring>
+        <name>update_sql</name>
+        <qualifiedname>db::query_builder::update_sql</qualifiedname>
+        <briefdescription>
+<para>Compile an UPDATE statement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1603" column="23" bodyfile="query_builder.h" bodystart="1603" bodyend="1611"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a61196cc9aab75af7f938e9cb12478853" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::delete_sql</definition>
+        <argsstring>()</argsstring>
+        <name>delete_sql</name>
+        <qualifiedname>db::query_builder::delete_sql</qualifiedname>
+        <briefdescription>
+<para>Compile a DELETE statement. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1616" column="23" bodyfile="query_builder.h" bodystart="1616" bodyend="1623"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1a11976f4b8cebd1eadbbeabc17b959326" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static consteval void db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::validate_insert_values</definition>
+        <argsstring>()</argsstring>
+        <name>validate_insert_values</name>
+        <qualifiedname>db::query_builder::validate_insert_values</qualifiedname>
+        <briefdescription>
+<para>Reject UPDATE-only assignments in an INSERT. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1628" column="23" bodyfile="query_builder.h" bodystart="1628" bodyend="1631"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1abe00844d3c8e6cd6f8776fba4c2ac1f0" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::plain_insert_sql</definition>
+        <argsstring>()</argsstring>
+        <name>plain_insert_sql</name>
+        <qualifiedname>db::query_builder::plain_insert_sql</qualifiedname>
+        <briefdescription>
+<para>Compile an INSERT statement without executing it. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1636" column="23" bodyfile="query_builder.h" bodystart="1636" bodyend="1642"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1ab0ae3ba16f87b93377b21bb7d2421319" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::upsert_sql</definition>
+        <argsstring>()</argsstring>
+        <name>upsert_sql</name>
+        <qualifiedname>db::query_builder::upsert_sql</qualifiedname>
+        <briefdescription>
+<para>Compile an UPSERT with explicit duplicate assignments. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1647" column="23" bodyfile="query_builder.h" bodystart="1647" bodyend="1653"/>
+      </memberdef>
+      <memberdef kind="function" id="classdb_1_1query__builder_1aca559c9bcad8d07e753038063a998829" prot="public" static="yes" consteval="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <templateparamlist>
+          <param>
+            <type><ref refid="structdb_1_1fixed__string" kindref="compound">fixed_string</ref></type>
+            <declname>First</declname>
+            <defname>First</defname>
+          </param>
+          <param>
+            <type>fixed_string...</type>
+            <declname>Rest</declname>
+            <defname>Rest</defname>
+          </param>
+        </templateparamlist>
+        <type>auto</type>
+        <definition>static consteval auto db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;::upsert_sql</definition>
+        <argsstring>()</argsstring>
+        <name>upsert_sql</name>
+        <qualifiedname>db::query_builder::upsert_sql</qualifiedname>
+        <briefdescription>
+<para>Compile an UPSERT that reuses selected INSERT values. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="query_builder.h" line="1659" column="23" bodyfile="query_builder.h" bodystart="1659" bodyend="1669"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Query builder type. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Each fluent operation returns a new specialisation containing an additional SQL syntax node or a modified compile-time flag.</para>
+<para>The runtime representation consists of a tuple of nodes, each containing only its bound parameter values.</para>
+<para>All execution is delegated to <ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query()</ref>. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</label>
+        <link refid="classdb_1_1query__builder"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>parameter_count</edgelabel>
+          <edgelabel>projection_count</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>has_dynamic_parameters</edgelabel>
+          <edgelabel>has_wildcard_projection</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>static constexpr bool</label>
+      </node>
+      <node id="2">
+        <label>size_t</label>
+      </node>
+    </collaborationgraph>
+    <location file="query_builder.h" line="771" column="1" bodyfile="query_builder.h" bodystart="771" bodyend="1769"/>
+    <listofallmembers>
+      <member refid="classdb_1_1query__builder_1abf656f2af76af2b680ef08eb18f7ddf7" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>allow_all</name></member>
+      <member refid="classdb_1_1query__builder_1a57f371cb447195bf9aec96357ec982aa" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>append</name></member>
+      <member refid="classdb_1_1query__builder_1a0cc68e199c57b1fd09f7fb6a69e815ec" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>assignment_kind</name></member>
+      <member refid="classdb_1_1query__builder_1ad209b93747afecc03fa9a4fdc5b42de6" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>clause</name></member>
+      <member refid="classdb_1_1query__builder_1ab9cb4d6418dcd3fbb1e56754ea15aa62" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>collect</name></member>
+      <member refid="classdb_1_1query__builder_1a8dc699fc2e263d8d09b01a1f1afbaab3" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>collect_clause</name></member>
+      <member refid="classdb_1_1query__builder_1a00e89fde95d89450e26d1cdc4d66fb71" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>collect_dynamic</name></member>
+      <member refid="classdb_1_1query__builder_1a2a361127d80c0c95582671f7110751e0" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>collect_dynamic_clause</name></member>
+      <member refid="classdb_1_1query__builder_1a01fbe2dd50addd343a9ff3718f32e2bd" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>count</name></member>
+      <member refid="classdb_1_1query__builder_1aa8b0a0c4d3cd04793903994703878959" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>count_rows</name></member>
+      <member refid="classdb_1_1query__builder_1a2940180dacb2e6315e42c9e8f438489a" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>cross_join</name></member>
+      <member refid="classdb_1_1query__builder_1a4643f20827449bbf475fe311de1d926f" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>decrement</name></member>
+      <member refid="classdb_1_1query__builder_1a61196cc9aab75af7f938e9cb12478853" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>delete_sql</name></member>
+      <member refid="classdb_1_1query__builder_1a368c5ae9da2cf5fd98f1015ed44dac0a" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>distinct</name></member>
+      <member refid="classdb_1_1query__builder_1a8a78c423a3ba891832b204c4176ffd18" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>execute</name></member>
+      <member refid="classdb_1_1query__builder_1a8de8160a2639d7c92991d789931947d9" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>execute_dynamic</name></member>
+      <member refid="classdb_1_1query__builder_1ab51e06c218d169201d2c53f8567d2db9" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>exists</name></member>
+      <member refid="classdb_1_1query__builder_1ae5d152f21ea5f562171ea1be126f5450" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>first</name></member>
+      <member refid="classdb_1_1query__builder_1aa5c54cb2c3d24a81c4e9c06116ddf937" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>get</name></member>
+      <member refid="classdb_1_1query__builder_1a9b714426435e082c2f305b108944f5f4" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>group_by</name></member>
+      <member refid="classdb_1_1query__builder_1a09c889875531d1394d762a42ff48020d" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>has_dynamic_parameters</name></member>
+      <member refid="classdb_1_1query__builder_1a4b418f4ca0403a80aa6eb23e22e3242f" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>has_wildcard_projection</name></member>
+      <member refid="classdb_1_1query__builder_1aabf4aa67b564aea92a5a00f697216276" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>having</name></member>
+      <member refid="classdb_1_1query__builder_1ab1e497bea35ee68e8334f7f85886e30b" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>increment</name></member>
+      <member refid="classdb_1_1query__builder_1a1b618dbd14baf9c25ff3e9daf8b1dc9d" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>increment_from_insert</name></member>
+      <member refid="classdb_1_1query__builder_1aee4c4ee31c419d8de9a5b94491d2336f" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>insert</name></member>
+      <member refid="classdb_1_1query__builder_1af40e133a0603c816628af6398f7c68b9" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>insert_sql</name></member>
+      <member refid="classdb_1_1query__builder_1a6617eb0c6f99d1949aac04592f0c2039" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>join</name></member>
+      <member refid="classdb_1_1query__builder_1ac05ceff568314df082c8a9f2114e0923" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>join_sub</name></member>
+      <member refid="classdb_1_1query__builder_1aca45e394ee29c3895821afa06cd7fe9a" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>limit</name></member>
+      <member refid="classdb_1_1query__builder_1acee04647a562dbfb060ee1b6461fb1c2" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>limit</name></member>
+      <member refid="classdb_1_1query__builder_1a2c24e8ae8e9c7f2aec5f7734c01f9fb5" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>modify</name></member>
+      <member refid="classdb_1_1query__builder_1a3fc5351c4f6f4840cbf405bf6c754652" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>nodes</name></member>
+      <member refid="classdb_1_1query__builder_1a31a70267e6b1448c290fe3960dd1faf6" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>offset</name></member>
+      <member refid="classdb_1_1query__builder_1acb082d306ec935285973058b01724575" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>offset</name></member>
+      <member refid="classdb_1_1query__builder_1a4aefb4b287b53303291d6ea667b6e6f1" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>on_duplicate_key</name></member>
+      <member refid="classdb_1_1query__builder_1a8c73195c6e89a3ebf5d99a1efe39248a" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>or_having</name></member>
+      <member refid="classdb_1_1query__builder_1a462b6fd53ca51775caaa1a7cfe28e850" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>or_where</name></member>
+      <member refid="classdb_1_1query__builder_1a24977b04ba515b16927e71d0e232cdab" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>or_where_group</name></member>
+      <member refid="classdb_1_1query__builder_1a5255ebc300d79025e70ebc3bcdd65ab8" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>order_by</name></member>
+      <member refid="classdb_1_1query__builder_1a1580255a0d5cf6788269aa01d89d3a3d" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>parameter_count</name></member>
+      <member refid="classdb_1_1query__builder_1ada837abd189dfab6264a79f2b9690856" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>params</name></member>
+      <member refid="classdb_1_1query__builder_1abe00844d3c8e6cd6f8776fba4c2ac1f0" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>plain_insert_sql</name></member>
+      <member refid="classdb_1_1query__builder_1a7038f582e40b2d98c5213a7ea51b8b80" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>predicate</name></member>
+      <member refid="classdb_1_1query__builder_1a74603403eb09e72feabedfe12abc58e5" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>predicate_parameters</name></member>
+      <member refid="classdb_1_1query__builder_1a9c041a340a5744eec9f7819a39bf29ad" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>predicate_sql</name></member>
+      <member refid="classdb_1_1query__builder_1abb7df836b657c132bbdc91a4e014909f" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>projection_count</name></member>
+      <member refid="classdb_1_1query__builder_1a4b95950fb1247f711fb6d40b3728f600" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>query_builder</name></member>
+      <member refid="classdb_1_1query__builder_1a5baa0be4ff0892708360e498f31847c8" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>query_builder</name></member>
+      <member refid="classdb_1_1query__builder_1ab4d70e3e240cd2f03ea76202d7860297" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>query_builder</name></member>
+      <member refid="classdb_1_1query__builder_1a8bb323d0668932d15e394010acd51134" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>query_builder_tag</name></member>
+      <member refid="classdb_1_1query__builder_1a0d8464a1fd909876f93b753c38ff9564" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>remove</name></member>
+      <member refid="classdb_1_1query__builder_1a3cae5e79ddd1fcdab2b945e51c79aed3" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>render_clause</name></member>
+      <member refid="classdb_1_1query__builder_1a43fa38cb65114cc76ce8dd1ca046f34c" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select</name></member>
+      <member refid="classdb_1_1query__builder_1a51d16be5f935082e53cb6b221db63d7e" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_aggregate</name></member>
+      <member refid="classdb_1_1query__builder_1af82b752c8ac4e2ca7b6d5613fae247a4" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_as</name></member>
+      <member refid="classdb_1_1query__builder_1a7b5b8c6f9d0263919236d438c9573004" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_count</name></member>
+      <member refid="classdb_1_1query__builder_1a568377a146c5f87588d098bc4dfca151" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_parameters</name></member>
+      <member refid="classdb_1_1query__builder_1a3155078cefe959ccdeb186ab7728338d" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_sql</name></member>
+      <member refid="classdb_1_1query__builder_1a115ebfdeb5992a4bee906ef9cf6d2156" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_sub</name></member>
+      <member refid="classdb_1_1query__builder_1a5df57ae8762bae1683da48d10ca8f8a7" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>select_sum</name></member>
+      <member refid="classdb_1_1query__builder_1a3dfd57235bc8a0c825c8d6dfc294b187" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>set</name></member>
+      <member refid="classdb_1_1query__builder_1a4b4af1edc9ad2bc4ba166d9c7c15d70b" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>set_from_insert</name></member>
+      <member refid="classdb_1_1query__builder_1a90762b060ddfa9926e80c8859d46958a" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>set_now</name></member>
+      <member refid="classdb_1_1query__builder_1a2f550f050b022c73e7c35c5edae249e8" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>set_null</name></member>
+      <member refid="classdb_1_1query__builder_1a699418d1ec27f3e6b96ed634993808fa" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>to_sql</name></member>
+      <member refid="classdb_1_1query__builder_1a1a8db3c82060d0f7eb1f9bd06990fa1c" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>union_all</name></member>
+      <member refid="classdb_1_1query__builder_1a9b456480da45e38acad0ee297841e7b9" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>union_with</name></member>
+      <member refid="classdb_1_1query__builder_1a8a614ab657df94d5dd933c275150ca32" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>update</name></member>
+      <member refid="classdb_1_1query__builder_1ab953b66c203344ace9f0210e9cddcd74" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>update_sql</name></member>
+      <member refid="classdb_1_1query__builder_1ae148a1a89dcc0c6f4c02ba8914994beb" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>upsert</name></member>
+      <member refid="classdb_1_1query__builder_1a6c367a1cd8e1b4a566f836adb2c7993f" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>upsert</name></member>
+      <member refid="classdb_1_1query__builder_1ab0ae3ba16f87b93377b21bb7d2421319" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>upsert_sql</name></member>
+      <member refid="classdb_1_1query__builder_1aca559c9bcad8d07e753038063a998829" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>upsert_sql</name></member>
+      <member refid="classdb_1_1query__builder_1a0cdc110cce536ceba88f2b329ffe65a6" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>validate_insert</name></member>
+      <member refid="classdb_1_1query__builder_1a11976f4b8cebd1eadbbeabc17b959326" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>validate_insert_values</name></member>
+      <member refid="classdb_1_1query__builder_1a0c678833fb70d0afa680a29696105290" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>validate_mutation</name></member>
+      <member refid="classdb_1_1query__builder_1a92d507a51bdbe574c19c68fdf1d13850" prot="private" virt="non-virtual"><scope>db::query_builder</scope><name>validate_select</name></member>
+      <member refid="classdb_1_1query__builder_1a423e3b57aa1fe7cd4fc0012aa1ee4166" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where</name></member>
+      <member refid="classdb_1_1query__builder_1a2f0ae207e2db7883246298a7a731f3ad" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_between</name></member>
+      <member refid="classdb_1_1query__builder_1ac590c2bd0ed34ec51a491c509653ea5d" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_column</name></member>
+      <member refid="classdb_1_1query__builder_1a71faea20e86c59a3ada81401209cb8cc" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_exists</name></member>
+      <member refid="classdb_1_1query__builder_1aa127f97dbbffff1c27e1e859fad195ab" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_group</name></member>
+      <member refid="classdb_1_1query__builder_1aed3fa0b14a014bfb81c926dfff042978" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_in</name></member>
+      <member refid="classdb_1_1query__builder_1a59c463f21331d88d42916e6a81396f86" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_in</name></member>
+      <member refid="classdb_1_1query__builder_1a80772afdf479430076db90010c109b76" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_in_dynamic</name></member>
+      <member refid="classdb_1_1query__builder_1ab840fdf82d5b62b496561f5b1ad3a23a" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_not_exists</name></member>
+      <member refid="classdb_1_1query__builder_1a60f60adf81ece674c12ab143940d8561" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_not_in</name></member>
+      <member refid="classdb_1_1query__builder_1a6ec3a4b0e8df68ab8d75266d308b2b17" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_not_in_dynamic</name></member>
+      <member refid="classdb_1_1query__builder_1ac12ead27581dc5c90eb2c35429b0c2ed" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_not_null</name></member>
+      <member refid="classdb_1_1query__builder_1ae76f531f1199319c8bcd36269ef0f581" prot="public" virt="non-virtual"><scope>db::query_builder</scope><name>where_null</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
