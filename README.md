@@ -32,9 +32,11 @@ This is an example of using the asynchronous interface:
 ```cpp
 #include <dpp/dpp.h>
 #include "database.h"
+#include "config.h"
 
 int main(int argc, char const *argv[]) {
-	dpp::cluster bot("token");
+	config::init("config.json");
+	dpp::cluster bot(config::get("token"));
 	db::init(bot);
 
 	bot.on_ready([&bot](const dpp::ready_t& event) -> dpp::task<void> {
@@ -56,6 +58,7 @@ int main(int argc, char const *argv[]) {
 	bot.start(dpp::st_wait);
 }
 ```
+
 
 Also create a `config.json` file. To use unix sockets to connect, set the port value to `0` and the hostname value to `localhost`.
 
