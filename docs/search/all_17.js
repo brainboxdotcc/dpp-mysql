@@ -13,5 +13,5 @@ var searchData=
   ['where_5fnot_5fnull_10',['where_not_null',['../classdb_1_1query__builder.html#ac12ead27581dc5c90eb2c35429b0c2ed',1,'db::query_builder']]],
   ['where_5fnull_11',['where_null',['../classdb_1_1query__builder.html#ae76f531f1199319c8bcd36269ef0f581',1,'db::query_builder']]],
   ['wrapper_12',['Using the wrapper',['../index.html#autotoc_md3',1,'']]],
-  ['wrapper_20for_20d_20bots_13',['A simple asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]]
+  ['wrapper_20for_20d_20bots_13',['An asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]]
 ];

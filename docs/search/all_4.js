@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['d_20bots_0',['A simple asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]],
+  ['d_20bots_0',['An asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]],
   ['db_1',['db',['../namespacedb.html',1,'']]],
   ['db_3a_3aquery_5fdetail_2',['query_detail',['../namespacedb_1_1query__detail.html',1,'db']]],
   ['decimal_3',['decimal',['../namespacedb_1_1query__detail.html#accf5adc7df4ecde6d24ae21011561fb2',1,'db::query_detail']]],

@@ -13,14 +13,13 @@ var searchData=
   ['set_5fnow_10',['set_now',['../classdb_1_1query__builder.html#a90762b060ddfa9926e80c8859d46958a',1,'db::query_builder']]],
   ['set_5fnull_11',['set_null',['../classdb_1_1query__builder.html#a2f550f050b022c73e7c35c5edae249e8',1,'db::query_builder']]],
   ['sets_12',['Result sets',['../index.html#autotoc_md7',1,'']]],
-  ['simple_20asynchronous_20mysql_20wrapper_20for_20d_20bots_13',['A simple asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]],
-  ['simple_20queries_14',['Simple Queries',['../index.html#autotoc_md4',1,'']]],
-  ['simple_5fidentifier_15',['simple_identifier',['../namespacedb_1_1query__detail.html#a5055796b74a6ece2debc35687b59488a',1,'db::query_detail']]],
-  ['size_16',['size',['../structdb_1_1resultset.html#a059b07133dfb34008790a954666d3d35',1,'db::resultset::size()'],['../structdb_1_1fixed__string.html#a6c2f96af82511b95a4a86d9adb68ef40',1,'db::fixed_string::size()']]],
-  ['sql_17',['sql',['../structdb_1_1query__detail_1_1node.html#a1f4f7f73be5705f93f711b514b8ae3c0',1,'db::query_detail::node::sql'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a48ecc62d00cbcd672c4ff503191d603c',1,'db::query_detail::dynamic_in_node::sql']]],
-  ['sql_5fquery_5fcallback_18',['sql_query_callback',['../namespacedb.html#a2dd20f6dd06d5ec81160e4c5044706f3',1,'db']]],
-  ['stored_20procedures_19',['Stored procedures',['../index.html#autotoc_md8',1,'']]],
-  ['subtract_20',['subtract',['../namespacedb.html#ae62bfa4b86a55728b8cf0db2a5d9efb8a97f415c180230ce76bafa74bc058ef5f',1,'db']]],
-  ['sum_21',['sum',['../namespacedb.html#aed6961522baa5b962ad8e14d696e0d55a1d623b89683f9ce4e074de1676d12416',1,'db']]],
-  ['synchronous_20queries_22',['Synchronous queries',['../index.html#autotoc_md10',1,'']]]
+  ['simple_20queries_13',['Simple Queries',['../index.html#autotoc_md4',1,'']]],
+  ['simple_5fidentifier_14',['simple_identifier',['../namespacedb_1_1query__detail.html#a5055796b74a6ece2debc35687b59488a',1,'db::query_detail']]],
+  ['size_15',['size',['../structdb_1_1resultset.html#a059b07133dfb34008790a954666d3d35',1,'db::resultset::size()'],['../structdb_1_1fixed__string.html#a6c2f96af82511b95a4a86d9adb68ef40',1,'db::fixed_string::size()']]],
+  ['sql_16',['sql',['../structdb_1_1query__detail_1_1node.html#a1f4f7f73be5705f93f711b514b8ae3c0',1,'db::query_detail::node::sql'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a48ecc62d00cbcd672c4ff503191d603c',1,'db::query_detail::dynamic_in_node::sql']]],
+  ['sql_5fquery_5fcallback_17',['sql_query_callback',['../namespacedb.html#a2dd20f6dd06d5ec81160e4c5044706f3',1,'db']]],
+  ['stored_20procedures_18',['Stored procedures',['../index.html#autotoc_md8',1,'']]],
+  ['subtract_19',['subtract',['../namespacedb.html#ae62bfa4b86a55728b8cf0db2a5d9efb8a97f415c180230ce76bafa74bc058ef5f',1,'db']]],
+  ['sum_20',['sum',['../namespacedb.html#aed6961522baa5b962ad8e14d696e0d55a1d623b89683f9ce4e074de1676d12416',1,'db']]],
+  ['synchronous_20queries_21',['Synchronous queries',['../index.html#autotoc_md10',1,'']]]
 ];

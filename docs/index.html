@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.14.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>DPP-MySQL: A simple asynchronous MySQL wrapper for D++ bots</title>
+<title>DPP-MySQL: An asynchronous MySQL wrapper for D++ bots</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -89,11 +89,12 @@ $(function(){initNavTree('index.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">A simple asynchronous MySQL wrapper for D++ bots </div></div>
+  <div class="headertitle"><div class="title">An asynchronous MySQL wrapper for D++ bots </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
-<p>Simply take the source files and add them to your D++ bot project. This is a slightly modified version of what is used in my own bots.</p>
+<p>This wrapper is inspired by Eloquent and Entity Framework and is a slightly modified version of what is used in my own bots.</p>
+<p>Simply take the source files and add them to your D++ bot project.</p>
 <p>The wrapper provides coroutine and callback-based asynchronous queries. Queries use cached prepared statements with bound parameters to avoid repeatedly preparing the same SQL.</p>
 <p>Queries are executed by five background workers using a pool of five independent MySQL connections. Each connection has its own mutex and prepared-statement cache. Workers select an available connection in round-robin order and wait if all connections are busy.</p>
 <p>No support is offered for this software at present. Your mileage may vary. I have only ever used this wrapper on Linux.</p>
@@ -121,6 +122,7 @@ Simple Queries</h2>
 <div class="line"><span class="keywordtype">int</span> main(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span> <span class="keyword">const</span> *argv[]) {</div>
 <div class="line">    <a class="code hl_function" href="namespaceconfig.html#a3b6fc04da34bbdb59ec978612c865538">config::init</a>(<span class="stringliteral">&quot;config.json&quot;</span>);</div>
 <div class="line">    dpp::cluster bot(<a class="code hl_function" href="namespaceconfig.html#ac53202840e1d6058fc2511e3c489b326">config::get</a>(<span class="stringliteral">&quot;token&quot;</span>));</div>
+<div class="line">    <a class="code hl_function" href="namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b">db::init</a>(bot);</div>
 <div class="line"> </div>
 <div class="line">    bot.on_ready([&amp;bot](<span class="keyword">const</span> dpp::ready_t&amp; event) -&gt; dpp::task&lt;void&gt; {</div>
 <div class="line"> </div>
@@ -138,7 +140,6 @@ Simple Queries</h2>
 <div class="line">        <span class="keyword">co_return</span>;</div>
 <div class="line">    });</div>
 <div class="line"> </div>
-<div class="line">    <a class="code hl_function" href="namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b">db::init</a>(bot);</div>
 <div class="line">    bot.start(dpp::st_wait);</div>
 <div class="line">}</div>
 <div class="ttc" id="anamespaceconfig_html_a3b6fc04da34bbdb59ec978612c865538"><div class="ttname"><a href="namespaceconfig.html#a3b6fc04da34bbdb59ec978612c865538">config::init</a></div><div class="ttdeci">void init(const std::string &amp;config_file)</div><div class="ttdoc">Initialise config file.</div></div>
@@ -226,7 +227,7 @@ Synchronous queries</h3>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Transactions</h3>
 <p><span class="tt">db::transaction()</span> and <span class="tt">db::co_transaction()</span> have been removed because independent queries do not reserve a connection across a sequence of statements. MySQL transactions belong to a connection, not a coroutine or a callback. With a connection pool, successive statements may execute on different connections. Even on the same connection, another caller’s statements may enter an open transaction or commit or roll back its work.</p>
-<p>Do not replace the removed helpers with separate <span class="tt">START TRANSACTION</span>, <span class="tt">COMMIT</span> or <span class="tt">ROLLBACK</span> calls through this wrapper. Where possible, express the operation as a single atomic SQL statement, such as an UPDATE or an upsert. For operations requiring multiple statements in a transaction, use a stored procedure that owns the entire transaction and handles rollback on error, or a separate database interface that reserves a connection exclusively for the transaction's lifetime. </p>
+<p>Do not replace the removed helpers with separate <span class="tt">START TRANSACTION</span>, <span class="tt">COMMIT</span> or <span class="tt">ROLLBACK</span> calls through this wrapper. Where possible, express the operation as a single atomic SQL statement, such as an UPDATE or an upsert. For operations requiring multiple statements in a transaction, use a stored procedure that owns the entire transaction and handles rollback on error. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

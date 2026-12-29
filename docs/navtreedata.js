@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "DPP-MySQL", "index.html", [
-    [ "A simple asynchronous MySQL wrapper for D++ bots", "index.html", "index" ],
+    [ "An asynchronous MySQL wrapper for D++ bots", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [

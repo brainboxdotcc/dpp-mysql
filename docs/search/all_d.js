@@ -8,5 +8,5 @@ var searchData=
   ['modify_5',['modify',['../classdb_1_1query__builder.html#a2c24e8ae8e9c7f2aec5f7734c01f9fb5',1,'db::query_builder']]],
   ['modulo_6',['modulo',['../namespacedb.html#ae62bfa4b86a55728b8cf0db2a5d9efb8a5dcb4a1ea5a35da52691d50c8313c333',1,'db']]],
   ['multiply_7',['multiply',['../namespacedb.html#ae62bfa4b86a55728b8cf0db2a5d9efb8a0fbe41b549bb236aabadebd7924379fd',1,'db']]],
-  ['mysql_20wrapper_20for_20d_20bots_8',['A simple asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]]
+  ['mysql_20wrapper_20for_20d_20bots_8',['An asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]]
 ];
