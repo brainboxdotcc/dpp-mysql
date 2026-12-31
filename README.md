@@ -1,6 +1,6 @@
 # dpp-mysql
 
-A lightweight, non-blocking MySQL and MariaDB client for [D++](https://dpp.dev/) bots. Version 3 speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.
+A lightweight, non-blocking MySQL and MariaDB client for [D++](https://dpp.dev/) bots. This library speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.
 
 Five independent connections share the D++ socket engine. Each maintains its own prepared statement cache, and completed queries are dispatched to the D++ thread pool. There are no dedicated database worker threads.
 
