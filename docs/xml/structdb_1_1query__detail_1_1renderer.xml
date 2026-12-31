@@ -51,7 +51,7 @@
         <link refid="structdb_1_1query__detail_1_1renderer"/>
       </node>
     </inheritancegraph>
-    <location file="query_builder.h" line="559" column="1" bodyfile="query_builder.h" bodystart="559" bodyend="-1"/>
+    <location file="include/dpp-mysql/query_builder.h" line="559" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="559" bodyend="-1"/>
     <listofallmembers>
     </listofallmembers>
   </compounddef>

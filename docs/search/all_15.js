@@ -1,11 +1,8 @@
 var searchData=
 [
-  ['union_5fall_0',['union_all',['../classdb_1_1union__builder.html#a289c83e439e71e2c95df1e80a4eb0225',1,'db::union_builder::union_all()'],['../classdb_1_1query__builder.html#a1a8db3c82060d0f7eb1f9bd06990fa1c',1,'db::query_builder::union_all()']]],
-  ['union_5fbuilder_1',['union_builder',['../classdb_1_1union__builder.html',1,'db::union_builder&lt; Left, Right, All &gt;'],['../classdb_1_1union__builder.html#a90429eb63bda9301662816e4e5cbdb5f',1,'db::union_builder::union_builder(Left left_query, Right right_query)']]],
-  ['union_5fwith_2',['union_with',['../classdb_1_1union__builder.html#a0a75c6e425841e15601992b01cf26edc',1,'db::union_builder::union_with()'],['../classdb_1_1query__builder.html#a9b456480da45e38acad0ee297841e7b9',1,'db::query_builder::union_with(Query query) &amp;&amp;']]],
-  ['update_3',['update',['../classdb_1_1query__builder.html#a8a614ab657df94d5dd933c275150ca32',1,'db::query_builder']]],
-  ['update_5fsql_4',['update_sql',['../classdb_1_1query__builder.html#ab953b66c203344ace9f0210e9cddcd74',1,'db::query_builder']]],
-  ['upsert_5',['upsert',['../classdb_1_1query__builder.html#ae148a1a89dcc0c6f4c02ba8914994beb',1,'db::query_builder::upsert() const'],['../classdb_1_1query__builder.html#a6c367a1cd8e1b4a566f836adb2c7993f',1,'db::query_builder::upsert() const']]],
-  ['upsert_5fsql_6',['upsert_sql',['../classdb_1_1query__builder.html#ab0ae3ba16f87b93377b21bb7d2421319',1,'db::query_builder::upsert_sql()'],['../classdb_1_1query__builder.html#aca559c9bcad8d07e753038063a998829',1,'db::query_builder::upsert_sql()']]],
-  ['using_20the_20wrapper_7',['Using the wrapper',['../index.html#autotoc_md3',1,'']]]
+  ['valid_5fidentifier_0',['valid_identifier',['../namespacedb_1_1query__detail.html#a1ea8ee37f57a6b61546b8a36eda2196b',1,'db::query_detail']]],
+  ['validate_5finsert_5fvalues_1',['validate_insert_values',['../classdb_1_1query__builder.html#a11976f4b8cebd1eadbbeabc17b959326',1,'db::query_builder']]],
+  ['value_2',['value',['../structdb_1_1fixed__string.html#a6cc03f7b80a3c537fa246e30bf97ebcc',1,'db::fixed_string']]],
+  ['values_3',['values',['../structdb_1_1query__detail_1_1node.html#a93417c20e16c96d5e52db781f4c58128',1,'db::query_detail::node::values'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a6b88d84ad2fc23ae1038ab2c4df29d45',1,'db::query_detail::dynamic_in_node::values']]],
+  ['view_4',['view',['../structdb_1_1fixed__string.html#a363dbded08047156503e6076e7fd75e4',1,'db::fixed_string']]]
 ];

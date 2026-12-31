@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['d_20bots_0',['An asynchronous MySQL wrapper for D++ bots',['../index.html',1,'']]],
-  ['dependencies_1',['Dependencies',['../index.html#autotoc_md2',1,'']]],
-  ['documentation_2',['Documentation',['../index.html#autotoc_md1',1,'']]]
+  ['executing_20queries_0',['Executing queries',['../index.html#autotoc_md2',1,'']]],
+  ['existing_20applications_1',['Existing applications',['../index.html#autotoc_md6',1,'']]]
 ];

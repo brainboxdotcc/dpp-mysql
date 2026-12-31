@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DPP-MySQL
+   <div id="projectname">DPP-MySQL<span id="projectnumber">&#160;3</span>
    </div>
    <div id="projectbrief">An extremely lightweight MySQL wrapper for D++ bots</div>
   </td>
@@ -120,7 +120,8 @@ $(function(){initNavTree('functions_func.html','',''); });
 <h3 class="doxsection"><a id="index_e" name="index_e"></a>- e -</h3><ul>
 <li>emplace_back()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#af55948e04805ad63260dda313ffa6a17">db::resultset</a></li>
 <li>empty()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#aff83375461c2464d3b1f112e45732e09">db::resultset</a></li>
-<li>end()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#af93c2af8068d3e2476184a43913d495f">db::resultset</a></li>
+<li>encode()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#adb30c3ab07c93758f157ae70e632d0e6">db::mysql_wire::framing</a></li>
+<li>end()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a0e9fe48e3129e176ddb77c45637febf3">db::mysql_wire::reader</a>, <a class="el" href="structdb_1_1resultset.html#af93c2af8068d3e2476184a43913d495f">db::resultset</a></li>
 <li>exists()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#ab51e06c218d169201d2c53f8567d2db9">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 </ul>
 
@@ -156,6 +157,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_l" name="index_l"></a>- l -</h3><ul>
+<li>length()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a0c2b0390b852bb220bea83d72b35e0c3">db::mysql_wire::reader</a></li>
 <li>limit()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#aca45e394ee29c3895821afa06cd7fe9a">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 </ul>
 
@@ -197,6 +199,11 @@ $(function(){initNavTree('functions_func.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_r" name="index_r"></a>- r -</h3><ul>
+<li>read_byte()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a87336c01446c073714dc8715f02799bf">db::mysql_wire::reader</a></li>
+<li>read_le()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#ad5e0fc43b5f295627a03558771c037db">db::mysql_wire::reader</a></li>
+<li>read_null_terminated_string()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a77f1d5079be6313c5660445ede6e7a1b">db::mysql_wire::reader</a></li>
+<li>read_string()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#abab4897507732b12d5044d11cebe3c13">db::mysql_wire::reader</a></li>
+<li>receive()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#ad7d61622dd826e30683479e6c9abebf0">db::mysql_wire::framing</a></li>
 <li>remove()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a0d8464a1fd909876f93b753c38ff9564">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>render()&#160;:&#160;<a class="el" href="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4.html#a7d4d9ebf2331aaf37871fcb6218615d6">db::query_detail::insert_renderer&lt; Columns, First &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_00_01_head_00_01_tail_8_8_8_01_4.html#a1837a543da0dc9b7bca3d0708c1732df">db::query_detail::insert_renderer&lt; Columns, First, Head, Tail... &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4.html#a6804572feaa230781fe78f88aea503ff">db::query_detail::renderer&lt; Kind, Separator, First &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4.html#aeca62212fce7b4a198cd2c4643425848">db::query_detail::renderer&lt; Kind, Separator, First, Head, Tail... &gt;</a></li>
 </ul>
@@ -220,6 +227,7 @@ $(function(){initNavTree('functions_func.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_t" name="index_t"></a>- t -</h3><ul>
+<li>take()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a1a8076e749cd06dae774129b9059c327">db::mysql_wire::reader</a></li>
 <li>to_sql()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a699418d1ec27f3e6b96ed634993808fa">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a>, <a class="el" href="classdb_1_1union__builder.html#a93fe6e16b3bc23b628fef05d277207e3">db::union_builder&lt; Left, Right, All &gt;</a></li>
 </ul>
 

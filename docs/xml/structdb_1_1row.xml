@@ -21,7 +21,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="42" column="14" bodyfile="database.h" bodystart="42" bodyend="45"/>
+        <location file="include/dpp-mysql/database.h" line="42" column="14" bodyfile="include/dpp-mysql/database.h" bodystart="42" bodyend="45"/>
       </memberdef>
       <memberdef kind="function" id="structdb_1_1row_1a638c6b52edf1c02e1f4340d5f82ed542" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
@@ -45,7 +45,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="48" column="4" bodyfile="database.h" bodystart="48" bodyend="55"/>
+        <location file="include/dpp-mysql/database.h" line="48" column="4" bodyfile="include/dpp-mysql/database.h" bodystart="48" bodyend="55"/>
       </memberdef>
       <memberdef kind="function" id="structdb_1_1row_1a9e4d1d313c59af539dca92497d1580a6" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -63,7 +63,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="57" column="7" bodyfile="database.h" bodystart="57" bodyend="59"/>
+        <location file="include/dpp-mysql/database.h" line="57" column="7" bodyfile="include/dpp-mysql/database.h" bodystart="57" bodyend="59"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-attrib">
@@ -137,7 +137,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="database.h" line="39" column="1" bodyfile="database.h" bodystart="39" bodyend="60"/>
+    <location file="include/dpp-mysql/database.h" line="39" column="1" bodyfile="include/dpp-mysql/database.h" bodystart="39" bodyend="60"/>
     <listofallmembers>
       <member refid="structdb_1_1row_1a2b9f068c523b681cf8152b72ffd06dd4" prot="public" virt="non-virtual"><scope>db::row</scope><name>at</name></member>
       <member refid="structdb_1_1row_1a9e4d1d313c59af539dca92497d1580a6" prot="public" virt="non-virtual"><scope>db::row</scope><name>boolean</name></member>

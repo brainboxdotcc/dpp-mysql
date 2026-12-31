@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DPP-MySQL
+   <div id="projectname">DPP-MySQL<span id="projectnumber">&#160;3</span>
    </div>
    <div id="projectbrief">An extremely lightweight MySQL wrapper for D++ bots</div>
   </td>
@@ -97,8 +97,8 @@ $(function(){initNavTree('namespaceconfig.html','',''); });
 Functions</h2></td></tr>
 <tr class="memitem:a3b6fc04da34bbdb59ec978612c865538" id="r_a3b6fc04da34bbdb59ec978612c865538"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b6fc04da34bbdb59ec978612c865538">init</a> (const std::string &amp;config_file)</td></tr>
 <tr class="memdesc:a3b6fc04da34bbdb59ec978612c865538"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialise config file.  <br /></td></tr>
-<tr class="memitem:ac53202840e1d6058fc2511e3c489b326" id="r_ac53202840e1d6058fc2511e3c489b326"><td class="memItemLeft" align="right" valign="top">json &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac53202840e1d6058fc2511e3c489b326">get</a> (const std::string &amp;key=&quot;&quot;)</td></tr>
-<tr class="memdesc:ac53202840e1d6058fc2511e3c489b326"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get all config values from a specific key.  <br /></td></tr>
+<tr class="memitem:ae2f39c32b41f74ab725a440d17203a25" id="r_ae2f39c32b41f74ab725a440d17203a25"><td class="memItemLeft" align="right" valign="top">dpp::json &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2f39c32b41f74ab725a440d17203a25">get</a> (const std::string &amp;key=&quot;&quot;)</td></tr>
+<tr class="memdesc:ae2f39c32b41f74ab725a440d17203a25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get all config values from a specific key.  <br /></td></tr>
 <tr class="memitem:a7948a6875d305616d8cebf8aaeeb6ae2" id="r_a7948a6875d305616d8cebf8aaeeb6ae2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7948a6875d305616d8cebf8aaeeb6ae2">exists</a> (const std::string &amp;key)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -126,14 +126,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ac53202840e1d6058fc2511e3c489b326" name="ac53202840e1d6058fc2511e3c489b326"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac53202840e1d6058fc2511e3c489b326">&#9670;&#160;</a></span>get()</h2>
+<a id="ae2f39c32b41f74ab725a440d17203a25" name="ae2f39c32b41f74ab725a440d17203a25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2f39c32b41f74ab725a440d17203a25">&#9670;&#160;</a></span>get()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">json &amp; config::get </td>
+          <td class="memname">dpp::json &amp; config::get </td>
           <td>(</td>
           <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span></td><td>)</td>
           <td></td>
@@ -148,7 +148,7 @@ Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>json&amp; configuration or empty container if not found </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>dpp::json&amp; configuration or empty container if not found </dd></dl>
 
 </div>
 </div>

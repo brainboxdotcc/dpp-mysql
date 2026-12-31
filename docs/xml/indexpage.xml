@@ -2,144 +2,99 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
   <compounddef id="indexpage" kind="page">
     <compoundname>index</compoundname>
-    <title>An asynchronous MySQL wrapper for D++ bots</title>
+    <title>dpp-mysql</title>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
 <para><anchor id="index_1md__r_e_a_d_m_e"/></para>
-<para>This wrapper is inspired by Eloquent and Entity Framework and is a slightly modified version of what is used in my own bots.</para>
-<para>Simply take the source files and add them to your D++ bot project.</para>
-<para>The wrapper provides coroutine and callback-based asynchronous queries. Queries use cached prepared statements with bound parameters to avoid repeatedly preparing the same SQL.</para>
-<para>Queries are executed by five background workers using a pool of five independent MySQL connections. Each connection has its own mutex and prepared-statement cache. Workers select an available connection in round-robin order and wait if all connections are busy.</para>
-<para>No support is offered for this software at present. Your mileage may vary. I have only ever used this wrapper on Linux.</para>
-<para><bold>Detecting and linking the dependencies (libmysqlclient.so etc) is currently your responsibility. No package management or build script is provided.</bold></para>
+<para>A lightweight, non-blocking MySQL and MariaDB client for <ulink url="https://dpp.dev/">D++</ulink> bots. Version 3 speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.</para>
+<para>Five independent connections share the D++ socket engine. Each maintains its own prepared statement cache, and completed queries are dispatched to the D++ thread pool. There are no dedicated database worker threads.</para>
+<para><ulink url="https://brainboxdotcc.github.io/dpp-mysql/">API documentation</ulink></para>
 <sect1 id="index_1autotoc_md1">
-<title>Documentation</title><para>Run <computeroutput>doxygen</computeroutput> to generate API documentation from the current headers.</para>
+<title>Using the library</title><para>Requires Linux, D++ 10.1, a C++20 compiler and OpenSSL (already a D++ dependency). Build D++ with coroutine support to use the coroutine API and query builder.</para>
+<para>Add dpp-mysql to your project as a Git submodule or source directory, then link against its CMake target:</para>
+<para><programlisting filename=".cmake"><codeline><highlight class="normal">add_subdirectory(dpp-mysql)</highlight></codeline>
+<codeline><highlight class="normal">add_executable(mybot<sp/>main.cpp)</highlight></codeline>
+<codeline><highlight class="normal">target_link_libraries(mybot<sp/>PRIVATE<sp/>dpp-mysql::dpp-mysql)</highlight></codeline>
+</programlisting></para>
+<para>The include directories and libraries are propagated by the CMake target. If D++ is already available as a CMake target, for example through <computeroutput>add_subdirectory(DPP)</computeroutput>, omit <computeroutput>find_package(dpp CONFIG REQUIRED)</computeroutput>.</para>
 </sect1>
 <sect1 id="index_1autotoc_md2">
-<title>Dependencies</title><para><itemizedlist>
-<listitem><para>libmysqlclient-dev</para>
-</listitem><listitem><para>D++</para>
-</listitem><listitem><para>fmtlib</para>
-</listitem><listitem><para>A C++20 compiler and D++ built with coroutine support for the query builder and asynchronous interface</para>
-</listitem></itemizedlist>
-</para>
-</sect1>
-<sect1 id="index_1autotoc_md3">
-<title>Using the wrapper</title><sect2 id="index_1autotoc_md4">
-<title>Simple Queries</title><para>This is an example of using the asynchronous interface:</para>
+<title>Executing queries</title><para>Initialise the database pool before starting the bot. The pool establishes and authenticates its connections on the D++ socket engine; queued queries run as connections become available.</para>
 <para><programlisting filename=".cpp"><codeline><highlight class="preprocessor">#include<sp/>&lt;dpp/dpp.h&gt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;database.h&quot;</highlight><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;config.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;dpp-mysql/database.h&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;iostream&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>main(</highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>argc,<sp/></highlight><highlight class="keywordtype">char</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>*argv[])<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="namespaceconfig_1a3b6fc04da34bbdb59ec978612c865538" kindref="member">config::init</ref>(</highlight><highlight class="stringliteral">&quot;config.json&quot;</highlight><highlight class="normal">);</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>dpp::cluster<sp/>bot(<ref refid="namespaceconfig_1ac53202840e1d6058fc2511e3c489b326" kindref="member">config::get</ref>(</highlight><highlight class="stringliteral">&quot;token&quot;</highlight><highlight class="normal">));</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" kindref="member">db::init</ref>(bot);</highlight></codeline>
+<codeline><highlight class="normal"></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>main()<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>dpp::cluster<sp/>bot(</highlight><highlight class="stringliteral">&quot;discord<sp/>bot<sp/>token&quot;</highlight><highlight class="normal">);</highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>bot.on_ready([&amp;bot](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>dpp::ready_t&amp;<sp/>event)<sp/>-&gt;<sp/>dpp::task&lt;void&gt;<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!<ref refid="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" kindref="member">db::init</ref>(bot,<sp/></highlight><highlight class="stringliteral">&quot;localhost&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;username&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;password&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;schema&quot;</highlight><highlight class="normal">))<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>1;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>bigtable<sp/>WHERE<sp/>bar<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;baz&quot;</highlight><highlight class="normal"><sp/>});</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>bot.on_ready([](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>dpp::ready_t&amp;<sp/>event)<sp/>-&gt;<sp/>dpp::task&lt;void&gt;<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">db::paramlist</ref><sp/>params{</highlight><highlight class="stringliteral">&quot;baz&quot;</highlight><highlight class="normal">};</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>bigtable<sp/>WHERE<sp/>bar<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>params);</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!rs.ok())<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;SQL<sp/>error:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>rs.error<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cerr<sp/>&lt;&lt;<sp/>rs.error<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">co_return</highlight><highlight class="normal">;</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;Number<sp/>of<sp/>rows<sp/>returned:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>rs.size()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!rs.empty())<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;First<sp/>row<sp/>&apos;bar&apos;<sp/>value:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>rs[0].at(</highlight><highlight class="stringliteral">&quot;bar&quot;</highlight><highlight class="normal">)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>row<sp/>:<sp/>rs)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/>row.at(</highlight><highlight class="stringliteral">&quot;bar&quot;</highlight><highlight class="normal">)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">co_return</highlight><highlight class="normal">;</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/>});</highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/>bot.start(dpp::st_wait);</highlight></codeline>
 <codeline><highlight class="normal">}</highlight></codeline>
 </programlisting></para>
-<para>Also create a <computeroutput>config.json</computeroutput> file. To use unix sockets to connect, set the port value to <computeroutput>0</computeroutput> and the hostname value to <computeroutput>localhost</computeroutput>.</para>
-<para><programlisting filename=".json"><codeline><highlight class="normal">{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;token&quot;:<sp/>&quot;discord<sp/>bot<sp/>token&quot;,</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>&quot;database&quot;:<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;host&quot;:<sp/>&quot;hostname&quot;,</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;username&quot;:<sp/>&quot;database<sp/>username&quot;,</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;password&quot;:<sp/>&quot;database<sp/>password&quot;,</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;database&quot;:<sp/>&quot;schema<sp/>name&quot;,</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;port&quot;:<sp/>0,</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&quot;socket&quot;:<sp/>&quot;/path/to/mysqld.sock&quot;</highlight></codeline>
+<para>For a Unix socket connection, pass <computeroutput>0</computeroutput> as the port and the socket path as the final argument to <computeroutput><ref refid="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" kindref="member">db::init()</ref></computeroutput>. TCP connections use port 3306 by default. Both <computeroutput>mysql_native_password</computeroutput> and <computeroutput>caching_sha2_password</computeroutput> authentication are supported.</para>
+<para>TCP connections are not encrypted by TLS. Use a Unix socket or a trusted, private connection to the database server.</para>
+<sect2 id="index_1autotoc_md3">
+<title>Callback-based queries</title><para><programlisting filename=".cpp"><codeline><highlight class="normal"><ref refid="namespacedb_1aeb0f9df97c2f20440869770847ecde04" kindref="member">db::query_callback</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>balance<sp/>FROM<sp/>accounts<sp/>WHERE<sp/>user_id<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{user_id},<sp/>[](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structdb_1_1resultset" kindref="compound">db::resultset</ref>&amp;<sp/>rs)<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(rs.ok()<sp/>&amp;&amp;<sp/>!rs.empty())<sp/>{</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/>rs[0].number&lt;</highlight><highlight class="keywordtype">long</highlight><highlight class="normal">&gt;(</highlight><highlight class="stringliteral">&quot;balance&quot;</highlight><highlight class="normal">)<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline><highlight class="normal">}</highlight></codeline>
-</programlisting></para>
-</sect2>
-<sect2 id="index_1autotoc_md5">
-<title>Callback-based queries</title><para>Use <computeroutput><ref refid="namespacedb_1aeb0f9df97c2f20440869770847ecde04" kindref="member">db::query_callback()</ref></computeroutput> when a coroutine is not available. The callback runs on a database worker thread; keep it short and avoid blocking it.</para>
-<para><programlisting filename=".cpp"><codeline><highlight class="normal"><ref refid="namespacedb_1aeb0f9df97c2f20440869770847ecde04" kindref="member">db::query_callback</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>accounts<sp/>WHERE<sp/>user_id<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{user_id},<sp/>[](</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="structdb_1_1resultset" kindref="compound">db::resultset</ref>&amp;<sp/>rs)<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!rs.ok())<sp/>{</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cerr<sp/>&lt;&lt;<sp/>rs.error<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal">;</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/>rs.size()<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;<sp/>rows<sp/>returned\n&quot;</highlight><highlight class="normal">;</highlight></codeline>
 <codeline><highlight class="normal">});</highlight></codeline>
 </programlisting></para>
-<para>For INSERT, UPDATE and DELETE statements, use <computeroutput>rs.affected_rows</computeroutput> to obtain the affected row count. Check <computeroutput>rs.ok()</computeroutput> before using the result.</para>
+<para>Both APIs bind parameters to server-side prepared statements and return the same result type. Each result contains an error string, affected row count and last insert ID. Rows expose <computeroutput>at()</computeroutput>, <computeroutput>number()</computeroutput> and <computeroutput>boolean()</computeroutput>; SQL NULL and missing fields are represented by empty strings.</para>
 </sect2>
-<sect2 id="index_1autotoc_md6">
-<title>Compile-time query builder (C++20)</title><para>Include <computeroutput>query_builder.h</computeroutput> alongside <computeroutput>database.h</computeroutput>. The header-only builder generates SQL from compile-time identifiers and typed operators, and binds runtime values using the existing prepared-statement API. It returns the same <computeroutput><ref refid="structdb_1_1resultset" kindref="compound">db::resultset</ref></computeroutput> as <computeroutput><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query()</ref></computeroutput>. It is not an ORM and does not require entity classes.</para>
-<para><programlisting filename=".cpp"><codeline><highlight class="preprocessor">#include<sp/>&quot;query_builder.h&quot;</highlight><highlight class="normal"></highlight></codeline>
+</sect1>
+<sect1 id="index_1autotoc_md4">
+<title>Query builder</title><para>The C++20 query builder constructs SQL at compile time from table names, column names and typed operators, binding values at runtime.</para>
+<para><programlisting filename=".cpp"><codeline><highlight class="preprocessor">#include<sp/>&lt;dpp-mysql/query_builder.h&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal"></highlight></codeline>
 <codeline><highlight class="normal"></highlight><highlight class="keyword">using<sp/></highlight><highlight class="normal">accounts<sp/>=<sp/><ref refid="classdb_1_1query__builder" kindref="compound">db::query_builder</ref>&lt;</highlight><highlight class="stringliteral">&quot;accounts&quot;</highlight><highlight class="normal">&gt;;</highlight></codeline>
-<codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="comment">//<sp/>Inside<sp/>a<sp/>coroutine:</highlight><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>accounts()</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.<ref refid="classdb_1_1query__builder_1a423e3b57aa1fe7cd4fc0012aa1ee4166" kindref="member">where</ref>&lt;</highlight><highlight class="stringliteral">&quot;user_id&quot;</highlight><highlight class="normal">&gt;(</highlight><highlight class="keyword">event</highlight><highlight class="normal">.command.usr.id)</highlight></codeline>
+</programlisting></para>
+<para>Inside a coroutine:</para>
+<para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>accounts()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.select&lt;</highlight><highlight class="stringliteral">&quot;user_id&quot;</highlight><highlight class="normal">,<sp/></highlight><highlight class="stringliteral">&quot;balance&quot;</highlight><highlight class="normal">&gt;()</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.where&lt;&quot;balance&quot;,<sp/>db::gt&gt;(0)</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.order_by&lt;</highlight><highlight class="stringliteral">&quot;balance&quot;</highlight><highlight class="normal">,<sp/><ref refid="namespacedb_1a78739b1e359593fd6a62fc30b35fb418" kindref="member">db::desc</ref>&gt;()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.limit&lt;10&gt;()</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.get();</highlight></codeline>
 </programlisting></para>
-<para>Equality is the default comparison. D++ snowflakes are accepted directly and normalised to unsigned 64-bit parameters. Table aliases are optional; <computeroutput><ref refid="namespacedb_1a3d047dafa614dd7c9127468d4421c156" kindref="member">db::table</ref>&lt;&quot;accounts&quot;&gt;()</computeroutput> is equivalent to constructing the alias above. Applications can keep their own aliases in a separate header.</para>
-<para><programlisting filename=".cpp"><codeline><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>accounts()</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.set&lt;</highlight><highlight class="stringliteral">&quot;user_id&quot;</highlight><highlight class="normal">&gt;(</highlight><highlight class="keyword">event</highlight><highlight class="normal">.command.usr.id)</highlight></codeline>
+<para>Insert a row, or increment its balance atomically if it already exists:</para>
+<para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>accounts()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.set&lt;</highlight><highlight class="stringliteral">&quot;user_id&quot;</highlight><highlight class="normal">&gt;(user_id)</highlight></codeline>
 <codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.set&lt;&quot;balance&quot;&gt;(100)</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.insert();</highlight></codeline>
-<codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>accounts()</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.where&lt;</highlight><highlight class="stringliteral">&quot;user_id&quot;</highlight><highlight class="normal">&gt;(</highlight><highlight class="keyword">event</highlight><highlight class="normal">.command.usr.id)</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.increment&lt;&quot;balance&quot;&gt;(10)</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.update();</highlight></codeline>
-<codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/>accounts()</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.where&lt;</highlight><highlight class="stringliteral">&quot;user_id&quot;</highlight><highlight class="normal">&gt;(</highlight><highlight class="keyword">event</highlight><highlight class="normal">.command.usr.id)</highlight></codeline>
-<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.remove();</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.on_duplicate_key()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.increment_from_insert&lt;</highlight><highlight class="stringliteral">&quot;balance&quot;</highlight><highlight class="normal">&gt;()</highlight></codeline>
+<codeline><highlight class="normal"><sp/><sp/><sp/><sp/>.upsert();</highlight></codeline>
 </programlisting></para>
-<para><computeroutput>set_now&lt;&quot;column&quot;&gt;()</computeroutput> uses MySQL <computeroutput>NOW()</computeroutput>, not an integer Unix timestamp. Unfiltered updates and deletes require explicit <computeroutput>allow_all()</computeroutput>. The builder also supports projections, joins, aggregates, grouped predicates, subqueries, ordering, limits, offsets, upserts and UNION/UNION ALL.</para>
-<para>Fixed-size <computeroutput>IN</computeroutput> lists use <computeroutput>where_in&lt;&quot;column&quot;&gt;(std::array{1, 2, 3})</computeroutput>. Runtime-sized lists use <computeroutput>where_in_dynamic&lt;&quot;column&quot;&gt;(values)</computeroutput>; empty dynamic lists throw <computeroutput>std::invalid_argument</computeroutput>. Dynamic lists are not supported inside subqueries or unions.</para>
-<para>Use <computeroutput>co_await accounts().where&lt;&quot;user_id&quot;&gt;(user_id).exists()</computeroutput> to check whether matching rows exist. This executes a <computeroutput>COUNT(*)</computeroutput> query and returns a <computeroutput>bool</computeroutput>. Use <computeroutput>count_rows()</computeroutput> to retrieve the count as a resultset.</para>
-<para>Use <computeroutput>to_sql()</computeroutput> to inspect a SELECT without executing it. Identifiers are checked for valid syntax, not against the live database schema. For specialised SQL, continue to use <computeroutput><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query()</ref></computeroutput> directly.</para>
-</sect2>
-<sect2 id="index_1autotoc_md7">
-<title>Result sets</title><para>Each result contains <computeroutput>error</computeroutput>, <computeroutput>affected_rows</computeroutput> and <computeroutput>insert_id</computeroutput>. Use <computeroutput>ok()</computeroutput> to check whether the query succeeded. Rows support <computeroutput>at()</computeroutput>, <computeroutput>number()</computeroutput> and <computeroutput>boolean()</computeroutput> for string, integer and boolean values. Missing fields return an empty string; an invalid row index returns an empty row.</para>
-</sect2>
-<sect2 id="index_1autotoc_md8">
-<title>Stored procedures</title><para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1af06dad7bc1fa477b7062150200f65d0a" kindref="member">db::call</ref>&lt;</highlight><highlight class="stringliteral">&quot;refresh_account&quot;</highlight><highlight class="normal">&gt;(</highlight><highlight class="keyword">event</highlight><highlight class="normal">.command.usr.id);</highlight></codeline>
+<para>Joins, aggregates, subqueries, grouped predicates and unions are also supported. Unfiltered updates and deletes require an explicit <computeroutput>allow_all()</computeroutput>. Use <computeroutput>to_sql()</computeroutput> to inspect a SELECT without executing it.</para>
+<sect2 id="index_1autotoc_md5">
+<title>Stored procedures</title><para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1af06dad7bc1fa477b7062150200f65d0a" kindref="member">db::call</ref>&lt;</highlight><highlight class="stringliteral">&quot;refresh_account&quot;</highlight><highlight class="normal">&gt;(user_id);</highlight></codeline>
 </programlisting></para>
-<para>The procedure name is validated at compile time and arguments are bound as prepared-statement parameters. <computeroutput><ref refid="namespacedb_1a349dd665d284da946b5a739e9b9f6345" kindref="member">db::call_procedure()</ref></computeroutput> also accepts a runtime procedure name and a <computeroutput><ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">db::paramlist</ref></computeroutput>. The first row-producing result set is returned; subsequent result sets are drained, not exposed separately.</para>
+<para>The first result set is returned and subsequent results are drained before the connection is reused. Use <computeroutput><ref refid="namespacedb_1a349dd665d284da946b5a739e9b9f6345" kindref="member">db::call_procedure()</ref></computeroutput> for a procedure name supplied at runtime.</para>
+<para>Transactions belong to a connection, not a coroutine. Separate queries through a connection pool do not form a transaction. Use a stored procedure to execute a multi-statement transaction on a single connection.</para>
 </sect2>
-<sect2 id="index_1autotoc_md9">
-<title>Migrating from the previous version</title><sect3 id="index_1autotoc_md10">
-<title>Synchronous queries</title><para>The blocking <computeroutput>db::query()</computeroutput> overloads have been removed. Executing SQL on a D++ event thread can stall event processing while waiting for the connection mutex, network I/O or the database itself. Under load, this can delay unrelated interactions and exhaust available event threads.</para>
-<para>Replace synchronous calls with <computeroutput>co_await <ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query()</ref></computeroutput> inside a coroutine:</para>
-<para><programlisting filename=".cpp"><codeline><highlight class="comment">//<sp/>Before:</highlight><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/>db::query(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>accounts<sp/>WHERE<sp/>user_id<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{user_id});</highlight></codeline>
-<codeline><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="comment">//<sp/>After:</highlight><highlight class="normal"></highlight></codeline>
-<codeline><highlight class="normal"></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>accounts<sp/>WHERE<sp/>user_id<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{user_id});</highlight></codeline>
-</programlisting></para>
-<para>Use <computeroutput><ref refid="namespacedb_1aeb0f9df97c2f20440869770847ecde04" kindref="member">db::query_callback()</ref></computeroutput> in non-coroutine code. Do not block waiting for the callback: continue the dependent work inside it instead. The synchronous result-cache overload taking a lifetime has also been removed; applications requiring result caching must manage it separately. Prepared-statement caching remains available.</para>
-<para>The global <computeroutput>db::error()</computeroutput> and <computeroutput>db::affected_rows()</computeroutput> accessors have been removed because another query can overwrite their values before the caller reads them. Use the returned resultset&apos;s <computeroutput>error</computeroutput>, <computeroutput>ok()</computeroutput> and <computeroutput>affected_rows</computeroutput> members instead.</para>
-</sect3>
-<sect3 id="index_1autotoc_md11">
-<title>Transactions</title><para><computeroutput>db::transaction()</computeroutput> and <computeroutput>db::co_transaction()</computeroutput> have been removed because independent queries do not reserve a connection across a sequence of statements. MySQL transactions belong to a connection, not a coroutine or a callback. With a connection pool, successive statements may execute on different connections. Even on the same connection, another caller’s statements may enter an open transaction or commit or roll back its work.</para>
-<para>Do not replace the removed helpers with separate <computeroutput>START TRANSACTION</computeroutput>, <computeroutput>COMMIT</computeroutput> or <computeroutput>ROLLBACK</computeroutput> calls through this wrapper. Where possible, express the operation as a single atomic SQL statement, such as an UPDATE or an upsert. For operations requiring multiple statements in a transaction, use a stored procedure that owns the entire transaction and handles rollback on error. </para>
-</sect3>
-</sect2>
+</sect1>
+<sect1 id="index_1autotoc_md6">
+<title>Existing applications</title><para>The coroutine and callback interfaces, result types and query builder remain available. Change your includes to <computeroutput>&lt;dpp-mysql/database.h&gt;</computeroutput> and <computeroutput>&lt;dpp-mysql/query_builder.h&gt;</computeroutput> and link against the CMake library instead of compiling the source files into your application.</para>
+<para>The original <computeroutput><ref refid="namespaceconfig_1a3b6fc04da34bbdb59ec978612c865538" kindref="member">config::init()</ref></computeroutput> and <computeroutput>db::init(bot)</computeroutput> configuration-file interface is still available through <computeroutput>&lt;dpp-mysql/config.h&gt;</computeroutput>. New applications can supply their own connection settings directly.</para>
+<para>For the complete API, see the <ulink url="https://brainboxdotcc.github.io/dpp-mysql/">Doxygen documentation</ulink>. Run <computeroutput>doxygen</computeroutput> from the source directory to regenerate it locally.</para>
+<para>No support is offered for this software at present. </para>
 </sect1>
     </detaileddescription>
     <location file="README.md"/>

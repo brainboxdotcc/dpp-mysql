@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.14.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>DPP-MySQL: An asynchronous MySQL wrapper for D++ bots</title>
+<title>DPP-MySQL: dpp-mysql</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DPP-MySQL
+   <div id="projectname">DPP-MySQL<span id="projectnumber">&#160;3</span>
    </div>
    <div id="projectbrief">An extremely lightweight MySQL wrapper for D++ bots</div>
   </td>
@@ -89,145 +89,100 @@ $(function(){initNavTree('index.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">An asynchronous MySQL wrapper for D++ bots </div></div>
+  <div class="headertitle"><div class="title">dpp-mysql </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
-<p>This wrapper is inspired by Eloquent and Entity Framework and is a slightly modified version of what is used in my own bots.</p>
-<p>Simply take the source files and add them to your D++ bot project.</p>
-<p>The wrapper provides coroutine and callback-based asynchronous queries. Queries use cached prepared statements with bound parameters to avoid repeatedly preparing the same SQL.</p>
-<p>Queries are executed by five background workers using a pool of five independent MySQL connections. Each connection has its own mutex and prepared-statement cache. Workers select an available connection in round-robin order and wait if all connections are busy.</p>
-<p>No support is offered for this software at present. Your mileage may vary. I have only ever used this wrapper on Linux.</p>
-<p><b>Detecting and linking the dependencies (libmysqlclient.so etc) is currently your responsibility. No package management or build script is provided.</b></p>
+<p>A lightweight, non-blocking MySQL and MariaDB client for <a href="https://dpp.dev/">D++</a> bots. Version 3 speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.</p>
+<p>Five independent connections share the D++ socket engine. Each maintains its own prepared statement cache, and completed queries are dispatched to the D++ thread pool. There are no dedicated database worker threads.</p>
+<p><a href="https://brainboxdotcc.github.io/dpp-mysql/">API documentation</a></p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
-Documentation</h1>
-<p>Run <span class="tt">doxygen</span> to generate API documentation from the current headers.</p>
+Using the library</h1>
+<p>Requires Linux, D++ 10.1, a C++20 compiler and OpenSSL (already a D++ dependency). Build D++ with coroutine support to use the coroutine API and query builder.</p>
+<p>Add dpp-mysql to your project as a Git submodule or source directory, then link against its CMake target:</p>
+<div class="fragment"><div class="line">add_subdirectory(dpp-mysql)</div>
+<div class="line">add_executable(mybot main.cpp)</div>
+<div class="line">target_link_libraries(mybot PRIVATE dpp-mysql::dpp-mysql)</div>
+</div><!-- fragment --><p>The include directories and libraries are propagated by the CMake target. If D++ is already available as a CMake target, for example through <span class="tt">add_subdirectory(DPP)</span>, omit <span class="tt">find_package(dpp CONFIG REQUIRED)</span>.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
-Dependencies</h1>
-<ul>
-<li>libmysqlclient-dev</li>
-<li>D++</li>
-<li>fmtlib</li>
-<li>A C++20 compiler and D++ built with coroutine support for the query builder and asynchronous interface</li>
-</ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
-Using the wrapper</h1>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
-Simple Queries</h2>
-<p>This is an example of using the asynchronous interface:</p>
+Executing queries</h1>
+<p>Initialise the database pool before starting the bot. The pool establishes and authenticates its connections on the D++ socket engine; queued queries run as connections become available.</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;dpp/dpp.h&gt;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;database.h&quot;</span></div>
-<div class="line"><span class="preprocessor">#include &quot;config.h&quot;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;dpp-mysql/database.h&gt;</span></div>
+<div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> main(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span> <span class="keyword">const</span> *argv[]) {</div>
-<div class="line">    <a class="code hl_function" href="namespaceconfig.html#a3b6fc04da34bbdb59ec978612c865538">config::init</a>(<span class="stringliteral">&quot;config.json&quot;</span>);</div>
-<div class="line">    dpp::cluster bot(<a class="code hl_function" href="namespaceconfig.html#ac53202840e1d6058fc2511e3c489b326">config::get</a>(<span class="stringliteral">&quot;token&quot;</span>));</div>
-<div class="line">    <a class="code hl_function" href="namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b">db::init</a>(bot);</div>
+<div class="line"><span class="keywordtype">int</span> main() {</div>
+<div class="line">    dpp::cluster bot(<span class="stringliteral">&quot;discord bot token&quot;</span>);</div>
 <div class="line"> </div>
-<div class="line">    bot.on_ready([&amp;bot](<span class="keyword">const</span> dpp::ready_t&amp; event) -&gt; dpp::task&lt;void&gt; {</div>
+<div class="line">    <span class="keywordflow">if</span> (!<a class="code hl_function" href="namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b">db::init</a>(bot, <span class="stringliteral">&quot;localhost&quot;</span>, <span class="stringliteral">&quot;username&quot;</span>, <span class="stringliteral">&quot;password&quot;</span>, <span class="stringliteral">&quot;schema&quot;</span>)) {</div>
+<div class="line">        <span class="keywordflow">return</span> 1;</div>
+<div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">        <span class="keyword">auto</span> rs = <span class="keyword">co_await</span> <a class="code hl_function" href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0">db::co_query</a>(<span class="stringliteral">&quot;SELECT * FROM bigtable WHERE bar = ?&quot;</span>, { <span class="stringliteral">&quot;baz&quot;</span> });</div>
+<div class="line">    bot.on_ready([](<span class="keyword">const</span> dpp::ready_t&amp; event) -&gt; dpp::task&lt;void&gt; {</div>
+<div class="line">        <a class="code hl_typedef" href="namespacedb.html#a7b5e531e0018b5787cbc6fff68d39a30">db::paramlist</a> params{<span class="stringliteral">&quot;baz&quot;</span>};</div>
+<div class="line">        <span class="keyword">auto</span> rs = <span class="keyword">co_await</span> <a class="code hl_function" href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0">db::co_query</a>(<span class="stringliteral">&quot;SELECT * FROM bigtable WHERE bar = ?&quot;</span>, params);</div>
 <div class="line">        <span class="keywordflow">if</span> (!rs.ok()) {</div>
-<div class="line">            std::cout &lt;&lt; <span class="stringliteral">&quot;SQL error: &quot;</span> &lt;&lt; rs.error &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">            std::cerr &lt;&lt; rs.error &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">            <span class="keyword">co_return</span>;</div>
 <div class="line">        }</div>
 <div class="line"> </div>
-<div class="line">        std::cout &lt;&lt; <span class="stringliteral">&quot;Number of rows returned: &quot;</span> &lt;&lt; rs.size() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">        <span class="keywordflow">if</span> (!rs.empty()) {</div>
-<div class="line">            std::cout &lt;&lt; <span class="stringliteral">&quot;First row &#39;bar&#39; value: &quot;</span> &lt;&lt; rs[0].at(<span class="stringliteral">&quot;bar&quot;</span>) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line">        <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; row : rs) {</div>
+<div class="line">            std::cout &lt;&lt; row.at(<span class="stringliteral">&quot;bar&quot;</span>) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">        }</div>
-<div class="line"> </div>
-<div class="line">        <span class="keyword">co_return</span>;</div>
 <div class="line">    });</div>
 <div class="line"> </div>
 <div class="line">    bot.start(dpp::st_wait);</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespaceconfig_html_a3b6fc04da34bbdb59ec978612c865538"><div class="ttname"><a href="namespaceconfig.html#a3b6fc04da34bbdb59ec978612c865538">config::init</a></div><div class="ttdeci">void init(const std::string &amp;config_file)</div><div class="ttdoc">Initialise config file.</div></div>
-<div class="ttc" id="anamespaceconfig_html_ac53202840e1d6058fc2511e3c489b326"><div class="ttname"><a href="namespaceconfig.html#ac53202840e1d6058fc2511e3c489b326">config::get</a></div><div class="ttdeci">json &amp; get(const std::string &amp;key=&quot;&quot;)</div><div class="ttdoc">Get all config values from a specific key.</div></div>
-<div class="ttc" id="anamespacedb_html_a4c9dc5302fc9c6a777f5aa5ce9666ca0"><div class="ttname"><a href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0">db::co_query</a></div><div class="ttdeci">dpp::async&lt; resultset &gt; co_query(const std::string &amp;format, const paramlist &amp;parameters={})</div><div class="ttdoc">Run a mysql query, with automatic escaping of parameters to prevent SQL injection....</div></div>
-<div class="ttc" id="anamespacedb_html_a8a004a2115b829e9f7258f4f65fcbe0b"><div class="ttname"><a href="namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b">db::init</a></div><div class="ttdeci">void init(dpp::cluster &amp;bot)</div><div class="ttdoc">Initialise database connection.</div></div>
-</div><!-- fragment --><p>Also create a <span class="tt">config.json</span> file. To use unix sockets to connect, set the port value to <span class="tt">0</span> and the hostname value to <span class="tt">localhost</span>.</p>
-<div class="fragment"><div class="line">{</div>
-<div class="line">    &quot;token&quot;: &quot;discord bot token&quot;,</div>
-<div class="line">    &quot;database&quot;: {</div>
-<div class="line">        &quot;host&quot;: &quot;hostname&quot;,</div>
-<div class="line">        &quot;username&quot;: &quot;database username&quot;,</div>
-<div class="line">        &quot;password&quot;: &quot;database password&quot;,</div>
-<div class="line">        &quot;database&quot;: &quot;schema name&quot;,</div>
-<div class="line">        &quot;port&quot;: 0,</div>
-<div class="line">        &quot;socket&quot;: &quot;/path/to/mysqld.sock&quot;</div>
-<div class="line">    }</div>
-<div class="line">}</div>
-</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+<div class="ttc" id="anamespacedb_html_a4c9dc5302fc9c6a777f5aa5ce9666ca0"><div class="ttname"><a href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0">db::co_query</a></div><div class="ttdeci">dpp::async&lt; resultset &gt; co_query(const std::string &amp;format, const paramlist &amp;parameters={})</div><div class="ttdoc">Execute a server-side prepared statement asynchronously with bound parameters. Completes its dpp::asy...</div></div>
+<div class="ttc" id="anamespacedb_html_a7b5e531e0018b5787cbc6fff68d39a30"><div class="ttname"><a href="namespacedb.html#a7b5e531e0018b5787cbc6fff68d39a30">db::paramlist</a></div><div class="ttdeci">std::vector&lt; parameter_type &gt; paramlist</div><div class="ttdoc">A list of database query parameters. These will be translated into prepared statement arguments.</div><div class="ttdef"><b>Definition</b> database.h:179</div></div>
+<div class="ttc" id="anamespacedb_html_a8a004a2115b829e9f7258f4f65fcbe0b"><div class="ttname"><a href="namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b">db::init</a></div><div class="ttdeci">void init(dpp::cluster &amp;bot)</div><div class="ttdoc">Initialise the database connection pool from the JSON configuration.</div></div>
+</div><!-- fragment --><p>For a Unix socket connection, pass <span class="tt">0</span> as the port and the socket path as the final argument to <span class="tt">db::init()</span>. TCP connections use port 3306 by default. Both <span class="tt">mysql_native_password</span> and <span class="tt">caching_sha2_password</span> authentication are supported.</p>
+<p>TCP connections are not encrypted by TLS. Use a Unix socket or a trusted, private connection to the database server.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
 Callback-based queries</h2>
-<p>Use <span class="tt">db::query_callback()</span> when a coroutine is not available. The callback runs on a database worker thread; keep it short and avoid blocking it.</p>
-<div class="fragment"><div class="line"><a class="code hl_function" href="namespacedb.html#aeb0f9df97c2f20440869770847ecde04">db::query_callback</a>(<span class="stringliteral">&quot;SELECT * FROM accounts WHERE user_id = ?&quot;</span>, {user_id}, [](<span class="keyword">const</span> <a class="code hl_struct" href="structdb_1_1resultset.html">db::resultset</a>&amp; rs) {</div>
-<div class="line">    <span class="keywordflow">if</span> (!rs.ok()) {</div>
-<div class="line">        std::cerr &lt;&lt; rs.error &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
-<div class="line">        <span class="keywordflow">return</span>;</div>
+<div class="fragment"><div class="line"><a class="code hl_function" href="namespacedb.html#aeb0f9df97c2f20440869770847ecde04">db::query_callback</a>(<span class="stringliteral">&quot;SELECT balance FROM accounts WHERE user_id = ?&quot;</span>, {user_id}, [](<span class="keyword">const</span> <a class="code hl_struct" href="structdb_1_1resultset.html">db::resultset</a>&amp; rs) {</div>
+<div class="line">    <span class="keywordflow">if</span> (rs.ok() &amp;&amp; !rs.empty()) {</div>
+<div class="line">        std::cout &lt;&lt; rs[0].number&lt;<span class="keywordtype">long</span>&gt;(<span class="stringliteral">&quot;balance&quot;</span>) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    }</div>
-<div class="line">    std::cout &lt;&lt; rs.size() &lt;&lt; <span class="stringliteral">&quot; rows returned\n&quot;</span>;</div>
 <div class="line">});</div>
-<div class="ttc" id="anamespacedb_html_aeb0f9df97c2f20440869770847ecde04"><div class="ttname"><a href="namespacedb.html#aeb0f9df97c2f20440869770847ecde04">db::query_callback</a></div><div class="ttdeci">void query_callback(const std::string &amp;format, const paramlist &amp;parameters, const sql_query_callback &amp;cb)</div><div class="ttdoc">Run a mysql query asynchronously, with automatic escaping of parameters to prevent SQL injection....</div></div>
+<div class="ttc" id="anamespacedb_html_aeb0f9df97c2f20440869770847ecde04"><div class="ttname"><a href="namespacedb.html#aeb0f9df97c2f20440869770847ecde04">db::query_callback</a></div><div class="ttdeci">void query_callback(const std::string &amp;format, const paramlist &amp;parameters, const sql_query_callback &amp;cb)</div><div class="ttdoc">Execute a server-side prepared statement asynchronously with bound parameters.</div></div>
 <div class="ttc" id="astructdb_1_1resultset_html"><div class="ttname"><a href="structdb_1_1resultset.html">db::resultset</a></div><div class="ttdoc">Definition of a result set. Supports iteration and accessing its rows via operator[] and at()....</div><div class="ttdef"><b>Definition</b> database.h:67</div></div>
-</div><!-- fragment --><p>For INSERT, UPDATE and DELETE statements, use <span class="tt">rs.affected_rows</span> to obtain the affected row count. Check <span class="tt">rs.ok()</span> before using the result.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
-Compile-time query builder (C++20)</h2>
-<p>Include <span class="tt">query_builder.h</span> alongside <span class="tt">database.h</span>. The header-only builder generates SQL from compile-time identifiers and typed operators, and binds runtime values using the existing prepared-statement API. It returns the same <span class="tt">db::resultset</span> as <span class="tt">db::co_query()</span>. It is not an ORM and does not require entity classes.</p>
-<div class="fragment"><div class="line"><span class="preprocessor">#include &quot;query_builder.h&quot;</span></div>
+</div><!-- fragment --><p>Both APIs bind parameters to server-side prepared statements and return the same result type. Each result contains an error string, affected row count and last insert ID. Rows expose <span class="tt">at()</span>, <span class="tt">number()</span> and <span class="tt">boolean()</span>; SQL NULL and missing fields are represented by empty strings.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Query builder</h1>
+<p>The C++20 query builder constructs SQL at compile time from table names, column names and typed operators, binding values at runtime.</p>
+<div class="fragment"><div class="line"><span class="preprocessor">#include &lt;dpp-mysql/query_builder.h&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">using </span>accounts = <a class="code hl_class" href="classdb_1_1query__builder.html">db::query_builder</a>&lt;<span class="stringliteral">&quot;accounts&quot;</span>&gt;;</div>
-<div class="line"> </div>
-<div class="line"><span class="comment">// Inside a coroutine:</span></div>
-<div class="line"><span class="keyword">auto</span> rs = <span class="keyword">co_await</span> accounts()</div>
-<div class="line">    .<a class="code hl_function" href="classdb_1_1query__builder.html#a423e3b57aa1fe7cd4fc0012aa1ee4166">where</a>&lt;<span class="stringliteral">&quot;user_id&quot;</span>&gt;(<span class="keyword">event</span>.command.usr.id)</div>
+<div class="ttc" id="aclassdb_1_1query__builder_html"><div class="ttname"><a href="classdb_1_1query__builder.html">db::query_builder</a></div><div class="ttdoc">Query builder type.</div><div class="ttdef"><b>Definition</b> query_builder.h:769</div></div>
+</div><!-- fragment --><p>Inside a coroutine:</p>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> rs = <span class="keyword">co_await</span> accounts()</div>
+<div class="line">    .select&lt;<span class="stringliteral">&quot;user_id&quot;</span>, <span class="stringliteral">&quot;balance&quot;</span>&gt;()</div>
 <div class="line">    .where&lt;&quot;balance&quot;, db::gt&gt;(0)</div>
+<div class="line">    .order_by&lt;<span class="stringliteral">&quot;balance&quot;</span>, <a class="code hl_variable" href="namespacedb.html#a78739b1e359593fd6a62fc30b35fb418">db::desc</a>&gt;()</div>
+<div class="line">    .limit&lt;10&gt;()</div>
 <div class="line">    .get();</div>
-<div class="ttc" id="aclassdb_1_1query__builder_html"><div class="ttname"><a href="classdb_1_1query__builder.html">db::query_builder</a></div><div class="ttdoc">Query builder type.</div><div class="ttdef"><b>Definition</b> query_builder.h:771</div></div>
-<div class="ttc" id="aclassdb_1_1query__builder_html_a423e3b57aa1fe7cd4fc0012aa1ee4166"><div class="ttname"><a href="classdb_1_1query__builder.html#a423e3b57aa1fe7cd4fc0012aa1ee4166">db::query_builder::where</a></div><div class="ttdeci">auto where(T &amp;&amp;value) &amp;&amp;</div><div class="ttdoc">Add a bound WHERE comparison.</div><div class="ttdef"><b>Definition</b> query_builder.h:1056</div></div>
-</div><!-- fragment --><p>Equality is the default comparison. D++ snowflakes are accepted directly and normalised to unsigned 64-bit parameters. Table aliases are optional; <span class="tt">db::table&lt;"accounts"&gt;()</span> is equivalent to constructing the alias above. Applications can keep their own aliases in a separate header.</p>
-<div class="fragment"><div class="line"><span class="keyword">co_await</span> accounts()</div>
-<div class="line">    .set&lt;<span class="stringliteral">&quot;user_id&quot;</span>&gt;(<span class="keyword">event</span>.command.usr.id)</div>
+<div class="ttc" id="anamespacedb_html_a78739b1e359593fd6a62fc30b35fb418"><div class="ttname"><a href="namespacedb.html#a78739b1e359593fd6a62fc30b35fb418">db::desc</a></div><div class="ttdeci">constexpr auto desc</div><div class="ttdef"><b>Definition</b> query_builder.h:112</div></div>
+</div><!-- fragment --><p>Insert a row, or increment its balance atomically if it already exists:</p>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> rs = <span class="keyword">co_await</span> accounts()</div>
+<div class="line">    .set&lt;<span class="stringliteral">&quot;user_id&quot;</span>&gt;(user_id)</div>
 <div class="line">    .set&lt;&quot;balance&quot;&gt;(100)</div>
-<div class="line">    .insert();</div>
-<div class="line"> </div>
-<div class="line"><span class="keyword">co_await</span> accounts()</div>
-<div class="line">    .where&lt;<span class="stringliteral">&quot;user_id&quot;</span>&gt;(<span class="keyword">event</span>.command.usr.id)</div>
-<div class="line">    .increment&lt;&quot;balance&quot;&gt;(10)</div>
-<div class="line">    .update();</div>
-<div class="line"> </div>
-<div class="line"><span class="keyword">co_await</span> accounts()</div>
-<div class="line">    .where&lt;<span class="stringliteral">&quot;user_id&quot;</span>&gt;(<span class="keyword">event</span>.command.usr.id)</div>
-<div class="line">    .remove();</div>
-</div><!-- fragment --><p><span class="tt">set_now&lt;"column"&gt;()</span> uses MySQL <span class="tt">NOW()</span>, not an integer Unix timestamp. Unfiltered updates and deletes require explicit <span class="tt">allow_all()</span>. The builder also supports projections, joins, aggregates, grouped predicates, subqueries, ordering, limits, offsets, upserts and UNION/UNION ALL.</p>
-<p>Fixed-size <span class="tt">IN</span> lists use <span class="tt">where_in&lt;"column"&gt;(std::array{1, 2, 3})</span>. Runtime-sized lists use <span class="tt">where_in_dynamic&lt;"column"&gt;(values)</span>; empty dynamic lists throw <span class="tt">std::invalid_argument</span>. Dynamic lists are not supported inside subqueries or unions.</p>
-<p>Use <span class="tt">co_await accounts().where&lt;"user_id"&gt;(user_id).exists()</span> to check whether matching rows exist. This executes a <span class="tt">COUNT(*)</span> query and returns a <span class="tt">bool</span>. Use <span class="tt">count_rows()</span> to retrieve the count as a resultset.</p>
-<p>Use <span class="tt">to_sql()</span> to inspect a SELECT without executing it. Identifiers are checked for valid syntax, not against the live database schema. For specialised SQL, continue to use <span class="tt">db::co_query()</span> directly.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
-Result sets</h2>
-<p>Each result contains <span class="tt">error</span>, <span class="tt">affected_rows</span> and <span class="tt">insert_id</span>. Use <span class="tt">ok()</span> to check whether the query succeeded. Rows support <span class="tt">at()</span>, <span class="tt">number()</span> and <span class="tt">boolean()</span> for string, integer and boolean values. Missing fields return an empty string; an invalid row index returns an empty row.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<div class="line">    .on_duplicate_key()</div>
+<div class="line">    .increment_from_insert&lt;<span class="stringliteral">&quot;balance&quot;</span>&gt;()</div>
+<div class="line">    .upsert();</div>
+</div><!-- fragment --><p>Joins, aggregates, subqueries, grouped predicates and unions are also supported. Unfiltered updates and deletes require an explicit <span class="tt">allow_all()</span>. Use <span class="tt">to_sql()</span> to inspect a SELECT without executing it.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
 Stored procedures</h2>
-<div class="fragment"><div class="line"><span class="keyword">auto</span> rs = <span class="keyword">co_await</span> <a class="code hl_function" href="namespacedb.html#af06dad7bc1fa477b7062150200f65d0a">db::call</a>&lt;<span class="stringliteral">&quot;refresh_account&quot;</span>&gt;(<span class="keyword">event</span>.command.usr.id);</div>
-<div class="ttc" id="anamespacedb_html_af06dad7bc1fa477b7062150200f65d0a"><div class="ttname"><a href="namespacedb.html#af06dad7bc1fa477b7062150200f65d0a">db::call</a></div><div class="ttdeci">dpp::task&lt; resultset &gt; call(Args &amp;&amp;... args)</div><div class="ttdoc">Execute a named stored procedure asynchronously.</div><div class="ttdef"><b>Definition</b> query_builder.h:1806</div></div>
-</div><!-- fragment --><p>The procedure name is validated at compile time and arguments are bound as prepared-statement parameters. <span class="tt">db::call_procedure()</span> also accepts a runtime procedure name and a <span class="tt">db::paramlist</span>. The first row-producing result set is returned; subsequent result sets are drained, not exposed separately.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
-Migrating from the previous version</h2>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
-Synchronous queries</h3>
-<p>The blocking <span class="tt">db::query()</span> overloads have been removed. Executing SQL on a D++ event thread can stall event processing while waiting for the connection mutex, network I/O or the database itself. Under load, this can delay unrelated interactions and exhaust available event threads.</p>
-<p>Replace synchronous calls with <span class="tt">co_await db::co_query()</span> inside a coroutine:</p>
-<div class="fragment"><div class="line"><span class="comment">// Before:</span></div>
-<div class="line"><span class="keyword">auto</span> rs = db::query(<span class="stringliteral">&quot;SELECT * FROM accounts WHERE user_id = ?&quot;</span>, {user_id});</div>
-<div class="line"> </div>
-<div class="line"><span class="comment">// After:</span></div>
-<div class="line"><span class="keyword">auto</span> rs = <span class="keyword">co_await</span> <a class="code hl_function" href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0">db::co_query</a>(<span class="stringliteral">&quot;SELECT * FROM accounts WHERE user_id = ?&quot;</span>, {user_id});</div>
-</div><!-- fragment --><p>Use <span class="tt">db::query_callback()</span> in non-coroutine code. Do not block waiting for the callback: continue the dependent work inside it instead. The synchronous result-cache overload taking a lifetime has also been removed; applications requiring result caching must manage it separately. Prepared-statement caching remains available.</p>
-<p>The global <span class="tt">db::error()</span> and <span class="tt">db::affected_rows()</span> accessors have been removed because another query can overwrite their values before the caller reads them. Use the returned resultset's <span class="tt">error</span>, <span class="tt">ok()</span> and <span class="tt">affected_rows</span> members instead.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
-Transactions</h3>
-<p><span class="tt">db::transaction()</span> and <span class="tt">db::co_transaction()</span> have been removed because independent queries do not reserve a connection across a sequence of statements. MySQL transactions belong to a connection, not a coroutine or a callback. With a connection pool, successive statements may execute on different connections. Even on the same connection, another caller’s statements may enter an open transaction or commit or roll back its work.</p>
-<p>Do not replace the removed helpers with separate <span class="tt">START TRANSACTION</span>, <span class="tt">COMMIT</span> or <span class="tt">ROLLBACK</span> calls through this wrapper. Where possible, express the operation as a single atomic SQL statement, such as an UPDATE or an upsert. For operations requiring multiple statements in a transaction, use a stored procedure that owns the entire transaction and handles rollback on error. </p>
+<div class="fragment"><div class="line"><span class="keyword">auto</span> rs = <span class="keyword">co_await</span> <a class="code hl_function" href="namespacedb.html#af06dad7bc1fa477b7062150200f65d0a">db::call</a>&lt;<span class="stringliteral">&quot;refresh_account&quot;</span>&gt;(user_id);</div>
+<div class="ttc" id="anamespacedb_html_af06dad7bc1fa477b7062150200f65d0a"><div class="ttname"><a href="namespacedb.html#af06dad7bc1fa477b7062150200f65d0a">db::call</a></div><div class="ttdeci">dpp::task&lt; resultset &gt; call(Args &amp;&amp;... args)</div><div class="ttdoc">Execute a named stored procedure asynchronously.</div><div class="ttdef"><b>Definition</b> query_builder.h:1809</div></div>
+</div><!-- fragment --><p>The first result set is returned and subsequent results are drained before the connection is reused. Use <span class="tt">db::call_procedure()</span> for a procedure name supplied at runtime.</p>
+<p>Transactions belong to a connection, not a coroutine. Separate queries through a connection pool do not form a transaction. Use a stored procedure to execute a multi-statement transaction on a single connection.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Existing applications</h1>
+<p>The coroutine and callback interfaces, result types and query builder remain available. Change your includes to <span class="tt">&lt;dpp-mysql/database.h&gt;</span> and <span class="tt">&lt;dpp-mysql/query_builder.h&gt;</span> and link against the CMake library instead of compiling the source files into your application.</p>
+<p>The original <span class="tt">config::init()</span> and <span class="tt">db::init(bot)</span> configuration-file interface is still available through <span class="tt">&lt;dpp-mysql/config.h&gt;</span>. New applications can supply their own connection settings directly.</p>
+<p>For the complete API, see the <a href="https://brainboxdotcc.github.io/dpp-mysql/">Doxygen documentation</a>. Run <span class="tt">doxygen</span> from the source directory to regenerate it locally.</p>
+<p>No support is offered for this software at present. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

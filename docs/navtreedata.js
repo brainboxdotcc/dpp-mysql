@@ -25,7 +25,14 @@
 var NAVTREE =
 [
   [ "DPP-MySQL", "index.html", [
-    [ "An asynchronous MySQL wrapper for D++ bots", "index.html", "index" ],
+    [ "Using the library", "index.html#autotoc_md1", null ],
+    [ "Executing queries", "index.html#autotoc_md2", [
+      [ "Callback-based queries", "index.html#autotoc_md3", null ]
+    ] ],
+    [ "Query builder", "index.html#autotoc_md4", [
+      [ "Stored procedures", "index.html#autotoc_md5", null ]
+    ] ],
+    [ "Existing applications", "index.html#autotoc_md6", null ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
@@ -54,7 +61,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"namespacedb.html#aed6961522baa5b962ad8e14d696e0d55ad8bd79cc131920d5de426f914d17405a"
+"namespacedb.html#af10349308457d85fe9db8faf543d2233",
+"structdb_1_1query__detail_1_1dynamic__in__node.html#aac25b41cb79c544249399f9a9fed60d5"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

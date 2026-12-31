@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['union_5fbuilder_0',['union_builder',['../classdb_1_1union__builder.html',1,'db']]]
+  ['protocol_5ferror_0',['protocol_error',['../structdb_1_1mysql__wire_1_1protocol__error.html',1,'db::mysql_wire']]]
 ];

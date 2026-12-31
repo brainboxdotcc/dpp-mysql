@@ -30,11 +30,11 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="config.h" line="30" column="6" declfile="config.h" declline="30" declcolumn="6"/>
+        <location file="include/dpp-mysql/config.h" line="31" column="6" declfile="include/dpp-mysql/config.h" declline="31" declcolumn="6"/>
       </memberdef>
-      <memberdef kind="function" id="namespaceconfig_1ac53202840e1d6058fc2511e3c489b326" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
-        <type>json &amp;</type>
-        <definition>json &amp; config::get</definition>
+      <memberdef kind="function" id="namespaceconfig_1ae2f39c32b41f74ab725a440d17203a25" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>dpp::json &amp;</type>
+        <definition>dpp::json &amp; config::get</definition>
         <argsstring>(const std::string &amp;key=&quot;&quot;)</argsstring>
         <name>get</name>
         <qualifiedname>config::get</qualifiedname>
@@ -56,13 +56,13 @@
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>json&amp; configuration or empty container if not found </para>
+<simplesect kind="return"><para>dpp::json&amp; configuration or empty container if not found </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="config.h" line="38" column="6" declfile="config.h" declline="38" declcolumn="6"/>
+        <location file="include/dpp-mysql/config.h" line="39" column="11" declfile="include/dpp-mysql/config.h" declline="39" declcolumn="11"/>
       </memberdef>
       <memberdef kind="function" id="namespaceconfig_1a7948a6875d305616d8cebf8aaeeb6ae2" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -92,13 +92,13 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="config.h" line="45" column="6" declfile="config.h" declline="45" declcolumn="6"/>
+        <location file="include/dpp-mysql/config.h" line="46" column="6" declfile="include/dpp-mysql/config.h" declline="46" declcolumn="6"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="config.h" line="23" column="1"/>
+    <location file="include/dpp-mysql/config.h" line="24" column="1"/>
   </compounddef>
 </doxygen>

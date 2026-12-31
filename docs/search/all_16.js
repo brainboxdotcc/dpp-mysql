@@ -1,9 +1,16 @@
 var searchData=
 [
-  ['valid_5fidentifier_0',['valid_identifier',['../namespacedb_1_1query__detail.html#a1ea8ee37f57a6b61546b8a36eda2196b',1,'db::query_detail']]],
-  ['validate_5finsert_5fvalues_1',['validate_insert_values',['../classdb_1_1query__builder.html#a11976f4b8cebd1eadbbeabc17b959326',1,'db::query_builder']]],
-  ['value_2',['value',['../structdb_1_1fixed__string.html#a6cc03f7b80a3c537fa246e30bf97ebcc',1,'db::fixed_string']]],
-  ['values_3',['values',['../structdb_1_1query__detail_1_1node.html#a93417c20e16c96d5e52db781f4c58128',1,'db::query_detail::node::values'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a6b88d84ad2fc23ae1038ab2c4df29d45',1,'db::query_detail::dynamic_in_node::values']]],
-  ['version_4',['Migrating from the previous version',['../index.html#autotoc_md9',1,'']]],
-  ['view_5',['view',['../structdb_1_1fixed__string.html#a363dbded08047156503e6076e7fd75e4',1,'db::fixed_string']]]
+  ['where_0',['where',['../classdb_1_1query__builder.html#a423e3b57aa1fe7cd4fc0012aa1ee4166',1,'db::query_builder::where()'],['../namespacedb_1_1query__detail.html#a4eab875de8aaa3031fa1d1d4775f1ff2a567904efe9e64d9faf3e41ef402cb568',1,'db::query_detail::where']]],
+  ['where_5fbetween_1',['where_between',['../classdb_1_1query__builder.html#a2f0ae207e2db7883246298a7a731f3ad',1,'db::query_builder']]],
+  ['where_5fcolumn_2',['where_column',['../classdb_1_1query__builder.html#ac590c2bd0ed34ec51a491c509653ea5d',1,'db::query_builder']]],
+  ['where_5fexists_3',['where_exists',['../classdb_1_1query__builder.html#a71faea20e86c59a3ada81401209cb8cc',1,'db::query_builder']]],
+  ['where_5fgroup_4',['where_group',['../classdb_1_1query__builder.html#aa127f97dbbffff1c27e1e859fad195ab',1,'db::query_builder']]],
+  ['where_5fin_5',['where_in',['../classdb_1_1query__builder.html#aed3fa0b14a014bfb81c926dfff042978',1,'db::query_builder::where_in(const std::array&lt; T, N &gt; &amp;values) &amp;&amp;'],['../classdb_1_1query__builder.html#a59c463f21331d88d42916e6a81396f86',1,'db::query_builder::where_in(const Query &amp;subquery) &amp;&amp;']]],
+  ['where_5fin_5fdynamic_6',['where_in_dynamic',['../classdb_1_1query__builder.html#a80772afdf479430076db90010c109b76',1,'db::query_builder']]],
+  ['where_5fnot_5fexists_7',['where_not_exists',['../classdb_1_1query__builder.html#ab840fdf82d5b62b496561f5b1ad3a23a',1,'db::query_builder']]],
+  ['where_5fnot_5fin_8',['where_not_in',['../classdb_1_1query__builder.html#a60f60adf81ece674c12ab143940d8561',1,'db::query_builder']]],
+  ['where_5fnot_5fin_5fdynamic_9',['where_not_in_dynamic',['../classdb_1_1query__builder.html#a6ec3a4b0e8df68ab8d75266d308b2b17',1,'db::query_builder']]],
+  ['where_5fnot_5fnull_10',['where_not_null',['../classdb_1_1query__builder.html#ac12ead27581dc5c90eb2c35429b0c2ed',1,'db::query_builder']]],
+  ['where_5fnull_11',['where_null',['../classdb_1_1query__builder.html#ae76f531f1199319c8bcd36269ef0f581',1,'db::query_builder']]],
+  ['width_12',['width',['../structdb_1_1mysql__wire_1_1column.html#a7382756e42f1b2bba9d9fde850951f0d',1,'db::mysql_wire::column']]]
 ];

@@ -1,6 +1,20 @@
 var searchData=
 [
-  ['dependent_5ffalse_0',['dependent_false',['../namespacedb_1_1query__detail.html#afa65af9212a10285edf0fe669b3d926b',1,'db::query_detail']]],
-  ['desc_1',['desc',['../namespacedb.html#a78739b1e359593fd6a62fc30b35fb418',1,'db']]],
-  ['dynamic_2',['dynamic',['../structdb_1_1query__detail_1_1node.html#a3a70036bef3960a86347f35ad2e903c7',1,'db::query_detail::node::dynamic'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a2b99a2f9f70c3a34b1d338ddd518e798',1,'db::query_detail::dynamic_in_node::dynamic']]]
+  ['client_5flong_5fflag_0',['CLIENT_LONG_FLAG',['../namespacedb_1_1mysql__wire.html#a0fa0c33baf0971c309c67ca2e93e2460',1,'db::mysql_wire']]],
+  ['client_5flong_5fpassword_1',['CLIENT_LONG_PASSWORD',['../namespacedb_1_1mysql__wire.html#a145ee6f7531f4df8b93a97c09bf4bb1d',1,'db::mysql_wire']]],
+  ['client_5fmulti_5fresults_2',['CLIENT_MULTI_RESULTS',['../namespacedb_1_1mysql__wire.html#aee3a7f9550c5085874f5d1b9c08330a6',1,'db::mysql_wire']]],
+  ['client_5fps_5fmulti_5fresults_3',['CLIENT_PS_MULTI_RESULTS',['../namespacedb_1_1mysql__wire.html#ad3e545e2ad8b64edc895fe10376cb544',1,'db::mysql_wire']]],
+  ['client_5ftransactions_4',['CLIENT_TRANSACTIONS',['../namespacedb_1_1mysql__wire.html#a3a11637aff2e56607cd757ab71c1deda',1,'db::mysql_wire']]],
+  ['collation_5futf8mb4_5f0900_5fai_5fci_5',['COLLATION_UTF8MB4_0900_AI_CI',['../namespacedb_1_1mysql__wire.html#afb0efb3f7bf447c81d069ab25093ec9c',1,'db::mysql_wire']]],
+  ['collation_5futf8mb4_5fgeneral_5fci_6',['COLLATION_UTF8MB4_GENERAL_CI',['../namespacedb_1_1mysql__wire.html#a35c8a531a3049ca9c08b6f3ec2fdffbe',1,'db::mysql_wire']]],
+  ['column_7',['column',['../structdb_1_1query__detail_1_1node.html#a6aea7ffcf0d31bf0404bb9ac19e0edbb',1,'db::query_detail::node::column'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#aea3be89c15c611e08f4d2179e15b5b42',1,'db::query_detail::dynamic_in_node::column']]],
+  ['column_5ffixed_5ffields_5fsize_8',['COLUMN_FIXED_FIELDS_SIZE',['../namespacedb_1_1mysql__wire.html#aa5ab008013d48d2c1b0fbf3eb5aa06ba',1,'db::mysql_wire']]],
+  ['com_5fping_9',['COM_PING',['../namespacedb_1_1mysql__wire.html#ab29a11aec156e460b8e5488cf03eb89f',1,'db::mysql_wire']]],
+  ['com_5fquery_10',['COM_QUERY',['../namespacedb_1_1mysql__wire.html#af752518a177b699974baa0913add0f7a',1,'db::mysql_wire']]],
+  ['com_5fstmt_5fexecute_11',['COM_STMT_EXECUTE',['../namespacedb_1_1mysql__wire.html#a059efab398f71d33107a492f0120a8ba',1,'db::mysql_wire']]],
+  ['com_5fstmt_5fprepare_12',['COM_STMT_PREPARE',['../namespacedb_1_1mysql__wire.html#a52cf36b9d0dcfb8421edf1069bddc97a',1,'db::mysql_wire']]],
+  ['contains_5fcolumn_13',['contains_column',['../namespacedb_1_1query__detail.html#acebd32f36cd4b3dcc4173de7bcc7accd',1,'db::query_detail']]],
+  ['count_5fnodes_14',['count_nodes',['../namespacedb_1_1query__detail.html#ac0153e0ba31f8fec1ace1e6eee36f6c3',1,'db::query_detail']]],
+  ['count_5fparameters_15',['count_parameters',['../namespacedb_1_1query__detail.html#ac694bda341a4e7f57c4f677042a1c92a',1,'db::query_detail']]],
+  ['cursor_5ftype_5fno_5fcursor_16',['CURSOR_TYPE_NO_CURSOR',['../namespacedb_1_1mysql__wire.html#a8ac439ce93a1e6396c691bbd69b6b385',1,'db::mysql_wire']]]
 ];

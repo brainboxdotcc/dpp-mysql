@@ -2,6 +2,7 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.14.0" xml:lang="en-US">
   <compounddef id="config_8h" kind="file" language="C++">
     <compoundname>config.h</compoundname>
+    <includes local="no">string</includes>
     <includes local="no">dpp/json_fwd.h</includes>
     <incdepgraph>
       <node id="1">
@@ -9,9 +10,14 @@
         <link refid="config_8h"/>
         <childnode refid="2" relation="include">
         </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>dpp/json_fwd.h</label>
       </node>
       <node id="2">
-        <label>dpp/json_fwd.h</label>
+        <label>string</label>
       </node>
     </incdepgraph>
     <innernamespace refid="namespaceconfig">config</innernamespace>
@@ -19,6 +25,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="config.h"/>
+    <location file="include/dpp-mysql/config.h"/>
   </compounddef>
 </doxygen>

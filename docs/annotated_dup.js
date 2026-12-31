@@ -1,6 +1,14 @@
 var annotated_dup =
 [
     [ "db", "namespacedb.html", [
+      [ "mysql_wire", "namespacedb_1_1mysql__wire.html", [
+        [ "column", "structdb_1_1mysql__wire_1_1column.html", "structdb_1_1mysql__wire_1_1column" ],
+        [ "framing", "structdb_1_1mysql__wire_1_1framing.html", "structdb_1_1mysql__wire_1_1framing" ],
+        [ "greeting", "structdb_1_1mysql__wire_1_1greeting.html", "structdb_1_1mysql__wire_1_1greeting" ],
+        [ "protocol_error", "structdb_1_1mysql__wire_1_1protocol__error.html", null ],
+        [ "reader", "structdb_1_1mysql__wire_1_1reader.html", "structdb_1_1mysql__wire_1_1reader" ],
+        [ "status_packet", "structdb_1_1mysql__wire_1_1status__packet.html", "structdb_1_1mysql__wire_1_1status__packet" ]
+      ] ],
       [ "query_detail", "namespacedb_1_1query__detail.html", [
         [ "dynamic_in_node", "structdb_1_1query__detail_1_1dynamic__in__node.html", "structdb_1_1query__detail_1_1dynamic__in__node" ],
         [ "insert_renderer", "structdb_1_1query__detail_1_1insert__renderer.html", null ],

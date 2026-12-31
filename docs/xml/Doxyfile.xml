@@ -2,7 +2,7 @@
 <doxyfile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="doxyfile.xsd" version="1.14.0" xml:lang="en-US">
   <option  id='DOXYFILE_ENCODING' default='yes' type='string'><value><![CDATA[UTF-8]]></value></option>
   <option  id='PROJECT_NAME' default='no' type='string'><value><![CDATA[DPP-MySQL]]></value></option>
-  <option  id='PROJECT_NUMBER' default='yes' type='string'><value><![CDATA[]]></value></option>
+  <option  id='PROJECT_NUMBER' default='no' type='string'><value><![CDATA[3]]></value></option>
   <option  id='PROJECT_BRIEF' default='no' type='string'><value><![CDATA["An extremely lightweight MySQL wrapper for D++ bots"]]></value></option>
   <option  id='PROJECT_LOGO' default='yes' type='string'><value><![CDATA[]]></value></option>
   <option  id='PROJECT_ICON' default='yes' type='string'><value><![CDATA[]]></value></option>
@@ -119,9 +119,7 @@
   <option  id='WARN_LINE_FORMAT' default='yes' type='string'><value><![CDATA["at line $line of file $file"]]></value></option>
   <option  id='WARN_LOGFILE' default='yes' type='string'><value><![CDATA[]]></value></option>
   <option  id='INPUT' default='no' type='stringlist'>
-    <value><![CDATA[database.h]]></value>
-    <value><![CDATA[query_builder.h]]></value>
-    <value><![CDATA[config.h]]></value>
+    <value><![CDATA[include/dpp-mysql]]></value>
     <value><![CDATA[README.md]]></value>
   </option>
   <option  id='INPUT_ENCODING' default='yes' type='string'><value><![CDATA[UTF-8]]></value></option>
@@ -359,7 +357,8 @@
   <option  id='MACRO_EXPANSION' default='no' type='bool'><value>YES</value></option>
   <option  id='EXPAND_ONLY_PREDEF' default='yes' type='bool'><value>NO</value></option>
   <option  id='SEARCH_INCLUDES' default='yes' type='bool'><value>YES</value></option>
-  <option  id='INCLUDE_PATH' default='yes' type='stringlist'>
+  <option  id='INCLUDE_PATH' default='no' type='stringlist'>
+    <value><![CDATA[include]]></value>
   </option>
   <option  id='INCLUDE_FILE_PATTERNS' default='yes' type='stringlist'>
   </option>

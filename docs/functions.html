@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DPP-MySQL
+   <div id="projectname">DPP-MySQL<span id="projectnumber">&#160;3</span>
    </div>
    <div id="projectbrief">An extremely lightweight MySQL wrapper for D++ bots</div>
   </td>
@@ -92,6 +92,7 @@ $(function(){initNavTree('functions.html','',''); });
 <div class="textblock">Here is a list of all class members with links to the classes they belong to:</div>
 
 <h3 class="doxsection"><a id="index_a" name="index_a"></a>- a -</h3><ul>
+<li>affected&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1status__packet.html#a9e607ed711b6e5ce5a1bfda411e97c4c">db::mysql_wire::status_packet</a></li>
 <li>affected_rows&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#a389e90d46194b5d1bc34ea7f878f75cc">db::resultset</a></li>
 <li>allow_all()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#abf656f2af76af2b680ef08eb18f7ddf7">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>at()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#af6410d11b5ef4b8440029f865844cce6">db::resultset</a>, <a class="el" href="structdb_1_1row.html#a2b9f068c523b681cf8152b72ffd06dd4">db::row</a></li>
@@ -113,6 +114,8 @@ $(function(){initNavTree('functions.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_d" name="index_d"></a>- d -</h3><ul>
+<li>data&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a9acb6c28f9718a3113f7e2a8a36edf6c">db::mysql_wire::reader</a></li>
+<li>decimals&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1column.html#a5c84373164278bf60c1e8238504c0b9d">db::mysql_wire::column</a></li>
 <li>decrement()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a4643f20827449bbf475fe311de1d926f">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>delete_sql()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a61196cc9aab75af7f938e9cb12478853">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>distinct()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a368c5ae9da2cf5fd98f1015ed44dac0a">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
@@ -123,7 +126,8 @@ $(function(){initNavTree('functions.html','',''); });
 <h3 class="doxsection"><a id="index_e" name="index_e"></a>- e -</h3><ul>
 <li>emplace_back()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#af55948e04805ad63260dda313ffa6a17">db::resultset</a></li>
 <li>empty()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#aff83375461c2464d3b1f112e45732e09">db::resultset</a></li>
-<li>end()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#af93c2af8068d3e2476184a43913d495f">db::resultset</a></li>
+<li>encode()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#adb30c3ab07c93758f157ae70e632d0e6">db::mysql_wire::framing</a></li>
+<li>end()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a0e9fe48e3129e176ddb77c45637febf3">db::mysql_wire::reader</a>, <a class="el" href="structdb_1_1resultset.html#af93c2af8068d3e2476184a43913d495f">db::resultset</a></li>
 <li>error&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#ad28608b9530c9de5cb0b9f1b87a7e785">db::resultset</a></li>
 <li>exists()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#ab51e06c218d169201d2c53f8567d2db9">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 </ul>
@@ -132,6 +136,8 @@ $(function(){initNavTree('functions.html','',''); });
 <h3 class="doxsection"><a id="index_f" name="index_f"></a>- f -</h3><ul>
 <li>first()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#ae5d152f21ea5f562171ea1be126f5450">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>fixed_string()&#160;:&#160;<a class="el" href="structdb_1_1fixed__string.html#aa31692c9e821f928263c46c349fba3ff">db::fixed_string&lt; N &gt;</a></li>
+<li>flags&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1column.html#a68e9a0c0ac87efa15cf7135ecbefd383">db::mysql_wire::column</a>, <a class="el" href="structdb_1_1mysql__wire_1_1greeting.html#acb0d8da5f7cd2683d288b6dbced88821">db::mysql_wire::greeting</a></li>
+<li>fragments&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#a93ee92333ea0ead8066a509f1bec9d09">db::mysql_wire::framing</a></li>
 </ul>
 
 
@@ -151,8 +157,9 @@ $(function(){initNavTree('functions.html','',''); });
 <h3 class="doxsection"><a id="index_i" name="index_i"></a>- i -</h3><ul>
 <li>increment()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#ab1e497bea35ee68e8334f7f85886e30b">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>increment_from_insert()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a1b618dbd14baf9c25ff3e9daf8b1dc9d">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
+<li>input&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#a3d3632e1f330c8dfa1166d389b1109f2">db::mysql_wire::framing</a></li>
 <li>insert()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#aee4c4ee31c419d8de9a5b94491d2336f">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
-<li>insert_id&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#a1d2743b50d415d03aaca65a14fe4688d">db::resultset</a></li>
+<li>insert_id&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1status__packet.html#ae71f435ef74acd2e64390e69275938d4">db::mysql_wire::status_packet</a>, <a class="el" href="structdb_1_1resultset.html#a1d2743b50d415d03aaca65a14fe4688d">db::resultset</a></li>
 <li>insert_value&#160;:&#160;<a class="el" href="structdb_1_1query__detail_1_1dynamic__in__node.html#aac25b41cb79c544249399f9a9fed60d5">db::query_detail::dynamic_in_node&lt; SQL &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1node.html#a27554ff2a034130b73710ae68e50fb02">db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;</a></li>
 </ul>
 
@@ -169,23 +176,26 @@ $(function(){initNavTree('functions.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_l" name="index_l"></a>- l -</h3><ul>
+<li>length()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a0c2b0390b852bb220bea83d72b35e0c3">db::mysql_wire::reader</a></li>
 <li>limit()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#aca45e394ee29c3895821afa06cd7fe9a">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>logic&#160;:&#160;<a class="el" href="structdb_1_1query__detail_1_1dynamic__in__node.html#a0e931def05b7cf44ef1984a40f0960ef">db::query_detail::dynamic_in_node&lt; SQL &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1node.html#a6347f01e47ffe6253d5ec8099ae43aa9">db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_m" name="index_m"></a>- m -</h3><ul>
+<li>mariadb&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1greeting.html#a6f8ef870fc6c435ed8dffddab9fffdd2">db::mysql_wire::greeting</a></li>
 <li>modify()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a2c24e8ae8e9c7f2aec5f7734c01f9fb5">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_n" name="index_n"></a>- n -</h3><ul>
+<li>name&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1column.html#ac9d0c9bb5def0be0e40a8150dcd96239">db::mysql_wire::column</a></li>
 <li>number()&#160;:&#160;<a class="el" href="structdb_1_1row.html#a638c6b52edf1c02e1f4340d5f82ed542">db::row</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_o" name="index_o"></a>- o -</h3><ul>
-<li>offset()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a31a70267e6b1448c290fe3960dd1faf6">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
+<li>offset&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#a8f3129b24da854cd6a903f5e6d04c4d3">db::mysql_wire::framing</a>, <a class="el" href="classdb_1_1query__builder.html#a31a70267e6b1448c290fe3960dd1faf6">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>ok()&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#a2fdff6a05bd78d7128aebc04fe73dab0">db::resultset</a></li>
 <li>on_duplicate_key()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a4aefb4b287b53303291d6ea667b6e6f1">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>operator==()&#160;:&#160;<a class="el" href="structdb_1_1fixed__string.html#a5bc1785d801c5ae2acba434bae295b27">db::fixed_string&lt; N &gt;</a></li>
@@ -200,6 +210,7 @@ $(function(){initNavTree('functions.html','',''); });
 <h3 class="doxsection"><a id="index_p" name="index_p"></a>- p -</h3><ul>
 <li>parameter_count&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a1580255a0d5cf6788269aa01d89d3a3d">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1dynamic__in__node.html#a20d540862ace06828cc5e064266cba6d">db::query_detail::dynamic_in_node&lt; SQL &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1node.html#a6fd87af2d7d89b77e90cd8fed43509b7">db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;</a>, <a class="el" href="classdb_1_1union__builder.html#ae9bbcf2e3049ea2996d44fcd2ae3fa73">db::union_builder&lt; Left, Right, All &gt;</a></li>
 <li>plain_insert_sql()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#abe00844d3c8e6cd6f8776fba4c2ac1f0">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
+<li>plugin&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1greeting.html#ac0664a900119756f051a9d16a757f1a5">db::mysql_wire::greeting</a></li>
 <li>predicate_parameters()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a74603403eb09e72feabedfe12abc58e5">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>predicate_sql()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a9c041a340a5744eec9f7819a39bf29ad">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>projection_count&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#abb7df836b657c132bbdc91a4e014909f">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a>, <a class="el" href="classdb_1_1union__builder.html#aace243c5415c50ea5ebfed74c5870f55">db::union_builder&lt; Left, Right, All &gt;</a></li>
@@ -214,6 +225,11 @@ $(function(){initNavTree('functions.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_r" name="index_r"></a>- r -</h3><ul>
+<li>read_byte()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a87336c01446c073714dc8715f02799bf">db::mysql_wire::reader</a></li>
+<li>read_le()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#ad5e0fc43b5f295627a03558771c037db">db::mysql_wire::reader</a></li>
+<li>read_null_terminated_string()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a77f1d5079be6313c5660445ede6e7a1b">db::mysql_wire::reader</a></li>
+<li>read_string()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#abab4897507732b12d5044d11cebe3c13">db::mysql_wire::reader</a></li>
+<li>receive()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#ad7d61622dd826e30683479e6c9abebf0">db::mysql_wire::framing</a></li>
 <li>remove()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a0d8464a1fd909876f93b753c38ff9564">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>render()&#160;:&#160;<a class="el" href="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4.html#a7d4d9ebf2331aaf37871fcb6218615d6">db::query_detail::insert_renderer&lt; Columns, First &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_00_01_head_00_01_tail_8_8_8_01_4.html#a1837a543da0dc9b7bca3d0708c1732df">db::query_detail::insert_renderer&lt; Columns, First, Head, Tail... &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4.html#a6804572feaa230781fe78f88aea503ff">db::query_detail::renderer&lt; Kind, Separator, First &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_00_01_head_00_01_tail_8_8_8_01_4.html#aeca62212fce7b4a198cd2c4643425848">db::query_detail::renderer&lt; Kind, Separator, First, Head, Tail... &gt;</a></li>
 <li>rows&#160;:&#160;<a class="el" href="structdb_1_1resultset.html#a86664b2b52696b3732e21453851dae5b">db::resultset</a></li>
@@ -221,6 +237,7 @@ $(function(){initNavTree('functions.html','',''); });
 
 
 <h3 class="doxsection"><a id="index_s" name="index_s"></a>- s -</h3><ul>
+<li>salt&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1greeting.html#afdcaebfbc6316c7ad039a28d993c9aec">db::mysql_wire::greeting</a></li>
 <li>select()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a43fa38cb65114cc76ce8dd1ca046f34c">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>select_aggregate()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a51d16be5f935082e53cb6b221db63d7e">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>select_as()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#af82b752c8ac4e2ca7b6d5613fae247a4">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
@@ -229,17 +246,21 @@ $(function(){initNavTree('functions.html','',''); });
 <li>select_sql()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a3155078cefe959ccdeb186ab7728338d">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a>, <a class="el" href="classdb_1_1union__builder.html#ab08fb79f76fd773f2498378c31a56bd0">db::union_builder&lt; Left, Right, All &gt;</a></li>
 <li>select_sub()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a115ebfdeb5992a4bee906ef9cf6d2156">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>select_sum()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a5df57ae8762bae1683da48d10ca8f8a7">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
+<li>sequence&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1framing.html#a4e4a2c09c0e7ae370f4f0cc215c56353">db::mysql_wire::framing</a></li>
 <li>set()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a3dfd57235bc8a0c825c8d6dfc294b187">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>set_from_insert()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a4b4af1edc9ad2bc4ba166d9c7c15d70b">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>set_now()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a90762b060ddfa9926e80c8859d46958a">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>set_null()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a2f550f050b022c73e7c35c5edae249e8">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>size()&#160;:&#160;<a class="el" href="structdb_1_1fixed__string.html#a6c2f96af82511b95a4a86d9adb68ef40">db::fixed_string&lt; N &gt;</a>, <a class="el" href="structdb_1_1resultset.html#a059b07133dfb34008790a954666d3d35">db::resultset</a></li>
 <li>sql&#160;:&#160;<a class="el" href="structdb_1_1query__detail_1_1dynamic__in__node.html#a48ecc62d00cbcd672c4ff503191d603c">db::query_detail::dynamic_in_node&lt; SQL &gt;</a>, <a class="el" href="structdb_1_1query__detail_1_1node.html#a1f4f7f73be5705f93f711b514b8ae3c0">db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;</a></li>
+<li>status&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1status__packet.html#a3b76845494a479010a41af0372e0c3a8">db::mysql_wire::status_packet</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_t" name="index_t"></a>- t -</h3><ul>
+<li>take()&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1reader.html#a1a8076e749cd06dae774129b9059c327">db::mysql_wire::reader</a></li>
 <li>to_sql()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a699418d1ec27f3e6b96ed634993808fa">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a>, <a class="el" href="classdb_1_1union__builder.html#a93fe6e16b3bc23b628fef05d277207e3">db::union_builder&lt; Left, Right, All &gt;</a></li>
+<li>type&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1column.html#a1e8a6e848292cce631c3c497d2578818">db::mysql_wire::column</a></li>
 </ul>
 
 
@@ -275,6 +296,7 @@ $(function(){initNavTree('functions.html','',''); });
 <li>where_not_in_dynamic()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#a6ec3a4b0e8df68ab8d75266d308b2b17">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>where_not_null()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#ac12ead27581dc5c90eb2c35429b0c2ed">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
 <li>where_null()&#160;:&#160;<a class="el" href="classdb_1_1query__builder.html#ae76f531f1199319c8bcd36269ef0f581">db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</a></li>
+<li>width&#160;:&#160;<a class="el" href="structdb_1_1mysql__wire_1_1column.html#a7382756e42f1b2bba9d9fde850951f0d">db::mysql_wire::column</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

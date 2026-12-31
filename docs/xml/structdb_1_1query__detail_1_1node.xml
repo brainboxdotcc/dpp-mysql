@@ -53,7 +53,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="472" column="23" bodyfile="query_builder.h" bodystart="472" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="472" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="472" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a1f4f7f73be5705f93f711b514b8ae3c0" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -68,7 +68,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="473" column="23" bodyfile="query_builder.h" bodystart="473" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="473" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="473" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a6aea7ffcf0d31bf0404bb9ac19e0edbb" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -83,7 +83,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="474" column="23" bodyfile="query_builder.h" bodystart="474" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="474" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="474" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a6347f01e47ffe6253d5ec8099ae43aa9" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -98,7 +98,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="475" column="23" bodyfile="query_builder.h" bodystart="475" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="475" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="475" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a27554ff2a034130b73710ae68e50fb02" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -113,7 +113,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="476" column="23" bodyfile="query_builder.h" bodystart="476" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="476" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="476" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a6fd87af2d7d89b77e90cd8fed43509b7" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>std::size_t</type>
@@ -128,7 +128,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="477" column="30" bodyfile="query_builder.h" bodystart="477" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="477" column="30" bodyfile="include/dpp-mysql/query_builder.h" bodystart="477" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="structdb_1_1query__detail_1_1node_1a3a70036bef3960a86347f35ad2e903c7" prot="public" static="yes" constexpr="yes" mutable="no">
         <type>bool</type>
@@ -143,7 +143,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="478" column="23" bodyfile="query_builder.h" bodystart="478" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="478" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="478" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-attrib">
@@ -160,7 +160,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="480" column="12" bodyfile="query_builder.h" bodystart="480" bodyend="480"/>
+        <location file="include/dpp-mysql/query_builder.h" line="480" column="12" bodyfile="include/dpp-mysql/query_builder.h" bodystart="480" bodyend="480"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -173,6 +173,9 @@
     <collaborationgraph>
       <node id="8">
         <label>T</label>
+      </node>
+      <node id="4">
+        <label>bool</label>
       </node>
       <node id="1">
         <label>db::query_detail::node&lt; Kind, SQL, N, Column, Logic, InsertValue &gt;</label>
@@ -200,9 +203,6 @@
       <node id="2">
         <label>static constexpr auto</label>
       </node>
-      <node id="4">
-        <label>static constexpr bool</label>
-      </node>
       <node id="3">
         <label>size_t</label>
       </node>
@@ -222,7 +222,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="query_builder.h" line="471" column="1" bodyfile="query_builder.h" bodystart="471" bodyend="481"/>
+    <location file="include/dpp-mysql/query_builder.h" line="471" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="471" bodyend="481"/>
     <listofallmembers>
       <member refid="structdb_1_1query__detail_1_1node_1a6aea7ffcf0d31bf0404bb9ac19e0edbb" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>column</name></member>
       <member refid="structdb_1_1query__detail_1_1node_1a3a70036bef3960a86347f35ad2e903c7" prot="public" virt="non-virtual"><scope>db::query_detail::node</scope><name>dynamic</name></member>

@@ -10,7 +10,8 @@
     <includes local="no">cstdlib</includes>
     <includes local="no">type_traits</includes>
     <includes local="no">dpp/dpp.h</includes>
-    <includedby refid="query__builder_8h" local="yes">query_builder.h</includedby>
+    <includedby refid="mysql__wire_8h" local="no">mysql_wire.h</includedby>
+    <includedby refid="query__builder_8h" local="no">query_builder.h</includedby>
     <incdepgraph>
       <node id="1">
         <label>database.h</label>
@@ -63,8 +64,13 @@
         <link refid="database_8h"/>
         <childnode refid="2" relation="include">
         </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
       </node>
       <node id="2">
+        <label>mysql_wire.h</label>
+      </node>
+      <node id="3">
         <label>query_builder.h</label>
       </node>
     </invincdepgraph>
@@ -75,6 +81,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="database.h"/>
+    <location file="include/dpp-mysql/database.h"/>
   </compounddef>
 </doxygen>

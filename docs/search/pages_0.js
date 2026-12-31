@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['20_0',['Compile-time query builder (C++20)',['../index.html#autotoc_md6',1,'']]]
+  ['applications_0',['Existing applications',['../index.html#autotoc_md6',1,'']]]
 ];

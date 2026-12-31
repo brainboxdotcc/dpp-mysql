@@ -7,6 +7,7 @@
     <innerclass refid="structdb_1_1resultset" prot="public">db::resultset</innerclass>
     <innerclass refid="structdb_1_1row" prot="public">db::row</innerclass>
     <innerclass refid="classdb_1_1union__builder" prot="public">db::union_builder</innerclass>
+    <innernamespace refid="namespacedb_1_1mysql__wire">db::mysql_wire</innernamespace>
     <innernamespace refid="namespacedb_1_1query__detail">db::query_detail</innernamespace>
     <sectiondef kind="enum">
       <memberdef kind="enum" id="namespacedb_1a672ef8ad848a0f2ad6e030f683c453aa" prot="public" static="no" strong="yes">
@@ -83,7 +84,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="94" column="1" bodyfile="query_builder.h" bodystart="94" bodyend="94"/>
+        <location file="include/dpp-mysql/query_builder.h" line="94" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="94" bodyend="94"/>
       </memberdef>
       <memberdef kind="enum" id="namespacedb_1abba1905ceebee50a0b19908df49a22f1" prot="public" static="no" strong="yes">
         <type></type>
@@ -110,7 +111,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="109" column="1" bodyfile="query_builder.h" bodystart="109" bodyend="109"/>
+        <location file="include/dpp-mysql/query_builder.h" line="109" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="109" bodyend="109"/>
       </memberdef>
       <memberdef kind="enum" id="namespacedb_1af10349308457d85fe9db8faf543d2233" prot="public" static="no" strong="yes">
         <type></type>
@@ -145,7 +146,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="120" column="1" bodyfile="query_builder.h" bodystart="120" bodyend="120"/>
+        <location file="include/dpp-mysql/query_builder.h" line="120" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="120" bodyend="120"/>
       </memberdef>
       <memberdef kind="enum" id="namespacedb_1aed6961522baa5b962ad8e14d696e0d55" prot="public" static="no" strong="yes">
         <type></type>
@@ -193,7 +194,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="129" column="1" bodyfile="query_builder.h" bodystart="129" bodyend="129"/>
+        <location file="include/dpp-mysql/query_builder.h" line="129" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="129" bodyend="129"/>
       </memberdef>
       <memberdef kind="enum" id="namespacedb_1ae62bfa4b86a55728b8cf0db2a5d9efb8" prot="public" static="no" strong="yes">
         <type></type>
@@ -241,7 +242,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="134" column="1" bodyfile="query_builder.h" bodystart="134" bodyend="134"/>
+        <location file="include/dpp-mysql/query_builder.h" line="134" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="134" bodyend="134"/>
       </memberdef>
       <memberdef kind="enum" id="namespacedb_1ae427ad88ad399b39ef5c96da6d8b8a1d" prot="public" static="no" strong="yes">
         <type></type>
@@ -268,7 +269,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="139" column="1" bodyfile="query_builder.h" bodystart="139" bodyend="139"/>
+        <location file="include/dpp-mysql/query_builder.h" line="139" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="139" bodyend="139"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="typedef">
@@ -285,7 +286,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="168" column="1" bodyfile="database.h" bodystart="168" bodyend="-1"/>
+        <location file="include/dpp-mysql/database.h" line="168" column="1" bodyfile="include/dpp-mysql/database.h" bodystart="168" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" prot="public" static="no">
         <type>std::variant&lt; float, std::string, uint64_t, int64_t, bool, int32_t, uint32_t, double &gt;</type>
@@ -300,7 +301,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="173" column="1" bodyfile="database.h" bodystart="173" bodyend="-1"/>
+        <location file="include/dpp-mysql/database.h" line="173" column="1" bodyfile="include/dpp-mysql/database.h" bodystart="173" bodyend="-1"/>
       </memberdef>
       <memberdef kind="typedef" id="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" prot="public" static="no">
         <type>std::vector&lt; <ref refid="namespacedb_1a4e27a59e5b4c5f93cf5889b6d85e7730" kindref="member">parameter_type</ref> &gt;</type>
@@ -315,7 +316,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="179" column="1" bodyfile="database.h" bodystart="179" bodyend="-1"/>
+        <location file="include/dpp-mysql/database.h" line="179" column="1" bodyfile="include/dpp-mysql/database.h" bodystart="179" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="var">
@@ -332,7 +333,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="96" column="23" bodyfile="query_builder.h" bodystart="96" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="96" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="96" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1acf37806edfff22369f7690736a7beec6" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -347,7 +348,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="97" column="23" bodyfile="query_builder.h" bodystart="97" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="97" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="97" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1a98ccbf589cde4e2dd38485488f1e49b8" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -362,7 +363,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="98" column="23" bodyfile="query_builder.h" bodystart="98" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="98" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="98" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1a26e6a46a2dec30e50a9d4da5b0275347" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -377,7 +378,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="99" column="23" bodyfile="query_builder.h" bodystart="99" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="99" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="99" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1ad60e15bf66175f0245def35aa3f9961f" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -392,7 +393,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="100" column="23" bodyfile="query_builder.h" bodystart="100" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="100" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="100" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1a47b53e999b7d2fafd5f5738de8496ee3" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -407,7 +408,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="101" column="23" bodyfile="query_builder.h" bodystart="101" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="101" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="101" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1afbba49733a570a9ad1ff9b2fd7e15321" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -422,7 +423,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="102" column="23" bodyfile="query_builder.h" bodystart="102" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="102" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="102" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1aa6a5c068d336e4f8856c9a9ef4b1af81" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -437,7 +438,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="103" column="23" bodyfile="query_builder.h" bodystart="103" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="103" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="103" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1afadb4dde99f9b7131283cbe50e8832a6" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -452,7 +453,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="104" column="23" bodyfile="query_builder.h" bodystart="104" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="104" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="104" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1a1a0d75ba5d1e948adca0bd2d2c4ae332" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -467,7 +468,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="111" column="23" bodyfile="query_builder.h" bodystart="111" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="111" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="111" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1a78739b1e359593fd6a62fc30b35fb418" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -482,7 +483,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="112" column="23" bodyfile="query_builder.h" bodystart="112" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="112" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="112" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1aca6678beba9a6131a11161a2c3d70c4b" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -497,7 +498,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="122" column="23" bodyfile="query_builder.h" bodystart="122" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="122" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="122" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1aa8ed6e96106b5a6c34cee1b1ec7ea6ae" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -512,7 +513,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="123" column="23" bodyfile="query_builder.h" bodystart="123" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="123" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="123" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="namespacedb_1a592f0f9cebf7b5129ec3934eb5d71144" prot="public" static="no" constexpr="yes" mutable="no">
         <type>auto</type>
@@ -527,7 +528,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="124" column="23" bodyfile="query_builder.h" bodystart="124" bodyend="-1"/>
+        <location file="include/dpp-mysql/query_builder.h" line="124" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="124" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="func">
@@ -542,15 +543,17 @@
           <declname>bot</declname>
         </param>
         <briefdescription>
-<para>Initialise database connection. </para>
+<para>Initialise the database connection pool from the JSON configuration. </para>
         </briefdescription>
         <detaileddescription>
-<para><parameterlist kind="param"><parameteritem>
+<para><simplesect kind="note"><para>Call once before bot.start(). Connections authenticate when the reactor starts. </para>
+</simplesect>
+<parameterlist kind="param"><parameteritem>
 <parameternamelist>
 <parametername>bot</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>creating D++ cluster </para>
+<para>Creating D++ cluster </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
@@ -558,7 +561,114 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="186" column="6" declfile="database.h" declline="186" declcolumn="6"/>
+        <location file="include/dpp-mysql/database.h" line="186" column="6" declfile="include/dpp-mysql/database.h" declline="186" declcolumn="6"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1a1d0faa11f2f360e236d6df30015c8c08" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool db::init</definition>
+        <argsstring>(dpp::cluster &amp;bot, const std::string &amp;host, const std::string &amp;user, const std::string &amp;pass, const std::string &amp;db, int port=3306, const std::string &amp;socket=&quot;&quot;)</argsstring>
+        <name>init</name>
+        <qualifiedname>db::init</qualifiedname>
+        <param>
+          <type>dpp::cluster &amp;</type>
+          <declname>bot</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>host</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>user</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>pass</declname>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>db</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>port</declname>
+          <defval>3306</defval>
+        </param>
+        <param>
+          <type>const std::string &amp;</type>
+          <declname>socket</declname>
+          <defval>&quot;&quot;</defval>
+        </param>
+        <briefdescription>
+<para>Initialise the database connection pool with explicit connection settings. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bot</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Creating D++ cluster </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>host</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Database hostname </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>user</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Database username </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pass</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Database password </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>db</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Database schema name </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>port</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Database TCP port (zero selects 3306) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>socket</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Unix socket path, or empty to use TCP </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the pool was initialised successfully </para>
+</simplesect>
+<simplesect kind="note"><para>Call once before bot.start(). Connections authenticate when the reactor starts. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp-mysql/database.h" line="201" column="6" declfile="include/dpp-mysql/database.h" declline="201" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1aa2f6e9e0eb590eaf8ae67fba44cf6689" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -593,7 +703,7 @@
           <defval>&quot;&quot;</defval>
         </param>
         <briefdescription>
-<para>Connect to database and set options. </para>
+<para>Initialise the database connection pool using the cluster supplied to <ref refid="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" kindref="member">init()</ref>. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -633,7 +743,7 @@
 <parametername>port</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Database port number </para>
+<para>Database TCP port (zero selects 3306) </para>
 </parameterdescription>
 </parameteritem>
 <parameteritem>
@@ -641,19 +751,19 @@
 <parametername>socket</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>unix socket path </para>
+<para>Unix socket path, or empty to use TCP </para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-<simplesect kind="return"><para>True if the database connection succeeded</para>
+<simplesect kind="return"><para>True if the pool was initialised successfully </para>
 </simplesect>
-<simplesect kind="note"><para>Unix socket and port number are mutually exclusive. If you set socket to a non-empty string, you should set port to 0 and host to <computeroutput>localhost</computeroutput>. This is a special value in the mysql client and causes a unix socket connection to occur. If you do not want to use unix sockets, keep the value as an empty string. </para>
+<simplesect kind="note"><para>The pool can only be initialised once. Prefer the <ref refid="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" kindref="member">init()</ref> overload accepting a cluster. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="204" column="6" declfile="database.h" declline="204" declcolumn="6"/>
+        <location file="include/dpp-mysql/database.h" line="215" column="6" declfile="include/dpp-mysql/database.h" declline="215" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a4d0c7c86dc46a5ce6d6200248df5f9f0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
@@ -665,13 +775,15 @@
 <para>Disconnect from database and free query cache. </para>
         </briefdescription>
         <detaileddescription>
-<para><simplesect kind="return"><para>true on successful disconnection </para>
+<para><simplesect kind="note"><para>Disconnection is scheduled on the D++ socket engine. </para>
+</simplesect>
+<simplesect kind="return"><para>true once disconnection has been requested </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="211" column="6" declfile="database.h" declline="211" declcolumn="6"/>
+        <location file="include/dpp-mysql/database.h" line="223" column="6" declfile="include/dpp-mysql/database.h" declline="223" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1aeb0f9df97c2f20440869770847ecde04" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>void</type>
@@ -692,7 +804,7 @@
           <declname>cb</declname>
         </param>
         <briefdescription>
-<para>Run a mysql query asynchronously, with automatic escaping of parameters to prevent SQL injection. Call the callback on completion. </para>
+<para>Execute a server-side prepared statement asynchronously with bound parameters. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -716,18 +828,18 @@
 <parametername>cb</parametername>
 </parameternamelist>
 <parameterdescription>
-<para>Callback to call on completion of the query. The callback will be passed the resultset as its parameter.</para>
+<para>Callback to call on completion of the query. The callback will be passed the resultset as its parameter, on the D++ thread pool.</para>
 </parameterdescription>
 </parameteritem>
 </parameterlist>
-The parameters given are a vector of supported variant values. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
+The parameters given are a vector of supported variant values. You can instantiate this using &quot;{}&quot;. Queries are cached as prepared statements. Do not quote parameter placeholders.</para>
 <para><simplesect kind="note"><para>If you can you should use co_query instead to avoid callback hell. co_query uses this internally, wrapping it with dpp::async&lt;&gt;. </para>
 </simplesect>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="229" column="6" declfile="database.h" declline="229" declcolumn="6"/>
+        <location file="include/dpp-mysql/database.h" line="239" column="6" declfile="include/dpp-mysql/database.h" declline="239" declcolumn="6"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>dpp::async&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
@@ -745,7 +857,7 @@ The parameters given are a vector of supported variant values. You can instantia
           <defval>{}</defval>
         </param>
         <briefdescription>
-<para>Run a mysql query, with automatic escaping of parameters to prevent SQL injection. It will complete its dpp::async once the query has finished without blocking, by means of a separate thread. </para>
+<para>Execute a server-side prepared statement asynchronously with bound parameters. Completes its dpp::async on the D++ thread pool once the socket engine has received the full query result. </para>
         </briefdescription>
         <detaileddescription>
 <para><parameterlist kind="param"><parameteritem>
@@ -767,14 +879,14 @@ The parameters given are a vector of supported variant values. You can instantia
 </parameterlist>
 <simplesect kind="return"><para>dpp::async which you can co_await to get the result set.</para>
 </simplesect>
-The parameters given are a vector of supported variant values. You can instantiate this using &quot;{}&quot;. The queries are cached as prepared statements and therefore do not need quote symbols to be placed around parameters in the query. These will be automatically added if required.</para>
+The parameters given are a vector of supported variant values. You can instantiate this using &quot;{}&quot;. Queries are cached as prepared statements. Do not quote parameter placeholders.</para>
 <para>For example:</para>
 <para><programlisting filename=".cpp"><codeline><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>rs<sp/>=<sp/></highlight><highlight class="keyword">co_await</highlight><highlight class="normal"><sp/><ref refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kindref="member">db::co_query</ref>(</highlight><highlight class="stringliteral">&quot;SELECT<sp/>*<sp/>FROM<sp/>bigtable<sp/>WHERE<sp/>bar<sp/>=<sp/>?&quot;</highlight><highlight class="normal">,<sp/>{<sp/></highlight><highlight class="stringliteral">&quot;baz&quot;</highlight><highlight class="normal"><sp/>});</highlight></codeline>
 </programlisting> </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="251" column="12" declfile="database.h" declline="251" declcolumn="12"/>
+        <location file="include/dpp-mysql/database.h" line="260" column="12" declfile="include/dpp-mysql/database.h" declline="260" declcolumn="12"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a349dd665d284da946b5a739e9b9f6345" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>dpp::task&lt; <ref refid="structdb_1_1resultset" kindref="compound">resultset</ref> &gt;</type>
@@ -792,13 +904,64 @@ The parameters given are a vector of supported variant values. You can instantia
           <defval>{}</defval>
         </param>
         <briefdescription>
+<para>Asynchronously execute a stored procedure. </para>
         </briefdescription>
         <detaileddescription>
-<para>Execute a stored procedure with bound arguments. </para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>procedure</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Stored procedure name </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>parameters</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Parameters to pass to the stored procedure </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>Result of the stored procedure execution </para>
+</simplesect>
+</para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="254" column="11" declfile="database.h" declline="254" declcolumn="11"/>
+        <location file="include/dpp-mysql/database.h" line="268" column="11" declfile="include/dpp-mysql/database.h" declline="268" declcolumn="11"/>
+      </memberdef>
+      <memberdef kind="function" id="namespacedb_1a4d7bf45e08c80dbcc8e6e309b923b5cb" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string db::placeholders</definition>
+        <argsstring>(const paramlist &amp;parameters)</argsstring>
+        <name>placeholders</name>
+        <qualifiedname>db::placeholders</qualifiedname>
+        <param>
+          <type>const <ref refid="namespacedb_1a7b5e531e0018b5787cbc6fff68d39a30" kindref="member">paramlist</ref> &amp;</type>
+          <declname>parameters</declname>
+        </param>
+        <briefdescription>
+<para>Generate a comma-separated list of SQL parameter placeholders. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>parameters</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Parameter list to generate placeholders for </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>SQL placeholder list matching the number of parameters </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="include/dpp-mysql/database.h" line="276" column="13" declfile="include/dpp-mysql/database.h" declline="276" declcolumn="13"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1adda338dba46c43746e4a2e335e23123c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>size_t</type>
@@ -817,7 +980,7 @@ The parameters given are a vector of supported variant values. You can instantia
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="266" column="8" declfile="database.h" declline="266" declcolumn="8"/>
+        <location file="include/dpp-mysql/database.h" line="287" column="8" declfile="include/dpp-mysql/database.h" declline="287" declcolumn="8"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a211fc5ec27542766439426c02a051cc0" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <type>size_t</type>
@@ -835,7 +998,7 @@ The parameters given are a vector of supported variant values. You can instantia
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="database.h" line="273" column="8" declfile="database.h" declline="273" declcolumn="8"/>
+        <location file="include/dpp-mysql/database.h" line="294" column="8" declfile="include/dpp-mysql/database.h" declline="294" declcolumn="8"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a45ba49e56b14e68a76a046bf01720069" prot="public" static="no" consteval="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -870,7 +1033,7 @@ The parameters given are a vector of supported variant values. You can instantia
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="77" column="16" bodyfile="query_builder.h" bodystart="77" bodyend="89"/>
+        <location file="include/dpp-mysql/query_builder.h" line="77" column="16" bodyfile="include/dpp-mysql/query_builder.h" bodystart="77" bodyend="89"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1a3d047dafa614dd7c9127468d4421c156" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -895,7 +1058,7 @@ The parameters given are a vector of supported variant values. You can instantia
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="1783" column="7" bodyfile="query_builder.h" bodystart="1783" bodyend="1787"/>
+        <location file="include/dpp-mysql/query_builder.h" line="1786" column="7" bodyfile="include/dpp-mysql/query_builder.h" bodystart="1786" bodyend="1790"/>
       </memberdef>
       <memberdef kind="function" id="namespacedb_1af06dad7bc1fa477b7062150200f65d0a" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -957,14 +1120,14 @@ The parameters given are a vector of supported variant values. You can instantia
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="1806" column="12" bodyfile="query_builder.h" bodystart="1806" bodyend="1810"/>
+        <location file="include/dpp-mysql/query_builder.h" line="1809" column="12" bodyfile="include/dpp-mysql/query_builder.h" bodystart="1809" bodyend="1813"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
-<para>Database abstraction layer Abstracts mysql C connector, supporting prepared statements and caching. </para>
+<para>Database abstraction layer Non-blocking MySQL client, using the D++ socket engine and server-side prepared statements. </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="database.h" line="34" column="1"/>
+    <location file="include/dpp-mysql/database.h" line="34" column="1"/>
   </compounddef>
 </doxygen>

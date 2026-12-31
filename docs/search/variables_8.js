@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['left_0',['left',['../namespacedb.html#aa8ed6e96106b5a6c34cee1b1ec7ea6ae',1,'db']]],
-  ['like_1',['like',['../namespacedb.html#afbba49733a570a9ad1ff9b2fd7e15321',1,'db']]],
-  ['logic_2',['logic',['../structdb_1_1query__detail_1_1node.html#a6347f01e47ffe6253d5ec8099ae43aa9',1,'db::query_detail::node::logic'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#a0e931def05b7cf44ef1984a40f0960ef',1,'db::query_detail::dynamic_in_node::logic']]],
-  ['lt_3',['lt',['../namespacedb.html#a98ccbf589cde4e2dd38485488f1e49b8',1,'db']]],
-  ['lte_4',['lte',['../namespacedb.html#a26e6a46a2dec30e50a9d4da5b0275347',1,'db']]]
+  ['inner_0',['inner',['../namespacedb.html#aca6678beba9a6131a11161a2c3d70c4b',1,'db']]],
+  ['input_1',['input',['../structdb_1_1mysql__wire_1_1framing.html#a3d3632e1f330c8dfa1166d389b1109f2',1,'db::mysql_wire::framing']]],
+  ['insert_5fid_2',['insert_id',['../structdb_1_1resultset.html#a1d2743b50d415d03aaca65a14fe4688d',1,'db::resultset::insert_id'],['../structdb_1_1mysql__wire_1_1status__packet.html#ae71f435ef74acd2e64390e69275938d4',1,'db::mysql_wire::status_packet::insert_id']]],
+  ['insert_5fvalue_3',['insert_value',['../structdb_1_1query__detail_1_1node.html#a27554ff2a034130b73710ae68e50fb02',1,'db::query_detail::node::insert_value'],['../structdb_1_1query__detail_1_1dynamic__in__node.html#aac25b41cb79c544249399f9a9fed60d5',1,'db::query_detail::dynamic_in_node::insert_value']]]
 ];

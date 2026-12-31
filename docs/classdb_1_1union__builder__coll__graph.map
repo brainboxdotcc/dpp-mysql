@@ -1,7 +1,7 @@
 <map id="db::union_builder&lt; Left, Right, All &gt;" name="db::union_builder&lt; Left, Right, All &gt;">
-<area shape="rect" id="Node000001" title="Compose complete SELECT statements using UNION or UNION ALL." alt="" coords="116,121,261,161"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,164,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,45,80,71,88,96,101,110,117,120,114,125,98,114,84,99,75,72,76,44"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="263,5,323,31"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="290,46,281,73,265,99,235,123,231,119,261,96,276,70,285,44"/>
+<area shape="rect" id="Node000001" title="Compose complete SELECT statements using UNION or UNION ALL." alt="" coords="62,121,207,161"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,56,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="27,45,26,71,34,96,47,110,63,120,60,125,44,114,30,99,21,72,22,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="209,5,269,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="236,46,227,73,211,99,181,123,177,119,207,96,222,70,231,44"/>
 </map>

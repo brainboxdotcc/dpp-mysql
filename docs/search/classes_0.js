@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['dynamic_5fin_5fnode_0',['dynamic_in_node',['../structdb_1_1query__detail_1_1dynamic__in__node.html',1,'db::query_detail']]]
+  ['column_0',['column',['../structdb_1_1mysql__wire_1_1column.html',1,'db::mysql_wire']]]
 ];

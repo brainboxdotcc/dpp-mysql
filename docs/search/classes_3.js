@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['node_0',['node',['../structdb_1_1query__detail_1_1node.html',1,'db::query_detail']]]
+  ['greeting_0',['greeting',['../structdb_1_1mysql__wire_1_1greeting.html',1,'db::mysql_wire']]]
 ];

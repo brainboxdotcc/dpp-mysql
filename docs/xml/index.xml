@@ -1,5 +1,12 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
 <doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.14.0" xml:lang="en-US">
+  <compound refid="structdb_1_1mysql__wire_1_1column" kind="struct"><name>db::mysql_wire::column</name>
+    <member refid="structdb_1_1mysql__wire_1_1column_1ac9d0c9bb5def0be0e40a8150dcd96239" kind="variable"><name>name</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1column_1a1e8a6e848292cce631c3c497d2578818" kind="variable"><name>type</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1column_1a68e9a0c0ac87efa15cf7135ecbefd383" kind="variable"><name>flags</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1column_1a5c84373164278bf60c1e8238504c0b9d" kind="variable"><name>decimals</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1column_1a7382756e42f1b2bba9d9fde850951f0d" kind="variable"><name>width</name></member>
+  </compound>
   <compound refid="structdb_1_1query__detail_1_1dynamic__in__node" kind="struct"><name>db::query_detail::dynamic_in_node</name>
     <member refid="structdb_1_1query__detail_1_1dynamic__in__node_1a6705d3961f4c5f702e20d08fdf930690" kind="variable"><name>kind</name></member>
     <member refid="structdb_1_1query__detail_1_1dynamic__in__node_1a48ecc62d00cbcd672c4ff503191d603c" kind="variable"><name>sql</name></member>
@@ -23,6 +30,20 @@
     <member refid="structdb_1_1fixed__string_1a363dbded08047156503e6076e7fd75e4" kind="function"><name>view</name></member>
     <member refid="structdb_1_1fixed__string_1a5bc1785d801c5ae2acba434bae295b27" kind="function"><name>operator==</name></member>
   </compound>
+  <compound refid="structdb_1_1mysql__wire_1_1framing" kind="struct"><name>db::mysql_wire::framing</name>
+    <member refid="structdb_1_1mysql__wire_1_1framing_1a4e4a2c09c0e7ae370f4f0cc215c56353" kind="variable"><name>sequence</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1framing_1a3d3632e1f330c8dfa1166d389b1109f2" kind="variable"><name>input</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1framing_1a93ee92333ea0ead8066a509f1bec9d09" kind="variable"><name>fragments</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1framing_1a8f3129b24da854cd6a903f5e6d04c4d3" kind="variable"><name>offset</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1framing_1adb30c3ab07c93758f157ae70e632d0e6" kind="function"><name>encode</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1framing_1ad7d61622dd826e30683479e6c9abebf0" kind="function"><name>receive</name></member>
+  </compound>
+  <compound refid="structdb_1_1mysql__wire_1_1greeting" kind="struct"><name>db::mysql_wire::greeting</name>
+    <member refid="structdb_1_1mysql__wire_1_1greeting_1acb0d8da5f7cd2683d288b6dbced88821" kind="variable"><name>flags</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1greeting_1a6f8ef870fc6c435ed8dffddab9fffdd2" kind="variable"><name>mariadb</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1greeting_1ac0664a900119756f051a9d16a757f1a5" kind="variable"><name>plugin</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1greeting_1afdcaebfbc6316c7ad039a28d993c9aec" kind="variable"><name>salt</name></member>
+  </compound>
   <compound refid="structdb_1_1query__detail_1_1insert__renderer" kind="struct"><name>db::query_detail::insert_renderer</name>
   </compound>
   <compound refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4" kind="struct"><name>db::query_detail::insert_renderer&lt; Columns, First &gt;</name>
@@ -40,6 +61,8 @@
     <member refid="structdb_1_1query__detail_1_1node_1a6fd87af2d7d89b77e90cd8fed43509b7" kind="variable"><name>parameter_count</name></member>
     <member refid="structdb_1_1query__detail_1_1node_1a3a70036bef3960a86347f35ad2e903c7" kind="variable"><name>dynamic</name></member>
     <member refid="structdb_1_1query__detail_1_1node_1a93417c20e16c96d5e52db781f4c58128" kind="variable"><name>values</name></member>
+  </compound>
+  <compound refid="structdb_1_1mysql__wire_1_1protocol__error" kind="struct"><name>db::mysql_wire::protocol_error</name>
   </compound>
   <compound refid="classdb_1_1query__builder" kind="class"><name>db::query_builder</name>
     <member refid="classdb_1_1query__builder_1ad209b93747afecc03fa9a4fdc5b42de6" kind="typedef"><name>clause</name></member>
@@ -134,6 +157,18 @@
     <member refid="classdb_1_1query__builder_1ab0ae3ba16f87b93377b21bb7d2421319" kind="function"><name>upsert_sql</name></member>
     <member refid="classdb_1_1query__builder_1aca559c9bcad8d07e753038063a998829" kind="function"><name>upsert_sql</name></member>
   </compound>
+  <compound refid="structdb_1_1mysql__wire_1_1reader" kind="struct"><name>db::mysql_wire::reader</name>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a9acb6c28f9718a3113f7e2a8a36edf6c" kind="variable"><name>data</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a1a8076e749cd06dae774129b9059c327" kind="function"><name>take</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1ad5e0fc43b5f295627a03558771c037db" kind="function"><name>read_le</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a87336c01446c073714dc8715f02799bf" kind="function"><name>read_byte</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a0c2b0390b852bb220bea83d72b35e0c3" kind="function"><name>length</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a6c7fda974a5c1acae9897d206ac65cca" kind="function"><name>length</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1abab4897507732b12d5044d11cebe3c13" kind="function"><name>read_string</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1ac7ba64249a9beed65d27de8cbb43a34b" kind="function"><name>read_string</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a77f1d5079be6313c5660445ede6e7a1b" kind="function"><name>read_null_terminated_string</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1reader_1a0e9fe48e3129e176ddb77c45637febf3" kind="function"><name>end</name></member>
+  </compound>
   <compound refid="structdb_1_1query__detail_1_1renderer" kind="struct"><name>db::query_detail::renderer</name>
   </compound>
   <compound refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4" kind="struct"><name>db::query_detail::renderer&lt; Kind, Separator, First &gt;</name>
@@ -164,6 +199,11 @@
     <member refid="classstd_1_1map_1a8dc2b3ed44acf51fb2bd3eb30b237269" kind="variable"><name>keys</name></member>
     <member refid="classstd_1_1map_1ac69fe575e214b796b8d9457b0c22469a" kind="variable"><name>elements</name></member>
   </compound>
+  <compound refid="structdb_1_1mysql__wire_1_1status__packet" kind="struct"><name>db::mysql_wire::status_packet</name>
+    <member refid="structdb_1_1mysql__wire_1_1status__packet_1a9e607ed711b6e5ce5a1bfda411e97c4c" kind="variable"><name>affected</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1status__packet_1ae71f435ef74acd2e64390e69275938d4" kind="variable"><name>insert_id</name></member>
+    <member refid="structdb_1_1mysql__wire_1_1status__packet_1a3b76845494a479010a41af0372e0c3a8" kind="variable"><name>status</name></member>
+  </compound>
   <compound refid="classdb_1_1union__builder" kind="class"><name>db::union_builder</name>
     <member refid="classdb_1_1union__builder_1a0713234dbb1e714e91b2c1f2a11cdcab" kind="typedef"><name>query_builder_tag</name></member>
     <member refid="classdb_1_1union__builder_1ac0b5803d0a8f6379b0405e54b0b5a281" kind="variable"><name>lhs</name></member>
@@ -182,7 +222,7 @@
   </compound>
   <compound refid="namespaceconfig" kind="namespace"><name>config</name>
     <member refid="namespaceconfig_1a3b6fc04da34bbdb59ec978612c865538" kind="function"><name>init</name></member>
-    <member refid="namespaceconfig_1ac53202840e1d6058fc2511e3c489b326" kind="function"><name>get</name></member>
+    <member refid="namespaceconfig_1ae2f39c32b41f74ab725a440d17203a25" kind="function"><name>get</name></member>
     <member refid="namespaceconfig_1a7948a6875d305616d8cebf8aaeeb6ae2" kind="function"><name>exists</name></member>
   </compound>
   <compound refid="namespacedb" kind="namespace"><name>db</name>
@@ -236,16 +276,123 @@
     <member refid="namespacedb_1aa8ed6e96106b5a6c34cee1b1ec7ea6ae" kind="variable"><name>left</name></member>
     <member refid="namespacedb_1a592f0f9cebf7b5129ec3934eb5d71144" kind="variable"><name>right</name></member>
     <member refid="namespacedb_1a8a004a2115b829e9f7258f4f65fcbe0b" kind="function"><name>init</name></member>
+    <member refid="namespacedb_1a1d0faa11f2f360e236d6df30015c8c08" kind="function"><name>init</name></member>
     <member refid="namespacedb_1aa2f6e9e0eb590eaf8ae67fba44cf6689" kind="function"><name>connect</name></member>
     <member refid="namespacedb_1a4d0c7c86dc46a5ce6d6200248df5f9f0" kind="function"><name>close</name></member>
     <member refid="namespacedb_1aeb0f9df97c2f20440869770847ecde04" kind="function"><name>query_callback</name></member>
     <member refid="namespacedb_1a4c9dc5302fc9c6a777f5aa5ce9666ca0" kind="function"><name>co_query</name></member>
     <member refid="namespacedb_1a349dd665d284da946b5a739e9b9f6345" kind="function"><name>call_procedure</name></member>
+    <member refid="namespacedb_1a4d7bf45e08c80dbcc8e6e309b923b5cb" kind="function"><name>placeholders</name></member>
     <member refid="namespacedb_1adda338dba46c43746e4a2e335e23123c" kind="function"><name>cache_size</name></member>
     <member refid="namespacedb_1a211fc5ec27542766439426c02a051cc0" kind="function"><name>query_count</name></member>
     <member refid="namespacedb_1a45ba49e56b14e68a76a046bf01720069" kind="function"><name>operator+</name></member>
     <member refid="namespacedb_1a3d047dafa614dd7c9127468d4421c156" kind="function"><name>table</name></member>
     <member refid="namespacedb_1af06dad7bc1fa477b7062150200f65d0a" kind="function"><name>call</name></member>
+  </compound>
+  <compound refid="namespacedb_1_1mysql__wire" kind="namespace"><name>db::mysql_wire</name>
+    <member refid="namespacedb_1_1mysql__wire_1a660947d9f0d3f49ec7c1ec2b37536a3d" kind="variable"><name>reconnect_delay</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a42dc82d49833fe749d07b97d7803f641" kind="variable"><name>maintenance_interval</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a8a29c96f7cbd30dd80f113409248f865" kind="variable"><name>slow_query_threshold</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a159a4f858ae7de3b12a22fb47a8cf64d" kind="variable"><name>read_buffer_size</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ab8ed77b4642518c90ecd7bd5024f25b1" kind="variable"><name>max_result_columns</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac453bedcf6502882e6ad5dae08cf4dab" kind="variable"><name>max_tcp_port</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a63efe551d9505879a30f0c0f1d980fca" kind="variable"><name>default_mysql_port</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a69d6a4366efaab8e4f33228f5346b848" kind="variable"><name>packet_limit</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1af1a788738c0716917c215131d5dc90e5" kind="variable"><name>more_results</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a88436b7d4247df8191fdb73e3db22d96" kind="variable"><name>unsigned_flag</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a145ee6f7531f4df8b93a97c09bf4bb1d" kind="variable"><name>CLIENT_LONG_PASSWORD</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a0fa0c33baf0971c309c67ca2e93e2460" kind="variable"><name>CLIENT_LONG_FLAG</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a3a11637aff2e56607cd757ab71c1deda" kind="variable"><name>CLIENT_TRANSACTIONS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aee3a7f9550c5085874f5d1b9c08330a6" kind="variable"><name>CLIENT_MULTI_RESULTS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad3e545e2ad8b64edc895fe10376cb544" kind="variable"><name>CLIENT_PS_MULTI_RESULTS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a1ab4df4a30ee085a14108075ed42fb1e" kind="variable"><name>PROTOCOL_VERSION</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac8d95cfd0ca88aef0fa7d09dd66ce95e" kind="variable"><name>PACKET_OK</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a6f3a23d8d49974bfdbb44bc992e82e1f" kind="variable"><name>PACKET_EOF</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a40aa4e5e108621e0ace9c80c8df42b5a" kind="variable"><name>PACKET_ERR</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a28da17620b7dff8ea500df4a5a962f5f" kind="variable"><name>BINARY_ROW_HEADER</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1af752518a177b699974baa0913add0f7a" kind="variable"><name>COM_QUERY</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ab29a11aec156e460b8e5488cf03eb89f" kind="variable"><name>COM_PING</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a52cf36b9d0dcfb8421edf1069bddc97a" kind="variable"><name>COM_STMT_PREPARE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a059efab398f71d33107a492f0120a8ba" kind="variable"><name>COM_STMT_EXECUTE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1abd97ea9ff96650f1ee395f3016c9dd63" kind="variable"><name>AUTH_SWITCH_REQUEST</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a4c31cd68b212dca5b6435b7ee87d7949" kind="variable"><name>AUTH_MORE_DATA</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a7cbd2c01b32f84286dea972c45eb30ca" kind="variable"><name>AUTH_REQUEST_PUBLIC_KEY</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a952f91d339c35be83a96da1c79996e6a" kind="variable"><name>AUTH_FAST_SUCCESS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a59b8ee05e641807b0c4755e2495e1d01" kind="variable"><name>AUTH_FULL_REQUIRED</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a591c42758c59217df9fdcea0e70accb8" kind="variable"><name>LENENC_NULL</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a86e371adf39fad01e08ce582350cb57f" kind="variable"><name>LENENC_UINT16</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a6ad3310d21b2360955d19f48e71be8ce" kind="variable"><name>LENENC_UINT24</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a662e25c212c1d3b5e6c49c5461f20249" kind="variable"><name>LENENC_UINT64</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad2380c15b808ade934740ca88c223c77" kind="variable"><name>LENENC_INVALID</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a35c8a531a3049ca9c08b6f3ec2fdffbe" kind="variable"><name>COLLATION_UTF8MB4_GENERAL_CI</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1afb0efb3f7bf447c81d069ab25093ec9c" kind="variable"><name>COLLATION_UTF8MB4_0900_AI_CI</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a8ac439ce93a1e6396c691bbd69b6b385" kind="variable"><name>CURSOR_TYPE_NO_CURSOR</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad6cc9979b0df9b530e7faf4821eac5e5" kind="variable"><name>NEW_PARAMS_BOUND</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad8177b63e5ee0454895ffb3ae65f4ef0" kind="variable"><name>MYSQL_TYPE_DECIMAL</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1af1e41ec10827e650917effdc92a2b47a" kind="variable"><name>MYSQL_TYPE_TINY</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a36a1f8a9e3fb42f9609b487391067f59" kind="variable"><name>MYSQL_TYPE_SHORT</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a7d40e6c1eff90dac18135bc4b20a50fb" kind="variable"><name>MYSQL_TYPE_LONG</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a48113c5e246bb8fb16060d621a04b8d4" kind="variable"><name>MYSQL_TYPE_FLOAT</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a17b0fd6f78f1fb26f61833e9b1230abd" kind="variable"><name>MYSQL_TYPE_DOUBLE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a2511d28d245308de54344b6b24954f5d" kind="variable"><name>MYSQL_TYPE_NULL</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad3500acf2ef898eb6bf5feb04839e581" kind="variable"><name>MYSQL_TYPE_TIMESTAMP</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a01588744afe6dc3cdfc6967dabebb47d" kind="variable"><name>MYSQL_TYPE_LONGLONG</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a1504660d0f94408632a17e68f4f7cab3" kind="variable"><name>MYSQL_TYPE_INT24</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a38885cc82838ced845ba63ba576b79d0" kind="variable"><name>MYSQL_TYPE_DATE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a890ac9acd6ea036d7b9f7e6121d6f53b" kind="variable"><name>MYSQL_TYPE_TIME</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a4e40ad42e33b876d6c671ffd34467add" kind="variable"><name>MYSQL_TYPE_DATETIME</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a079528f8201824a6e0c6ef73666e1961" kind="variable"><name>MYSQL_TYPE_YEAR</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac32b846a3dde796de99fcf6eb9da6f8c" kind="variable"><name>MYSQL_TYPE_NEWDATE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a5d60da734f1efc0b2dbcc0be236cc89f" kind="variable"><name>MYSQL_TYPE_VARCHAR</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a47c99cf444962eed687a44a58cbaff5c" kind="variable"><name>MYSQL_TYPE_BIT</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1afca6ddbbde6060e4cc19d40b1ca5f5c3" kind="variable"><name>MYSQL_TYPE_JSON</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a540c27d247855d8581366a9954cfe525" kind="variable"><name>MYSQL_TYPE_NEWDECIMAL</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a1eadabf5e0e978228b79198f8234b008" kind="variable"><name>MYSQL_TYPE_ENUM</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aba6efd23285275a9013c6afb00affb51" kind="variable"><name>MYSQL_TYPE_SET</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a5524c79d5b6398fd6c37ff6a115bb864" kind="variable"><name>MYSQL_TYPE_TINY_BLOB</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ae0a385b189fecfbf226eb620b5aa0dd3" kind="variable"><name>MYSQL_TYPE_MEDIUM_BLOB</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a7f898d9270e49209faee92a9d95cf949" kind="variable"><name>MYSQL_TYPE_LONG_BLOB</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a45ec556936d30c31e3de06302933e290" kind="variable"><name>MYSQL_TYPE_BLOB</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ae87498c565c00ddf134286ed289129fe" kind="variable"><name>MYSQL_TYPE_VAR_STRING</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a3666f210f69186db87c610a1fabd31e5" kind="variable"><name>MYSQL_TYPE_STRING</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1abe9ba8fdc3fdcd27944d66f3c78b90e4" kind="variable"><name>MYSQL_TYPE_GEOMETRY</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1afc6c37ab2ae7ac9d59ea064d1659ca07" kind="variable"><name>PACKET_HEADER_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a5f1a0955edd660931975b647faf4dc4f" kind="variable"><name>EOF_PACKET_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ae0c85a09c69d36518ef382ce332bc595" kind="variable"><name>AUTH_CHALLENGE_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac3ccd32b57c836c630ea638a3488ff34" kind="variable"><name>GREETING_RESERVED_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a1c4490f9a7b854e8a941fee18ef87475" kind="variable"><name>LOGIN_RESERVED_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1abad360586684837c963be7b5360a11de" kind="variable"><name>SQLSTATE_FIELD_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aa5ab008013d48d2c1b0fbf3eb5aa06ba" kind="variable"><name>COLUMN_FIXED_FIELDS_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1adc881755f4c0a191af7697e0032a8307" kind="variable"><name>BINARY_NULL_BITMAP_OFFSET</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad61f861b246edc56ef190792c5cf17f1" kind="variable"><name>DATE_PAYLOAD_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ad726a5cbb26f518c733effbca9c38205" kind="variable"><name>DATETIME_PAYLOAD_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac0ee0689fbe96147bef215fef07d06d5" kind="variable"><name>DATETIME_FRACTIONAL_PAYLOAD_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a3787e820f9ef7f4b97c9a93de95c871f" kind="variable"><name>TIME_PAYLOAD_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a03c3807d3e0110d7442cc51cfdc251fb" kind="variable"><name>TIME_FRACTIONAL_PAYLOAD_SIZE</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a5663c460103b9ed67811d4bef02755b8" kind="variable"><name>RSA_PUBLIC_KEY_LIMIT</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aeff59daf4700dd6f161c08f1f95eebd2" kind="variable"><name>MAX_TIME_DAYS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac56dbb75c9afb4cab9976e44e30030a4" kind="variable"><name>MAX_DECIMAL_PRECISION</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a7f26f6f7bca6e1f32b7b9629631a34f4" kind="variable"><name>MAX_FRACTIONAL_DIGITS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a4cefcc8d6f18ffef38e98286c11a7422" kind="variable"><name>MAX_FRACTIONAL_SECONDS</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aea10d48d04f182189aca71e2f42ca9a3" kind="function"><name>start</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac4ab402170e9d3cd4fd5a100ec22d328" kind="function"><name>submit</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aa66bfb086b59c7875dce62b0ff4cf56f" kind="function"><name>stop</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a82d3bb33d5346b3794f88088e6dc81c1" kind="function"><name>cache_size</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1acffe96575f8425f9fddef961374c3364" kind="function"><name>query_count</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a77f6bcecfc500f22a1bebab11585f451" kind="function"><name>le</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1aff3d21ed77a05e758f18ef50d5453fb6" kind="function"><name>length</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a8f071586e89a9bb6b8c0ea161153aa89" kind="function"><name>string</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a15ad33280b1edd21ed1c0de17ac2574c" kind="function"><name>scramble</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ae481c0f49dac58c5af8ad7338a1ab20c" kind="function"><name>encrypt_password</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a20ccc86915045ce90fc9e8ec22635697" kind="function"><name>handshake</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1adefd0006e30d9d78bd98b07b10dd4d04" kind="function"><name>login</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1af02152bc608fd76b078b0d01a12f453f" kind="function"><name>server_error</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a0fdca37869d44d380fb10af50fd37398" kind="function"><name>ok</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1a0274e81264cfb93f1b9f2b05551fb890" kind="function"><name>eof</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac37d89d2aab601bd7d96b20c580c746b" kind="function"><name>eof_status</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1ac93b05b91a1dd5b2b10b63ad31b4b18c" kind="function"><name>read_column</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1acdf20f2b04a55bb67260d828a76b7684" kind="function"><name>read_row</name></member>
+    <member refid="namespacedb_1_1mysql__wire_1acbf14adda6fd1b781cb5e20075699da3" kind="function"><name>execute</name></member>
   </compound>
   <compound refid="namespacedb_1_1query__detail" kind="namespace"><name>db::query_detail</name>
     <member refid="namespacedb_1_1query__detail_1a4eab875de8aaa3031fa1d1d4775f1ff2" kind="enum"><name>clause</name></member>
@@ -289,9 +436,17 @@
   </compound>
   <compound refid="database_8h" kind="file"><name>database.h</name>
   </compound>
+  <compound refid="mysql__wire_8h" kind="file"><name>mysql_wire.h</name>
+  </compound>
+  <compound refid="mysql__wire__codec_8h" kind="file"><name>mysql_wire_codec.h</name>
+  </compound>
   <compound refid="query__builder_8h" kind="file"><name>query_builder.h</name>
   </compound>
   <compound refid="_r_e_a_d_m_e_8md" kind="file"><name>README.md</name>
+  </compound>
+  <compound refid="dir_ef152ee9a62af0abbb08a8ca30e03af0" kind="dir"><name>dpp-mysql</name>
+  </compound>
+  <compound refid="dir_d44c64559bbebec7f509842c48db8b23" kind="dir"><name>include</name>
   </compound>
   <compound refid="indexpage" kind="page"><name>index</name>
   </compound>

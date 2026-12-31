@@ -28,7 +28,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="604" column="23" bodyfile="query_builder.h" bodystart="604" bodyend="606"/>
+        <location file="include/dpp-mysql/query_builder.h" line="604" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="604" bodyend="606"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -61,7 +61,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="query_builder.h" line="603" column="1" bodyfile="query_builder.h" bodystart="603" bodyend="607"/>
+    <location file="include/dpp-mysql/query_builder.h" line="603" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="603" bodyend="607"/>
     <listofallmembers>
       <member refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_01_4_1a7d4d9ebf2331aaf37871fcb6218615d6" prot="public" virt="non-virtual"><scope>db::query_detail::insert_renderer&lt; Columns, First &gt;</scope><name>render</name></member>
     </listofallmembers>

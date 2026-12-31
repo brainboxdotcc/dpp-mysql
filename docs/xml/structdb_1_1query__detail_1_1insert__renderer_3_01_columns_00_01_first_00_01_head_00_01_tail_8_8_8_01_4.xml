@@ -36,7 +36,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="611" column="23" bodyfile="query_builder.h" bodystart="611" bodyend="633"/>
+        <location file="include/dpp-mysql/query_builder.h" line="611" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="611" bodyend="633"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -69,7 +69,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="query_builder.h" line="610" column="1" bodyfile="query_builder.h" bodystart="610" bodyend="634"/>
+    <location file="include/dpp-mysql/query_builder.h" line="610" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="610" bodyend="634"/>
     <listofallmembers>
       <member refid="structdb_1_1query__detail_1_1insert__renderer_3_01_columns_00_01_first_00_01_head_00_01_tail_8_8_8_01_4_1a1837a543da0dc9b7bca3d0708c1732df" prot="public" virt="non-virtual"><scope>db::query_detail::insert_renderer&lt; Columns, First, Head, Tail... &gt;</scope><name>render</name></member>
     </listofallmembers>

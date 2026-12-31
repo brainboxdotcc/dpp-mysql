@@ -33,7 +33,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="query_builder.h" line="563" column="23" bodyfile="query_builder.h" bodystart="563" bodyend="565"/>
+        <location file="include/dpp-mysql/query_builder.h" line="563" column="23" bodyfile="include/dpp-mysql/query_builder.h" bodystart="563" bodyend="565"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -66,7 +66,7 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="query_builder.h" line="562" column="1" bodyfile="query_builder.h" bodystart="562" bodyend="566"/>
+    <location file="include/dpp-mysql/query_builder.h" line="562" column="1" bodyfile="include/dpp-mysql/query_builder.h" bodystart="562" bodyend="566"/>
     <listofallmembers>
       <member refid="structdb_1_1query__detail_1_1renderer_3_01_kind_00_01_separator_00_01_first_01_4_1a6804572feaa230781fe78f88aea503ff" prot="public" virt="non-virtual"><scope>db::query_detail::renderer&lt; Kind, Separator, First &gt;</scope><name>render</name></member>
     </listofallmembers>

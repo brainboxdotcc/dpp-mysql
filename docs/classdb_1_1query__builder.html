@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">DPP-MySQL
+   <div id="projectname">DPP-MySQL<span id="projectnumber">&#160;3</span>
    </div>
    <div id="projectbrief">An extremely lightweight MySQL wrapper for D++ bots</div>
   </td>
@@ -308,7 +308,7 @@ Friends</h2></td></tr>
 class db::query_builder&lt; Table, Distinct, AllowAll, Duplicate, Nodes &gt;</div><p>Query builder type. </p>
 <p>Each fluent operation returns a new specialisation containing an additional SQL syntax node or a modified compile-time flag.</p>
 <p>The runtime representation consists of a tuple of nodes, each containing only its bound parameter values.</p>
-<p>All execution is delegated to <a class="el" href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0" title="Run a mysql query, with automatic escaping of parameters to prevent SQL injection....">db::co_query()</a>. </p>
+<p>All execution is delegated to <a class="el" href="namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0" title="Execute a server-side prepared statement asynchronously with bound parameters. Completes its dpp::asy...">db::co_query()</a>. </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="a8bb323d0668932d15e394010acd51134" name="a8bb323d0668932d15e394010acd51134"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8bb323d0668932d15e394010acd51134">&#9670;&#160;</a></span>query_builder_tag</h2>
@@ -2449,8 +2449,8 @@ template&lt;<a class="el" href="structdb_1_1fixed__string.html">fixed_string</a>
 </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">= <a class="code hl_variable" href="#abb7df836b657c132bbdc91a4e014909f">projection_count</a> == 0 ||</div>
-<div class="line">        (<span class="keyword">false</span> || ... || (Nodes::kind == clause::projection &amp;&amp; (Nodes::sql.view() == <span class="stringliteral">&quot;*&quot;</span> || Nodes::sql.view().ends_with(<span class="stringliteral">&quot;.*&quot;</span>))))</div>
-<div class="ttc" id="aclassdb_1_1query__builder_html_abb7df836b657c132bbdc91a4e014909f"><div class="ttname"><a href="#abb7df836b657c132bbdc91a4e014909f">db::query_builder::projection_count</a></div><div class="ttdeci">static constexpr std::size_t projection_count</div><div class="ttdef"><b>Definition</b> query_builder.h:972</div></div>
+<div class="line">            (<span class="keyword">false</span> || ... || (Nodes::kind == clause::projection &amp;&amp; (Nodes::sql.view() == <span class="stringliteral">&quot;*&quot;</span> || Nodes::sql.view().ends_with(<span class="stringliteral">&quot;.*&quot;</span>))))</div>
+<div class="ttc" id="aclassdb_1_1query__builder_html_abb7df836b657c132bbdc91a4e014909f"><div class="ttname"><a href="#abb7df836b657c132bbdc91a4e014909f">db::query_builder::projection_count</a></div><div class="ttdeci">static constexpr std::size_t projection_count</div><div class="ttdef"><b>Definition</b> query_builder.h:975</div></div>
 </div><!-- fragment -->
 </div>
 </div>

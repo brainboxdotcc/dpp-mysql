@@ -1,5 +1,6 @@
 var namespacedb =
 [
+    [ "mysql_wire", "namespacedb_1_1mysql__wire.html", "namespacedb_1_1mysql__wire" ],
     [ "query_detail", "namespacedb_1_1query__detail.html", "namespacedb_1_1query__detail" ],
     [ "fixed_string", "structdb_1_1fixed__string.html", "structdb_1_1fixed__string" ],
     [ "query_builder", "classdb_1_1query__builder.html", "classdb_1_1query__builder" ],
@@ -54,7 +55,9 @@ var namespacedb =
     [ "co_query", "namespacedb.html#a4c9dc5302fc9c6a777f5aa5ce9666ca0", null ],
     [ "connect", "namespacedb.html#aa2f6e9e0eb590eaf8ae67fba44cf6689", null ],
     [ "init", "namespacedb.html#a8a004a2115b829e9f7258f4f65fcbe0b", null ],
+    [ "init", "namespacedb.html#a1d0faa11f2f360e236d6df30015c8c08", null ],
     [ "operator+", "namespacedb.html#a45ba49e56b14e68a76a046bf01720069", null ],
+    [ "placeholders", "namespacedb.html#a4d7bf45e08c80dbcc8e6e309b923b5cb", null ],
     [ "query_callback", "namespacedb.html#aeb0f9df97c2f20440869770847ecde04", null ],
     [ "query_count", "namespacedb.html#a211fc5ec27542766439426c02a051cc0", null ],
     [ "table", "namespacedb.html#a3d047dafa614dd7c9127468d4421c156", null ],

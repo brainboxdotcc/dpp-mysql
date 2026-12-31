@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['has_5fdynamic_5fparameters_0',['has_dynamic_parameters',['../classdb_1_1union__builder.html#a8c2f35a11da4041ce13da7a900df0d9c',1,'db::union_builder::has_dynamic_parameters'],['../classdb_1_1query__builder.html#a09c889875531d1394d762a42ff48020d',1,'db::query_builder::has_dynamic_parameters']]],
-  ['has_5fwildcard_5fprojection_1',['has_wildcard_projection',['../classdb_1_1union__builder.html#a344da1d9bf4992fd53c0d860199441ea',1,'db::union_builder::has_wildcard_projection'],['../classdb_1_1query__builder.html#a4b418f4ca0403a80aa6eb23e22e3242f',1,'db::query_builder::has_wildcard_projection']]]
+  ['flags_0',['flags',['../structdb_1_1mysql__wire_1_1greeting.html#acb0d8da5f7cd2683d288b6dbced88821',1,'db::mysql_wire::greeting::flags'],['../structdb_1_1mysql__wire_1_1column.html#a68e9a0c0ac87efa15cf7135ecbefd383',1,'db::mysql_wire::column::flags']]],
+  ['fragments_1',['fragments',['../structdb_1_1mysql__wire_1_1framing.html#a93ee92333ea0ead8066a509f1bec9d09',1,'db::mysql_wire::framing']]]
 ];
