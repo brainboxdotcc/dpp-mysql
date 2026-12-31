@@ -7,7 +7,7 @@
     </briefdescription>
     <detaileddescription>
 <para><anchor id="index_1md__r_e_a_d_m_e"/></para>
-<para>A lightweight, non-blocking MySQL and MariaDB client for <ulink url="https://dpp.dev/">D++</ulink> bots. Version 3 speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.</para>
+<para>A lightweight, non-blocking MySQL and MariaDB client for <ulink url="https://dpp.dev/">D++</ulink> bots. This library speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.</para>
 <para>Five independent connections share the D++ socket engine. Each maintains its own prepared statement cache, and completed queries are dispatched to the D++ thread pool. There are no dedicated database worker threads.</para>
 <para><ulink url="https://brainboxdotcc.github.io/dpp-mysql/">API documentation</ulink></para>
 <sect1 id="index_1autotoc_md1">
