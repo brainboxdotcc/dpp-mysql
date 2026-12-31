@@ -1,173 +1,124 @@
-# An asynchronous MySQL wrapper for D++ bots
+# dpp-mysql
 
-This wrapper is inspired by Eloquent and Entity Framework and is a slightly modified version of what is used in my own bots.
+A lightweight, non-blocking MySQL and MariaDB client for [D++](https://dpp.dev/) bots. Version 3 speaks the MySQL wire protocol directly, including server-side prepared statements, without libmysqlclient or MariaDB Connector/C.
 
-Simply take the source files and add them to your D++ bot project.
+Five independent connections share the D++ socket engine. Each maintains its own prepared statement cache, and completed queries are dispatched to the D++ thread pool. There are no dedicated database worker threads.
 
-The wrapper provides coroutine and callback-based asynchronous queries. Queries use cached prepared statements with bound parameters to avoid repeatedly preparing the same SQL.
+[API documentation](https://brainboxdotcc.github.io/dpp-mysql/)
 
-Queries are executed by five background workers using a pool of five independent MySQL connections. Each connection has its own mutex and prepared-statement cache. Workers select an available connection in round-robin order and wait if all connections are busy.
+## Using the library
 
-No support is offered for this software at present. Your mileage may vary. I have only ever used this wrapper on Linux.
+Requires Linux, D++ 10.1, a C++20 compiler and OpenSSL (already a D++ dependency). Build D++ with coroutine support to use the coroutine API and query builder.
 
-**Detecting and linking the dependencies (libmysqlclient.so etc) is currently your responsibility. No package management or build script is provided.**
+Add dpp-mysql to your project as a Git submodule or source directory, then link against its CMake target:
 
-## Documentation
+```cmake
+add_subdirectory(dpp-mysql)
+add_executable(mybot main.cpp)
+target_link_libraries(mybot PRIVATE dpp-mysql::dpp-mysql)
+```
 
-Run `doxygen` to generate API documentation from the current headers. 
+The include directories and libraries are propagated by the CMake target. If D++ is already available as a CMake target, for example through `add_subdirectory(DPP)`, omit `find_package(dpp CONFIG REQUIRED)`.
 
-## Dependencies
+## Executing queries
 
-* libmysqlclient-dev
-* D++
-* fmtlib
-* A C++20 compiler and D++ built with coroutine support for the query builder and asynchronous interface
-
-## Using the wrapper
-
-### Simple Queries
-
-This is an example of using the asynchronous interface:
+Initialise the database pool before starting the bot. The pool establishes and authenticates its connections on the D++ socket engine; queued queries run as connections become available.
 
 ```cpp
 #include <dpp/dpp.h>
-#include "database.h"
-#include "config.h"
+#include <dpp-mysql/database.h>
+#include <iostream>
 
-int main(int argc, char const *argv[]) {
-	config::init("config.json");
-	dpp::cluster bot(config::get("token"));
-	db::init(bot);
+int main() {
+	dpp::cluster bot("discord bot token");
 
-	bot.on_ready([&bot](const dpp::ready_t& event) -> dpp::task<void> {
+	if (!db::init(bot, "localhost", "username", "password", "schema")) {
+		return 1;
+	}
 
-		auto rs = co_await db::co_query("SELECT * FROM bigtable WHERE bar = ?", { "baz" });
+	bot.on_ready([](const dpp::ready_t& event) -> dpp::task<void> {
+		db::paramlist params{"baz"};
+		auto rs = co_await db::co_query("SELECT * FROM bigtable WHERE bar = ?", params);
 		if (!rs.ok()) {
-			std::cout << "SQL error: " << rs.error << "\n";
+			std::cerr << rs.error << "\n";
 			co_return;
 		}
 
-		std::cout << "Number of rows returned: " << rs.size() << "\n";
-		if (!rs.empty()) {
-			std::cout << "First row 'bar' value: " << rs[0].at("bar") << "\n";
+		for (const auto& row : rs) {
+			std::cout << row.at("bar") << "\n";
 		}
-
-		co_return;
 	});
 
 	bot.start(dpp::st_wait);
 }
 ```
 
+For a Unix socket connection, pass `0` as the port and the socket path as the final argument to `db::init()`. TCP connections use port 3306 by default. Both `mysql_native_password` and `caching_sha2_password` authentication are supported.
 
-Also create a `config.json` file. To use unix sockets to connect, set the port value to `0` and the hostname value to `localhost`.
-
-```json
-{
-    "token": "discord bot token",
-    "database": {
-        "host": "hostname",
-        "username": "database username",
-        "password": "database password",
-        "database": "schema name",
-        "port": 0,
-        "socket": "/path/to/mysqld.sock"
-    }
-}
-```
+TCP connections are not encrypted by TLS. Use a Unix socket or a trusted, private connection to the database server.
 
 ### Callback-based queries
 
-Use `db::query_callback()` when a coroutine is not available. The callback runs on a database worker thread; keep it short and avoid blocking it.
-
 ```cpp
-db::query_callback("SELECT * FROM accounts WHERE user_id = ?", {user_id}, [](const db::resultset& rs) {
-	if (!rs.ok()) {
-		std::cerr << rs.error << "\n";
-		return;
+db::query_callback("SELECT balance FROM accounts WHERE user_id = ?", {user_id}, [](const db::resultset& rs) {
+	if (rs.ok() && !rs.empty()) {
+		std::cout << rs[0].number<long>("balance") << "\n";
 	}
-	std::cout << rs.size() << " rows returned\n";
 });
 ```
 
-For INSERT, UPDATE and DELETE statements, use `rs.affected_rows` to obtain the affected row count. Check `rs.ok()` before using the result.
+Both APIs bind parameters to server-side prepared statements and return the same result type. Each result contains an error string, affected row count and last insert ID. Rows expose `at()`, `number()` and `boolean()`; SQL NULL and missing fields are represented by empty strings.
 
-### Compile-time query builder (C++20)
+## Query builder
 
-Include `query_builder.h` alongside `database.h`. The header-only builder generates SQL from compile-time identifiers and typed operators, and binds runtime values using the existing prepared-statement API. It returns the same `db::resultset` as `db::co_query()`. It is not an ORM and does not require entity classes.
+The C++20 query builder constructs SQL at compile time from table names, column names and typed operators, binding values at runtime.
 
 ```cpp
-#include "query_builder.h"
+#include <dpp-mysql/query_builder.h>
 
 using accounts = db::query_builder<"accounts">;
+```
 
-// Inside a coroutine:
+Inside a coroutine:
+
+```cpp
 auto rs = co_await accounts()
-	.where<"user_id">(event.command.usr.id)
+	.select<"user_id", "balance">()
 	.where<"balance", db::gt>(0)
+	.order_by<"balance", db::desc>()
+	.limit<10>()
 	.get();
 ```
 
-Equality is the default comparison. D++ snowflakes are accepted directly and normalised to unsigned 64-bit parameters. Table aliases are optional; `db::table<"accounts">()` is equivalent to constructing the alias above. Applications can keep their own aliases in a separate header.
+Insert a row, or increment its balance atomically if it already exists:
 
 ```cpp
-co_await accounts()
-	.set<"user_id">(event.command.usr.id)
+auto rs = co_await accounts()
+	.set<"user_id">(user_id)
 	.set<"balance">(100)
-	.insert();
-
-co_await accounts()
-	.where<"user_id">(event.command.usr.id)
-	.increment<"balance">(10)
-	.update();
-
-co_await accounts()
-	.where<"user_id">(event.command.usr.id)
-	.remove();
+	.on_duplicate_key()
+	.increment_from_insert<"balance">()
+	.upsert();
 ```
 
-`set_now<"column">()` uses MySQL `NOW()`, not an integer Unix timestamp. Unfiltered updates and deletes require explicit `allow_all()`. The builder also supports projections, joins, aggregates, grouped predicates, subqueries, ordering, limits, offsets, upserts and UNION/UNION ALL.
-
-Fixed-size `IN` lists use `where_in<"column">(std::array{1, 2, 3})`. Runtime-sized lists use `where_in_dynamic<"column">(values)`; empty dynamic lists throw `std::invalid_argument`. Dynamic lists are not supported inside subqueries or unions.
-
-Use `co_await accounts().where<"user_id">(user_id).exists()` to check whether matching rows exist. This executes a `COUNT(*)` query and returns a `bool`. Use `count_rows()` to retrieve the count as a resultset.
-
-Use `to_sql()` to inspect a SELECT without executing it. Identifiers are checked for valid syntax, not against the live database schema. For specialised SQL, continue to use `db::co_query()` directly.
-
-### Result sets
-
-Each result contains `error`, `affected_rows` and `insert_id`. Use `ok()` to check whether the query succeeded. Rows support `at()`, `number()` and `boolean()` for string, integer and boolean values. Missing fields return an empty string; an invalid row index returns an empty row.
+Joins, aggregates, subqueries, grouped predicates and unions are also supported. Unfiltered updates and deletes require an explicit `allow_all()`. Use `to_sql()` to inspect a SELECT without executing it.
 
 ### Stored procedures
 
 ```cpp
-auto rs = co_await db::call<"refresh_account">(event.command.usr.id);
+auto rs = co_await db::call<"refresh_account">(user_id);
 ```
 
-The procedure name is validated at compile time and arguments are bound as prepared-statement parameters. `db::call_procedure()` also accepts a runtime procedure name and a `db::paramlist`. The first row-producing result set is returned; subsequent result sets are drained, not exposed separately.
+The first result set is returned and subsequent results are drained before the connection is reused. Use `db::call_procedure()` for a procedure name supplied at runtime.
 
-### Migrating from the previous version
+Transactions belong to a connection, not a coroutine. Separate queries through a connection pool do not form a transaction. Use a stored procedure to execute a multi-statement transaction on a single connection.
 
-#### Synchronous queries
+## Existing applications
 
-The blocking `db::query()` overloads have been removed. Executing SQL on a D++ event thread can stall event processing while waiting for the connection mutex, network I/O or the database itself. Under load, this can delay unrelated interactions and exhaust available event threads.
+The coroutine and callback interfaces, result types and query builder remain available. Change your includes to `<dpp-mysql/database.h>` and `<dpp-mysql/query_builder.h>` and link against the CMake library instead of compiling the source files into your application.
 
-Replace synchronous calls with `co_await db::co_query()` inside a coroutine:
+The original `config::init()` and `db::init(bot)` configuration-file interface is still available through `<dpp-mysql/config.h>`. New applications can supply their own connection settings directly.
 
-```cpp
-// Before:
-auto rs = db::query("SELECT * FROM accounts WHERE user_id = ?", {user_id});
+For the complete API, see the [Doxygen documentation](https://brainboxdotcc.github.io/dpp-mysql/). Run `doxygen` from the source directory to regenerate it locally.
 
-// After:
-auto rs = co_await db::co_query("SELECT * FROM accounts WHERE user_id = ?", {user_id});
-```
-
-Use `db::query_callback()` in non-coroutine code. Do not block waiting for the callback: continue the dependent work inside it instead. The synchronous result-cache overload taking a lifetime has also been removed; applications requiring result caching must manage it separately. Prepared-statement caching remains available.
-
-The global `db::error()` and `db::affected_rows()` accessors have been removed because another query can overwrite their values before the caller reads them. Use the returned resultset's `error`, `ok()` and `affected_rows` members instead.
-
-#### Transactions
-
-`db::transaction()` and `db::co_transaction()` have been removed because independent queries do not reserve a connection across a sequence of statements. MySQL transactions belong to a connection, not a coroutine or a callback. With a connection pool, successive statements may execute on different connections. Even on the same connection, another caller’s statements may enter an open transaction or commit or roll back its work.
-
-Do not replace the removed helpers with separate `START TRANSACTION`, `COMMIT` or `ROLLBACK` calls through this wrapper. Where possible, express the operation as a single atomic SQL statement, such as an UPDATE or an upsert. For operations requiring multiple statements in a transaction, use a stored procedure that owns the entire transaction and handles rollback on error.
+No support is offered for this software at present.
